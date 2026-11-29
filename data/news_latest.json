@@ -1,15 +1,86 @@
 {
-  "last_updated": "2026-11-28T23:14:54.763380+08:00",
+  "last_updated": "2026-11-29T10:44:06.360860+08:00",
   "retention_hours": 24,
-  "total": 27,
+  "total": 23,
   "sources": [
     "Food Safety News",
     "Mognavi",
-    "Nutraceutical Business Review",
     "食品新聞",
     "食品産業新聞社"
   ],
   "articles": [
+    {
+      "id": "c8608f55ff124ca9",
+      "title": "【2026年11月第4週】チョコレートランキング1位はロイズ ポテトチップチョコレート！冬の急上昇商品まとめ",
+      "summary": "2026年11月第4週のチョコレートランキングが出揃いました。冬の訪れとともにチョコレートがいっそうおいしく感じられる季節、今週はどんな顔ぶれがトップに輝いた…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31001/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "fb8069e34170679c",
+      "title": "今週新発売の和風食品まとめ！『おおきなおむすび和風ツナマヨネーズ』、『和風ツナマヨネーズと明太子の御飯』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！和風の新商品情報をお届けします。今週新発売の#和風セブン-イレブン おおきなおむすび和風ツナマヨネーズご飯を醤油やだしの旨味が…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112902/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "c05988d662ea47ba",
+      "title": "【2026年11月第4週】飴・キャラメルランキング1位はピュレグミ！ミルク系キャンディ急上昇まとめ",
+      "summary": "2026年11月第4週の飴・キャラメルランキング、今週はどんな商品が上位に輝いたのでしょうか。寒さが増してくるこの時期、ホッとするミルク系キャンディからクセに…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31000/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "dfc79f80de43b058",
+      "title": "今週新発売のコンビニホットスナックまとめ！『江戸清　大きな豚まん』、『黄金チキンレッド　骨つき』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックローソン 江戸清 大きな豚まん1食で満足で…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112901/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "919683676a541c6d",
+      "title": "PETボトル水平リサイクル率40%に、4年間でほぼ倍増　国内資源循環が前進",
+      "summary": "〈一方2026年4～9月のPETフレーク輸出量1.5倍となり今後の焦点に〉 使用済みPETボトルを新しいPETボトルに再生する「ボトルtoボトル」水平リサイクルの国内比率が、2025年度に40.0%に達した。2021年度...",
+      "url": "https://www.ssnp.co.jp/beverage/713349/",
+      "published_at": "2026-11-29T06:00:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "d516643143cb7208",
+      "title": "Publisher's Platform: A Tip of the Pen to Jack Guzewich: The Case for a National Food Safety Board, and What I Would Add to It",
+      "summary": "Thank you, Jack. I have said for more than twenty years that I would like someone to put me out of business. A board that makes one outbreak teach us how to prevent the next would be a good start.",
+      "url": "https://www.foodsafetynews.com/2026/11/publishers-platform-a-tip-of-the-pen-to-jack-guzewich-the-case-for-a-national-food-safety-board-and-what-i-would-add-to-it/",
+      "published_at": "2026-11-29T00:02:44+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
     {
       "id": "21776cb69a12c487",
       "title": "全国初の「旅するカレー自販機」がJR新宿駅に登場　「るるぶ×HACHIコラボカレー」全17種類を品揃えして地域の魅力も発信",
@@ -213,126 +284,6 @@
       "category": "综合",
       "level": "A",
       "language": "ja"
-    },
-    {
-      "id": "9fc79c4bee87f4ec",
-      "title": "【2026年11月第4週】シリアル・その他パンランキング1位はシスコーン フロスト！急上昇商品続出まとめ",
-      "summary": "2026年11月第4週のシリアル・その他パンランキングが出揃いました。朝食やおやつの定番シリアルから手軽につまめるラスクまで、幅広いラインナップが顔をそろえて…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-30901/?utm_source=rss&utm_medium=mognavinews_20261129",
-      "published_at": "2026-11-28T10:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "cbec87e96307d80b",
-      "title": "【2026年11月第4週】シリアル・その他パンランキング1位はシスコーン フロスト！急上昇商品続出まとめ",
-      "summary": "2026年11月第4週のシリアル・その他パンランキングが出揃いました。朝食やおやつの定番シリアルから手軽につまめるラスクまで、幅広いラインナップが顔をそろえて…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-30901/?utm_source=rss&utm_medium=mognavinews_20261128",
-      "published_at": "2026-11-28T10:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "dcbbcd1755c4c2cf",
-      "title": "【モロゾフ×ポムポムプリン】『プリンクッキー』が12月1日より順次発売！21個入には限定ステッカー付き",
-      "summary": "モロゾフは、2026年で創立95周年を迎えた。これを記念し、2026年にデビュー30周年を迎えたサンリオの「ポムポムプリン」とコラボレーションした「ポムポムプリン×モロゾフ プリンクッキー」を発売する。 【商品画像はこち...",
-      "url": "https://www.ssnp.co.jp/snack/713443/",
-      "published_at": "2026-11-28T09:46:29+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "60b55079ff21d29c",
-      "title": "今週新発売の菓子パン🍫まとめ！『あまおう銀チョコ』、『あまおうロールケーキ』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。来週新発売の菓子パンリョーユーパン あまおう銀チョコ 袋1個練乳風味フィリングをサンドした…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112802/?utm_source=rss&utm_medium=mognavinews_20261129",
-      "published_at": "2026-11-28T09:46:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "63e2daf657daa079",
-      "title": "今週新発売の菓子パン🍫まとめ！『あまおう銀チョコ』、『あまおうロールケーキ』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。来週新発売の菓子パンリョーユーパン あまおう銀チョコ 袋1個練乳風味フィリングをサンドした…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112802/?utm_source=rss&utm_medium=mognavinews_20261128",
-      "published_at": "2026-11-28T09:46:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "ebbdd5daf749a61b",
-      "title": "【2026年11月第4週】菓子パンランキング1位はPascoのホイップクリームパン！栗あん新商品＆急上昇商品まとめ",
-      "summary": "2026年11月第4週の菓子パンランキングが発表されました！秋の深まりとともに、ホイップクリームや栗あんなどリッチな味わいの商品が続々と登場しています。今週は…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-30835/?utm_source=rss&utm_medium=mognavinews_20261129",
-      "published_at": "2026-11-28T09:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "44d7d3df52c70efb",
-      "title": "【2026年11月第4週】菓子パンランキング1位はPascoのホイップクリームパン！栗あん新商品＆急上昇商品まとめ",
-      "summary": "2026年11月第4週の菓子パンランキングが発表されました！秋の深まりとともに、ホイップクリームや栗あんなどリッチな味わいの商品が続々と登場しています。今週は…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-30835/?utm_source=rss&utm_medium=mognavinews_20261128",
-      "published_at": "2026-11-28T09:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "dcac9e33b1effa24",
-      "title": "今週新発売のコンビニホットスナックまとめ！『ナゲッツ★十勝カマンベール』、『森半監修　抹茶ショコラあずきまん』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックミニストップ ナゲッツ★十勝カマンベール★…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112801/?utm_source=rss&utm_medium=mognavinews_20261129",
-      "published_at": "2026-11-28T06:01:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "c9c4d5e14a67384b",
-      "title": "今週新発売のコンビニホットスナックまとめ！『ナゲッツ★十勝カマンベール』、『森半監修　抹茶ショコラあずきまん』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックミニストップ ナゲッツ★十勝カマンベール★…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112801/?utm_source=rss&utm_medium=mognavinews_20261128",
-      "published_at": "2026-11-28T06:01:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "84bacc12a5485681",
-      "title": "Turmeric shots linked to changes in gut bacteria in six-month pilot study",
-      "summary": "The study identified increases in Blautia and decreases in Alistipes following six months of turmeric shot consumption, although researchers stress that larger studies are needed to establish the…",
-      "url": "https://nutraceuticalbusinessreview.com/turmeric-shots-linked-changes-gut-bacteria-study",
-      "published_at": "2026-11-27T23:31:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
     }
   ]
 }
