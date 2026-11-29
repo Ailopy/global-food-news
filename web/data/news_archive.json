@@ -1,7 +1,79 @@
 {
-  "last_updated": "2026-11-28T23:14:54.520648+08:00",
-  "total": 15326,
+  "last_updated": "2026-11-29T10:44:06.242828+08:00",
+  "total": 15332,
   "articles": [
+    {
+      "id": "c8608f55ff124ca9",
+      "title": "【2026年11月第4週】チョコレートランキング1位はロイズ ポテトチップチョコレート！冬の急上昇商品まとめ",
+      "summary": "2026年11月第4週のチョコレートランキングが出揃いました。冬の訪れとともにチョコレートがいっそうおいしく感じられる季節、今週はどんな顔ぶれがトップに輝いた…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31001/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "fb8069e34170679c",
+      "title": "今週新発売の和風食品まとめ！『おおきなおむすび和風ツナマヨネーズ』、『和風ツナマヨネーズと明太子の御飯』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！和風の新商品情報をお届けします。今週新発売の#和風セブン-イレブン おおきなおむすび和風ツナマヨネーズご飯を醤油やだしの旨味が…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112902/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "c05988d662ea47ba",
+      "title": "【2026年11月第4週】飴・キャラメルランキング1位はピュレグミ！ミルク系キャンディ急上昇まとめ",
+      "summary": "2026年11月第4週の飴・キャラメルランキング、今週はどんな商品が上位に輝いたのでしょうか。寒さが増してくるこの時期、ホッとするミルク系キャンディからクセに…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31000/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "dfc79f80de43b058",
+      "title": "今週新発売のコンビニホットスナックまとめ！『江戸清　大きな豚まん』、『黄金チキンレッド　骨つき』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックローソン 江戸清 大きな豚まん1食で満足で…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026112901/?utm_source=rss&utm_medium=mognavinews_20261129",
+      "published_at": "2026-11-29T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "919683676a541c6d",
+      "title": "PETボトル水平リサイクル率40%に、4年間でほぼ倍増　国内資源循環が前進",
+      "summary": "〈一方2026年4～9月のPETフレーク輸出量1.5倍となり今後の焦点に〉 使用済みPETボトルを新しいPETボトルに再生する「ボトルtoボトル」水平リサイクルの国内比率が、2025年度に40.0%に達した。2021年度...",
+      "url": "https://www.ssnp.co.jp/beverage/713349/",
+      "published_at": "2026-11-29T06:00:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "d516643143cb7208",
+      "title": "Publisher's Platform: A Tip of the Pen to Jack Guzewich: The Case for a National Food Safety Board, and What I Would Add to It",
+      "summary": "Thank you, Jack. I have said for more than twenty years that I would like someone to put me out of business. A board that makes one outbreak teach us how to prevent the next would be a good start.",
+      "url": "https://www.foodsafetynews.com/2026/11/publishers-platform-a-tip-of-the-pen-to-jack-guzewich-the-case-for-a-national-food-safety-board-and-what-i-would-add-to-it/",
+      "published_at": "2026-11-29T00:02:44+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
     {
       "id": "21776cb69a12c487",
       "title": "全国初の「旅するカレー自販機」がJR新宿駅に登場　「るるぶ×HACHIコラボカレー」全17種類を品揃えして地域の魅力も発信",
@@ -2547,9 +2619,9 @@
       "language": "ja"
     },
     {
-      "id": "8f15d3eb05dde8b7",
-      "title": "JM Smucker’s says robust demand for Uncrustables overwhelming supply",
-      "summary": "Sales are exceeding company expectations, but a plant expansion scheduled to be completed next year could help alleviate the shortage.",
+      "id": "c22b30374e9ce3e7",
+      "title": "JM Smucker struggles to keep up with Uncrustables demand",
+      "summary": "Dive Brief: J.M. Smucker said it is struggling to keep up with demand for fast-growing Uncrustables sandwiches, which recently topped $1 billion in sales. Net sales are “growing faster than we…",
       "url": "https://www.fooddive.com/news/Smucker-uncrustables-shortage-supply-demand-capacity/875662/",
       "published_at": "2026-11-25T05:42:32+08:00",
       "source": "Food Dive",
@@ -2559,9 +2631,9 @@
       "language": "en"
     },
     {
-      "id": "c22b30374e9ce3e7",
-      "title": "JM Smucker struggles to keep up with Uncrustables demand",
-      "summary": "Dive Brief: J.M. Smucker said it is struggling to keep up with demand for fast-growing Uncrustables sandwiches, which recently topped $1 billion in sales. Net sales are “growing faster than we…",
+      "id": "8f15d3eb05dde8b7",
+      "title": "JM Smucker’s says robust demand for Uncrustables overwhelming supply",
+      "summary": "Sales are exceeding company expectations, but a plant expansion scheduled to be completed next year could help alleviate the shortage.",
       "url": "https://www.fooddive.com/news/Smucker-uncrustables-shortage-supply-demand-capacity/875662/",
       "published_at": "2026-11-25T05:42:32+08:00",
       "source": "Food Dive",
