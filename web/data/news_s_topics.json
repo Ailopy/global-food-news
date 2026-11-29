@@ -1,19 +1,19 @@
 {
-  "total": 222,
+  "total": 218,
   "s_plus_count": 43,
   "sites": [
     "日経xTrend",
+    "朝日グループYouTube",
     "Packaging Digest",
-    "Food Dive",
     "日経新聞",
-    "朝日グループYouTube"
+    "Food Dive"
   ],
   "regions": [
     "日本",
     "北美"
   ],
   "category_stats": {
-    "其他": 105,
+    "其他": 101,
     "联名营销": 8,
     "新产品": 62,
     "品牌故事": 20,
@@ -23,8 +23,8 @@
     "渠道新物种": 4,
     "新原料": 1
   },
-  "last_updated": "2026-11-29 01:15",
-  "last_updated_iso": "2026-11-29T01:15:18.702675+08:00",
+  "last_updated": "2026-11-29 16:03",
+  "last_updated_iso": "2026-11-29T16:03:35.747895+08:00",
   "articles": [
     {
       "site_name": "日経新聞",
@@ -4872,72 +4872,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "Amazon系スーパーが2027年の食ヒット予測 日本の洋食が米国でブレーク間近？",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96QXNXQUk2Uk5BT2c4WGo5RGswRjBOUWt4UUtXZVpqdTV3emE3MnVZVzhpWDNkN3ZIcm1iZV9DMFVzLVZwSGROdU4zTFhxQ2IycEhJN211RzliS2oxNXowNEd3U0tVUQ?oc=5",
-      "summary": "Amazon系スーパーが2027年の食ヒット予測 日本の洋食が米国でブレーク間近？&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-28T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-29T14:35:52+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "イオンがネットスーパーにエージェンティック・コマースを実装",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBadTdmRmR4ZkZBamg3MTNtd1hmQm1XTjZQaTFRMFFiaXVlOWVUQkV6cktnY3FYMS1tYkVvT2p0aE80Vkh4SjJGbjVqV21SWmhSck5kaXVfbDF2M2h4TE9faGJyamZxQQ?oc=5",
-      "summary": "イオンがネットスーパーにエージェンティック・コマースを実装&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-28T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-29T14:35:52+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "ロッテがぶつかったAI調査の限界 生活者2700人参加の研究施設が稼働",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE10MTFiRU92Q2NQZHNaVHlld1pWNjhKTU5zSjRIVFAwU2hidjFlMTdhakl0bTROc3ItNG9BNEotNS1xTFY3U1BIYlljRUdUV1VBT2hONTl6MnFLc0twUDA4LUx3UHNJOHFRcEpPQ0ZFSQ?oc=5",
-      "summary": "ロッテがぶつかったAI調査の限界 生活者2700人参加の研究施設が稼働&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-28T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-29T14:35:52+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "「健康疲れ」の生活者向けにネスレが新商品 頑張らない栄養ケア食品 （2ページ目）",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNaVZEWXhHdGJrSURuSzBLNUR4eFJGeHB0aXZwc3RiN2ZweUV3dUF3Y1dDVHVackZEU3BCZ2dJSUZDaFo0YVBNUURvNmxqQ29EaVU3RGlUUXVTd19KZEFYVnNGNkJsNnZQUjlFMDVTOA?oc=5",
       "summary": "「健康疲れ」の生活者向けにネスレが新商品 頑張らない栄養ケア食品 （2ページ目）&nbsp;&nbsp;日経クロストレンド",
@@ -4998,28 +4932,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-10-30T23:25:31+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "ビールカルテル疑惑の教訓 横並びに頼らないメーカーの値上げ交渉術",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5mT1BKU29WcmtKOFZvdE9OOUZhbDNUWWRCbDJYYmZGVGdmaFBqNlFzLXpvM3lpZVhPaTJaT1NDSzMtbkI1VlNhNlVpQS0zS0I1SlZocTdSS1VtVzBMX0U3WXhCd1doRHNqZ0pic3kwWQ?oc=5",
-      "summary": "ビールカルテル疑惑の教訓 横並びに頼らないメーカーの値上げ交渉術&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-21T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-29T14:35:52+08:00"
     },
     {
       "site_name": "日経新聞",
