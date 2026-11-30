@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-11-30T23:09:04",
+  "last_updated": "2026-12-01T03:52:19",
   "retention_days": 7,
-  "total": 842,
+  "total": 843,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 773,
+  "b_count": 774,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -3200,6 +3200,17 @@
       "url": "https://www.generalmills.com/news-and-stories/press-releases/blue-buffalos-love-made-fresh-gives-dogs-a-seat-at-the-thanksgiving-table",
       "published_at": "2026-08-30T00:00:00",
       "summary": "Because dogs are family, the Blue Buffalo Dinnerware Collection includes salad plates, dinner plates and a matching dog bowl and a coupon for free Love Made Fresh.",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Cinnamon Toast Crunch Goes Big on Snacking with New Big Squares, Now Three Times the Size",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/cinnamon-toast-crunch-goes-big-on-snacking-with-new-big-squares",
+      "published_at": "2026-08-30T00:00:00",
+      "summary": "Cinnamon Toast Crunch Big Squares bring the iconic CINNADUST-covered crunch to a bigger, snack-ready format in Original and S’mores flavors.",
       "level": "B",
       "level_reason": "企业动态"
     },
