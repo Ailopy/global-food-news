@@ -1,31 +1,75 @@
 {
-  "total": 219,
+  "total": 218,
   "s_plus_count": 46,
   "sites": [
-    "日経新聞",
-    "日経xTrend",
     "Packaging Digest",
-    "朝日グループYouTube",
-    "Food Dive"
+    "日経xTrend",
+    "Food Dive",
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "北美",
     "日本"
   ],
   "category_stats": {
-    "新产品": 64,
-    "其他": 101,
+    "新产品": 65,
+    "其他": 100,
     "渠道新物种": 6,
     "联名营销": 10,
-    "品牌故事": 17,
+    "品牌故事": 16,
     "并购融资": 2,
     "营销创新": 12,
     "新包装": 6,
     "新原料": 1
   },
-  "last_updated": "2026-11-30 17:11",
-  "last_updated_iso": "2026-11-30T17:11:41.368474+08:00",
+  "last_updated": "2026-12-01 05:47",
+  "last_updated_iso": "2026-12-01T05:47:17.416463+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "iPhone DuoとiPad mini、どっちが買いか？ 曖昧になる境界線",
+      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03005/?n_cid=nbpnxr_rss",
+      "summary": "Apple Pencilによる手書き入力に対応したことで、iPhone Duoを「開く理由」も広がった。2026年11月6日にアップルが発売した新しいiPad miniやタッチ対応のMacBook Proと合わせて、アップルのデバイスが次世代のコンピューティングの可能性を切り開く可能性を考察する。",
+      "published_at": "2026-12-01T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-01T05:47:02+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "イオンでも定着「ブラックフライデー」 年間で最も売れる商戦に",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02003/?n_cid=nbpnxr_rss",
+      "summary": "イオンは毎年11月下旬に恒例となったブラックフライデーセールの名称を、26年は「ブラックフライデーFes」に改めた。価格だけを訴求するのではなく、さまざまなイベントを展開することで来店動機につなげる狙いからだ。定番となったブラックフライデーだが、物価高の中で消費者の財布のひもは固く、「安いから買う」とは限らない。流通業界では、エンタメや強力IPと組み合わせることで売り上げを伸ばそうとする動きが強まっている。",
+      "published_at": "2026-12-01T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-01T05:47:02+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -323,6 +367,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-30T17:11:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品・飲料（158ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03MWtMVkFrdjltTEhNc1RwR25sRDVHaWNueWo5cDA4VUVhaldLMkJoUVF0SlVhcG1Ja2xsUFJ6ZEljTk1HYzMxMVliWUNGVkdJNGl6dE1vbndJZl9sUGpLTGF5aXVPc0U?oc=5",
+      "summary": "食品・飲料（158ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-11-28T15:27:40Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-01T05:46:59+08:00"
     },
     {
       "site_name": "日経新聞",
@@ -4915,31 +4981,6 @@
       "scraped_at": "2026-10-31T14:25:17+08:00"
     },
     {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "クリアアサヒ＜生＞ 「クリア、Ready？」篇 TVCMメイキング 木村拓哉",
-      "url": "https://www.youtube.com/watch?v=r_Ga6xlxmb4",
-      "summary": "木村拓哉さんが出演する『クリアアサヒ＜生＞』のTVCM 「クリア、Ready？」篇 メイキング 出演者：木村拓哉 ▼クリアアサヒ ブランドサイト https://www.asahibeer.co.jp/brand/clear/",
-      "published_at": "2026-10-30T09:00:04Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-10-30T23:25:49+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i3.ytimg.com/vi/r_Ga6xlxmb4/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
-    },
-    {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
       "region": "日本",
@@ -4988,28 +5029,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "米国発 AIに読まれないウェブサイトは「ないもの」と同じ",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jb1M3WS1IbmNtMUtzTEN0eXdqMmdNRzdkS25fcFJ2SFlDclBqV2p6U09TUHRXQ0xLZVUyOFpLT0JTS212NWJrNjFmTTFTYlJaLVZuRHNidHRSaDhPWGQzX1llX0JEZw?oc=5",
-      "summary": "米国発 AIに読まれないウェブサイトは「ないもの」と同じ&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-22T07:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-30T23:25:31+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "食品・飲料（55ページ目）",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrdktlRnR3VFlaSW5RRjhkRWxxUDdwamd5cWtMYm5zVDh1My1mUnNOSTFwM3h4VXY5RU12MF8tdHNrWWJLR3kxYVRvX29ra2pyQkNza1VXWG9ZcHl1UkVELUxTU2cxUQ?oc=5",
       "summary": "食品・飲料（55ページ目）&nbsp;&nbsp;日経クロストレンド",
@@ -5026,50 +5045,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-10-31T22:54:14+08:00"
-    },
-    {
-      "site_name": "Food Dive",
-      "site_name_en": "Food Dive",
-      "region": "北美",
-      "positioning": "行业分析",
-      "title": "General Mills upgrades Cheerios cereal boxes with resealable bags",
-      "url": "https://www.fooddive.com/news/General-mills-cheerios-cereal-packaging/872906/",
-      "summary": "The food giant is teaming up with Ziploc to help consumers preserve freshness and prevent spills.",
-      "published_at": "",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-30T23:25:45+08:00"
-    },
-    {
-      "site_name": "Food Dive",
-      "site_name_en": "Food Dive",
-      "region": "北美",
-      "positioning": "行业分析",
-      "title": "Danone joins Nestlé, Coca-Cola in revising recycling labels after EU greenwashing probe",
-      "url": "https://www.fooddive.com/news/danone-joins-nestle-coca-cola-revises-recycling-labels-after-eu-greenwashing-complaint/872777/",
-      "summary": "The Evian owner committed to specifying what parts of its water bottles are made from 100% recycled plastics and will refrain from misleading marketing.",
-      "published_at": "",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-30T23:25:45+08:00"
     },
     {
       "site_name": "Food Dive",
