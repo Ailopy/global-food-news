@@ -1,12 +1,12 @@
 {
-  "total": 220,
+  "total": 219,
   "s_plus_count": 46,
   "sites": [
-    "Packaging Digest",
     "日経新聞",
     "日経xTrend",
-    "Food Dive",
-    "朝日グループYouTube"
+    "Packaging Digest",
+    "朝日グループYouTube",
+    "Food Dive"
   ],
   "regions": [
     "北美",
@@ -17,14 +17,14 @@
     "其他": 101,
     "渠道新物种": 6,
     "联名营销": 10,
-    "品牌故事": 18,
+    "品牌故事": 17,
     "并购融资": 2,
     "营销创新": 12,
     "新包装": 6,
     "新原料": 1
   },
-  "last_updated": "2026-11-30 01:17",
-  "last_updated_iso": "2026-11-30T01:17:42.974752+08:00",
+  "last_updated": "2026-11-30 17:11",
+  "last_updated_iso": "2026-11-30T17:11:41.368474+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -301,6 +301,28 @@
       ],
       "primary_category": "渠道新物种",
       "scraped_at": "2026-11-30T01:17:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "丸亀製麺が1杯280円から ネギ切りも客任せのガチセルフで安さ再び",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hNDgxZHBLeGZ0SG1GQ2c0cXg2UUJacmtZSVB1Y1Y5N3U2N1N2ZExXVkQ3YjdvWGFUTkVHdDRYQlU0OXV1OVRTWDVLUW4zQmlLRWFaZTZ5WU52Z1llbGViYmpSRUNaZw?oc=5",
+      "summary": "丸亀製麺が1杯280円から ネギ切りも客任せのガチセルフで安さ再び&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-11-29T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-11-30T17:11:26+08:00"
     },
     {
       "site_name": "日経新聞",
@@ -4922,28 +4944,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "「伊右衛門」はサントリー、では「綾鷹」は？ ブランド→企業想起調査",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13VXdiZFd5ZzJLZE1WMXVKZXRRODQxeWU2R3FVSEdyMTg5WmZ5cHE2UEF5Wk5xSTJIbU5oZlNjUFFPb2ZSRnNDclAtaFRDRi0yZ2tMZk44b3U3a0FtMExXdzF6bjZON1ZWX1FnOE5HZw?oc=5",
-      "summary": "「伊右衛門」はサントリー、では「綾鷹」は？ ブランド→企業想起調査&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-29T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-10-30T14:35:30+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "トランプ関税は誰が負担したのか？ 米国の企業と消費者に跳ね返ったコスト",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vbmVpcGt0WVBGbm04T2Eyck5YbUt6elp6VVJ4V29wNWZNMkFRc1U4UElzQ0tGN0tjWnYzUEZXY2Fna01KQTAyQXBTaVRQM2pfVG1GSkR3aC1YTWFjMUFwdEltOW5mZW5HUGctNw?oc=5",
       "summary": "トランプ関税は誰が負担したのか？ 米国の企業と消費者に跳ね返ったコスト&nbsp;&nbsp;日経BOOKプラス",
@@ -5026,28 +5026,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-10-31T22:54:14+08:00"
-    },
-    {
-      "site_name": "Food Dive",
-      "site_name_en": "Food Dive",
-      "region": "北美",
-      "positioning": "行业分析",
-      "title": "Boston Beer CEO says hard sports drinks are alcohol’s ‘next big thing’",
-      "url": "https://www.fooddive.com/news/boston-beer-rally-dog-vodka-ade/872852/",
-      "summary": "The Sam Adams maker has entered the emerging vodka ade space, which has “exploded faster” than hard teas or seltzers, according to Jim Koch.",
-      "published_at": "",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-30T14:35:51+08:00"
     },
     {
       "site_name": "Food Dive",
