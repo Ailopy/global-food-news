@@ -1,31 +1,181 @@
 {
-  "total": 218,
-  "s_plus_count": 46,
+  "total": 222,
+  "s_plus_count": 47,
   "sites": [
-    "Packaging Digest",
-    "日経xTrend",
-    "Food Dive",
+    "朝日グループYouTube",
     "日経新聞",
-    "朝日グループYouTube"
+    "日経xTrend"
   ],
   "regions": [
-    "北美",
     "日本"
   ],
   "category_stats": {
-    "新产品": 65,
-    "其他": 100,
-    "渠道新物种": 6,
+    "品牌故事": 18,
+    "其他": 101,
+    "新包装": 7,
     "联名营销": 10,
-    "品牌故事": 16,
+    "新产品": 65,
+    "渠道新物种": 6,
     "并购融资": 2,
     "营销创新": 12,
-    "新包装": 6,
     "新原料": 1
   },
-  "last_updated": "2026-12-01 05:47",
-  "last_updated_iso": "2026-12-01T05:47:17.416463+08:00",
+  "last_updated": "2026-12-02 00:47",
+  "last_updated_iso": "2026-12-02T00:47:36.062002+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "市場創造は課題解決から自分思考へ レイ・イナモト氏×遠山正道氏対談",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01520/00003/?n_cid=nbpnxr_rss",
+      "summary": "生成AIの登場によって、多くの課題は技術で解決できるようになりつつある。一方で、人々が共感するブランドや新しい価値は、どこから生まれるのだろうか。ニューヨークを拠点に活躍するI&amp;CO創業者のレイ・イナモト氏と、「Soup Stock Tokyo」「PASS THE BATON」など数々の事業を生み出してきた遠山正道氏が対談。なぜ人は機能ではなく意味に共感するのか。個人の価値観や世界観はどのように市場へと発展するのか。AI時代の創造性と新市場創造の本質について語り合った。",
+      "published_at": "2026-12-02T00:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 2
+        },
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-02T00:47:23+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "福島県北部で開業のイオンモール伊達が盛況 来訪者の2割が50km超",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01501/00007/?n_cid=nbpnxr_rss",
+      "summary": "福島県伊達市に大型商業施設「イオンモール伊達」が開業し、広域から多くの人を集めた。一方、東京ドームでは人気ゲーム配信者が集う大型イベントが開催された。人流データから、それぞれの集客圏や来訪者の属性を探る本連載では、NTTドコモの「モバイル空間統計」を用い、2026年11月24～29日の人々の動きを読み解く。",
+      "published_at": "2026-12-02T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-02T00:47:23+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "激変社会の「分からなさ」を形に パッケージデザイナー10人が挑戦",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00947/00337/?n_cid=nbpnxr_rss",
+      "summary": "パッケージデザイナー有志による展覧会「パッケージ幸福論2026『なんだかわからなくなってます。』」が東京・南青山のGallery 5610 で2026年10月18日から11月3日まで開催され、注目を集めた。急激に変化する社会の中で感じる「分からなさ」をテーマに、10人のデザイナーがそれぞれの関心事や問題意識と向き合い、独自の表現を試みた。",
+      "published_at": "2026-12-02T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-02T00:47:23+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "タコスブームの正体とは？ 沖縄発の行列店が示す邪道な「進化系」",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01146/00017/?n_cid=nbpnxr_rss",
+      "summary": "行列が生まれるところに、次なるヒットの芽がある。人々が時間を惜しまずに並びたくなる店の秘密を探る連載「行列のできるトレンド研究所」。第18回は、沖縄発のイノベーティブタコス専門店「Blue Entrance Kitchen」を取り上げる。肉汁とチーズがあふれる「飲めるタコス」が人気を集め、ピーク時には200人超の行列ができるという。その人気の秘密から、広がりを見せるタコスブームの背景を探った。",
+      "published_at": "2026-12-02T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-02T00:47:23+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "館山のバーガー店が成功 ChatGPTを相棒に62歳の元SEが未経験で開業",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01523/00003/?n_cid=nbpnxr_rss",
+      "summary": "飲食店未経験の会社員が、無料の生成AI「ChatGPT」を相棒に開業した、千葉県館山市のハンバーガー店「伏姫BURGER」が人気を集めている。レシピ開発を中心に、店頭販促物の制作から開業などの法的手続きまで、ChatGPTを“右腕”として使いこなした。生み出したのは、地元食材を使った人気メニューの数々。相談相手が少ない環境で、生成AIを頼れる“相棒”にするためにはどうすればいいのか。58歳で地方移住した元システムエンジニアの実践からヒントを探る。",
+      "published_at": "2026-12-02T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-02T00:47:23+08:00"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "未来のレモンサワー×攻殻機動隊 TGITS WEBCM「荒巻大輔×バトー」篇 15秒",
+      "url": "https://www.youtube.com/watch?v=eC0XhUPai30",
+      "summary": "未来のレモンサワー×攻殻機動隊 THE GHOST IN THE SHELL WEBCM「荒巻大輔×バトー」篇 15秒 ▼未来のレモンサワー ブランドサイト https://www.asahibeer.co.jp/brand/osakenomirai/ ▼未来のレモンサワー×攻殻機動隊 THE GHOST IN THE SHELL コラボキャンペーンサイト https://mirailemon-campaign-gits.jp/",
+      "published_at": "2026-12-01T01:00:05Z",
+      "is_s_plus": true,
+      "s_plus_reason": "コラボ",
+      "categories": [
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 2
+        },
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "联名营销",
+      "scraped_at": "2026-12-02T00:47:36+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i2.ytimg.com/vi/eC0XhUPai30/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -69,6 +219,50 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-01T05:47:02+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "Minimal創業12年目、初めて新ブランドを立ち上げます。｜山下貴嗣_Minimalチョコレート",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5pdjdaOWRiRU0zQ1BrMGVrdU5hSS1PN01sNEVOcC1PZ3Q2dEdTN0hSd2ZPazRLaUhtdEg1eFh1U1ZONV9VZlFiRWNxNThMeUJ5SmF3?oc=5",
+      "summary": "Minimal創業12年目、初めて新ブランドを立ち上げます。｜山下貴嗣_Minimalチョコレート&nbsp;&nbsp;日経COMEMO",
+      "published_at": "2026-11-30T15:00:30Z",
+      "is_s_plus": true,
+      "s_plus_reason": "初めて",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 2
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-02T00:47:21+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "イオンでも定着「ブラックフライデー」 年間で最も売れる商戦に",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE15bDBIRkNYWUY4UmtqWnhqM3VISHMtRTJLci1aMGJTMlB5elRvLWVsbVBSZFl0M1pURWRadldnT09BZHI2TktZVG9OXzEwSWxuUzFLWmRnUlp1SjNPMUxTZ19iTjdaeUJHcHJ5UklGSQ?oc=5",
+      "summary": "イオンでも定着「ブラックフライデー」 年間で最も売れる商戦に&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-11-30T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-02T00:47:21+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4937,50 +5131,6 @@
       "channel_name": "朝日グループYouTube"
     },
     {
-      "site_name": "Packaging Digest",
-      "site_name_en": "Packaging Digest",
-      "region": "北美",
-      "positioning": "包装&设计",
-      "title": "Boxed Beer Elevates Packaging Design",
-      "url": "https://www.packagingdigest.com/beer-wine-spirits/boxed-beer-elevates-packaging-design",
-      "summary": "Goose Island’s limited-edition Triple Barrel Stout pairs three years of barrel aging with a carton inspired by charred oak and wood grain.",
-      "published_at": "2026-10-30T19:48:29Z",
-      "is_s_plus": true,
-      "s_plus_reason": "limited-edition",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-31T14:25:17+08:00"
-    },
-    {
-      "site_name": "Packaging Digest",
-      "site_name_en": "Packaging Digest",
-      "region": "北美",
-      "positioning": "包装&设计",
-      "title": "Brews, Schools, and Their Packaging Designs",
-      "url": "https://www.packagingdigest.com/beer-wine-spirits/brews-schools-and-their-packaging-designs",
-      "summary": "Four college-brewery partnerships turn beer cans into school-spirit-boosting showcases this fall.",
-      "published_at": "2026-10-30T18:19:14Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-10-31T14:25:17+08:00"
-    },
-    {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
       "region": "日本",
@@ -5023,50 +5173,6 @@
       ],
       "primary_category": "新产品",
       "scraped_at": "2026-11-05T15:29:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "食品・飲料（55ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBrdktlRnR3VFlaSW5RRjhkRWxxUDdwamd5cWtMYm5zVDh1My1mUnNOSTFwM3h4VXY5RU12MF8tdHNrWWJLR3kxYVRvX29ra2pyQkNza1VXWG9ZcHl1UkVELUxTU2cxUQ?oc=5",
-      "summary": "食品・飲料（55ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-17T22:10:21Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-31T22:54:14+08:00"
-    },
-    {
-      "site_name": "Food Dive",
-      "site_name_en": "Food Dive",
-      "region": "北美",
-      "positioning": "行业分析",
-      "title": "Hershey warns consumer financial stress could weigh on Halloween sales",
-      "url": "https://www.fooddive.com/news/hershey-halloween-candy-sales-inflation/873196/",
-      "summary": "CEO Kirk Tanner said the final days leading up to the holiday will be “really critical.”",
-      "published_at": "",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-10-31T14:25:14+08:00"
     }
   ]
 }
