@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-01T03:52:19",
+  "last_updated": "2026-12-02T00:47:21",
   "retention_days": 7,
-  "total": 843,
+  "total": 847,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 774,
+  "b_count": 778,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,6 +36,61 @@
   ],
   "articles": [
     {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "Asahi Group Philosophy（グループ理念）",
+      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
+      "published_at": "2026-12-01T00:00:00",
+      "summary": "2026年12月期 第3四半期 決算業績について",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-and-uncf-celebrate-37th-annual-dr-martin-luther-king-jr-holiday-breakfast",
+      "published_at": "2026-12-01T00:00:00",
+      "summary": "General Mills and UNCF Celebrate 37th Annual Dr. Martin Luther King Jr. Holiday Breakfast",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.01日清食品ホールディングス会社人事について",
+      "url": "https://cdn.nissin.com/gr-documents/attachments/news_posts/14009/954da15c921f88f9/original/20261201-2.pdf",
+      "published_at": "2026-12-01T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.01湖池屋「内容量はなんと2倍!? たっぷりぎっしりＷパック ポテトチップス プレゼントキャンペーン」(12月1日より開始)",
+      "url": "https://www.nissin.com/jp/news/14008/",
+      "published_at": "2026-12-01T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ajinomoto",
+      "brand_cn": "味之素",
+      "region": "日本",
+      "title": "味の素㈱ 人事異動のお知らせ",
+      "url": "https://news.ajinomoto.co.jp/2026/12/2026_12_01.pdf",
+      "published_at": "2026-12-01T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -54,17 +109,6 @@
       "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1130_01.pdf",
       "published_at": "2026-11-30T00:00:05",
       "summary": "",
-      "level": "B",
-      "level_reason": "企业动态"
-    },
-    {
-      "brand": "Asahi",
-      "brand_cn": "朝日",
-      "region": "日本",
-      "title": "Asahi Group Philosophy（グループ理念）",
-      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-11-30T00:00:00",
-      "summary": "2026年12月期 第3四半期 決算業績について",
       "level": "B",
       "level_reason": "企业动态"
     },
