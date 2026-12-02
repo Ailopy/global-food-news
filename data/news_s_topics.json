@@ -1,28 +1,156 @@
 {
-  "total": 222,
-  "s_plus_count": 47,
+  "total": 215,
+  "s_plus_count": 44,
   "sites": [
-    "日経xTrend",
     "日経新聞",
+    "日経xTrend",
     "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "品牌故事": 18,
-    "其他": 101,
+    "新产品": 65,
+    "其他": 98,
+    "品牌故事": 14,
     "新包装": 7,
     "联名营销": 10,
-    "新产品": 65,
     "渠道新物种": 6,
     "并购融资": 2,
     "营销创新": 12,
     "新原料": 1
   },
-  "last_updated": "2026-12-02 14:18",
-  "last_updated_iso": "2026-12-02T14:18:23.473352+08:00",
+  "last_updated": "2026-12-03 06:11",
+  "last_updated_iso": "2026-12-03T06:11:46.727224+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ファミマ、ローソンに先行 セブンのAI商品開発、AIに任せない領域も",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01523/00004/?n_cid=nbpnxr_rss",
+      "summary": "コンビニエンスストア各社でAIを活用した商品開発が進む。2026年9月、ファミリーマートとローソンが、AIの提案を基に開発したスイーツをほぼ同時に発売した。ファミリーマートはサツマイモとキャラメルソースを組み合わせたカヌレ、ローソンはピクルス風味のレモンタルトなどだ。一方、AIを活用した商品開発では一歩出遅れたかに見えたセブンイレブンだが、実は25年から独自の商品開発AIツールを導入していた。他の2社と何が違うのか。業界最大手によるAI活用の実態を探る。",
+      "published_at": "2026-12-03T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-03T06:11:33+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "Salesforceが9000億円で買収するBraze CEOが語る AI時代に必要なセンス",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02004/?n_cid=nbpnxr_rss",
+      "summary": "米Salesforceによる買収合意を発表した米Braze。顧客エンゲージメント基盤として成長してきた同社は、AI時代にマーケターへどのような価値を提供しようとしているのか。共同創業者兼CEOのビル・マグヌソン氏に、顧客エンゲージメントの未来とマーケターに求められる役割を聞いた。",
+      "published_at": "2026-12-03T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "并购融资",
+          "icon": "💼",
+          "color": "#b45309",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-03T06:11:33+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00109/00245/?n_cid=nbpnxr_rss",
+      "summary": "米国のブラックフライデーで、AIを経由した小売りサイトへの流入が倍増したことが明らかになった。AIエージェントによる代理購入も、調査対象の小売事業者の半数超で確認された。そこで最も存在感を示したのは米Meta Platformsの「Muse」だ。Forterによると、1週間の商戦で検出されたAIによる注文件数で、Museがトップに立った。AIコマースの実情が、リアルな商戦のデータから見えてきた。",
+      "published_at": "2026-12-03T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-03T06:11:33+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "ファミマ、ローソンに先行 セブンのAI商品開発、AIに任せない領域も",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE03dGpoTUFiX2FSVW43bFFsYXpaamRSSk9aQVVXRnRtLVFKTWdvRk5NaTdSSnE4M0M4cVFHMW5RU0h2YTQ1eGRkbjczWUFhSUFWTkRNUURDemVybG9HOGl3bmdoRzNwQQ?oc=5",
+      "summary": "ファミマ、ローソンに先行 セブンのAI商品開発、AIに任せない領域も&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-02T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-03T06:11:31+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNd1FtSE0yNHJNM0haQVBBTVNmY3B6eUFyU3o4bW14VGl1ZmZpclFmSVJwTnlpbGN0TlpnVFN1Y3Z5YUdNUmF6MVVFa2RhLXBMMXZjZlhWVmExa2p3SU9fVy1qLUhEbzJLVU1xajJRLXNzNGNsbkNvR0VoUFFSM2VmU1lTRU1EUlhjRUYzNXFKRWMtdzRkc1E?oc=5",
+      "summary": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-02T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-03T06:11:31+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -4855,160 +4983,6 @@
       "channel_name": "朝日グループYouTube"
     },
     {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "AIの主戦場は“エージェント”へ 米大手4社の一斉参入でマーケが大変革",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01502/00003/?n_cid=nbpnxr_rss",
-      "summary": "激烈な生成AIサービスの競争に今、大きな変革期が訪れている。「最も賢い答えを返すか」から、「仕事や生活の情報を預けてもらえるか」へと主戦場が移りつつあるのだ。各社は、常時稼働し生活者やビジネスパーソンに伴奏する「パーソナルAIエージェント」の開発を急ぎ、主導権を握るつばぜり合いが勃発。米OpenAI、Google、Anthropic、そこにMetaも加わった乱戦。果たして勝負の行方は……。",
-      "published_at": "2026-11-02T00:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-01T23:34:42+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "“逆境”セブン、商品本部・女性トップが明かす「我々が考えていること」",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00373/?n_cid=nbpnxr_rss",
-      "summary": "2026年8月、セブンイレブンの弁当が話題をさらった。従来は蓋が透明だった弁当容器を、実際の中身は見えないものに切り替えたのだ。“業界の常識”に逆らったにもかかわらず、この商品は大ヒットを記録した。近年は「競合に比べて勢いを欠く」と評されることもあるセブンだが、この一手はまさに画期的。セブンは変わり始めているのか、それとも一過性のヒットを生んだだけなのか。セブン-イレブン・ジャパン商品本部のトップに話を聞いた。",
-      "published_at": "2026-11-02T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "大ヒット",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-01T23:34:42+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "「トモコレ」13年ぶり新作が“郷愁消費”でヒット 推しとの疑似生活も",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00371/?n_cid=nbpnxr_rss",
-      "summary": "自分や友人、家族などとそっくりのキャラクターをつくって、彼らが生活する様子を画面越しに観察したり、世話をしたり――。2026年4月に発売された、Nintendo Switchソフト「トモダチコレクション わくわく生活」が世界セルスルー（小売店から消費者への実売数）800万本以上（26年8月5日時点、任天堂公表）とヒットしている。やり込み要素のない「眺める」だけのゲームが、これほど支持されているのはなぜか。",
-      "published_at": "2026-11-02T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-01T23:34:42+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "Apple、新型「MacBook Pro」14インチモデル発売 未来消費カレンダー",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00480/00253/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンド「未来消費カレンダー」は、将来話題となりそうな新製品、新施設、商戦・イベントなどの予定を一覧できるサービスだ。新着情報を毎週更新している。2026年11月6日「Apple、新型『MacBook Pro』14インチモデル発売」ほか14件の情報を追加した。",
-      "published_at": "2026-11-02T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "話題",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 2
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-01T23:34:42+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ポケモン新イベント「XP」、米国で世界大会と同時開催 混雑という課題も",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01184/00093/?n_cid=nbpnxr_rss",
-      "summary": "2026年8月に開催された「ポケットモンスター」シリーズのゲーム世界大会「ポケモンワールドチャンピオンシップス」。4競技で日本勢が世界チャンピオンに輝く活躍で、大会自体も盛り上がった。同大会が例年と異なったのは、新たなファン向けイベント「ポケモンXP」を同時開催したこと。会場には事前の抽選に当たった約5万人が来場した。ただ、人気ゆえに混雑という課題もあった。",
-      "published_at": "2026-11-02T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-01T23:34:42+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "1位は「カンロの『1万円のあめ』が9時間で完売 ギフトで価値の再定義に成功」 ちょうど1年前振り返りランキング",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00137/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年11月2日～29日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
-      "published_at": "2026-11-02T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "完売",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-01T23:34:42+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "AIの主戦場は“エージェント”へ 米大手4社の一斉参入でマーケが大変革",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORm4ycTMtOEFvZ2JUWVA2c2h5N0VseFhINHY1cVBDdlNwdXpjM0l0RmxNWFdFSnZSeXBpY05LQjBKX1d3aHM4bjFZcWFORVFfTjBWbXRWcFNHX2kta21ta2FrZjRaWnZPX0J1clJUVTJPcUpUSnE1a2tiSU1NYWx4X3B1QVBmd2dveEtj?oc=5",
-      "summary": "AIの主戦場は“エージェント”へ 米大手4社の一斉参入でマーケが大変革&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-01T15:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-01T23:34:39+08:00"
-    },
-    {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
       "region": "日本",
@@ -5029,128 +5003,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-02T14:58:08+08:00"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 山田杏奈」篇 15秒",
-      "url": "https://www.youtube.com/watch?v=O1_KMqLUqQk",
-      "summary": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 山田杏奈」篇 15秒 出演者：山田杏奈 楽曲：ONE OK ROCK / We are ▼アサヒスーパードライ ブランドサイト https://www.asahibeer.co.jp/superdry/",
-      "published_at": "2026-10-31T15:17:12Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-01T23:34:57+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i4.ytimg.com/vi/O1_KMqLUqQk/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 横浜流星」篇 15秒",
-      "url": "https://www.youtube.com/watch?v=_uTf61DgGAY",
-      "summary": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 横浜流星」篇 15秒 出演者：横浜流星 楽曲：ONE OK ROCK / We are ▼アサヒスーパードライ ブランドサイト https://www.asahibeer.co.jp/superdry/",
-      "published_at": "2026-10-31T15:17:09Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-01T23:34:57+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i4.ytimg.com/vi/_uTf61DgGAY/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 長澤まさみ」篇 15秒",
-      "url": "https://www.youtube.com/watch?v=MB7YIIQe8yA",
-      "summary": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 長澤まさみ」篇 15秒 出演者：長澤まさみ 楽曲：ONE OK ROCK / We are ▼アサヒスーパードライ ブランドサイト https://www.asahibeer.co.jp/superdry/",
-      "published_at": "2026-10-31T15:17:07Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-01T23:34:57+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i2.ytimg.com/vi/MB7YIIQe8yA/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 阿部寛」篇 15秒",
-      "url": "https://www.youtube.com/watch?v=wg2_HnlRxgo",
-      "summary": "アサヒスーパードライ TVCM「刷新 BEER is DRY! ビールのど真ん中へ。 阿部寛」篇 15秒 出演者：阿部寛 楽曲：ONE OK ROCK / We are ▼アサヒスーパードライ ブランドサイト https://www.asahibeer.co.jp/superdry/",
-      "published_at": "2026-10-31T15:17:04Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-01T23:34:57+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i4.ytimg.com/vi/wg2_HnlRxgo/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "トランプ関税は誰が負担したのか？ 米国の企業と消費者に跳ね返ったコスト",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vbmVpcGt0WVBGbm04T2Eyck5YbUt6elp6VVJ4V29wNWZNMkFRc1U4UElzQ0tGN0tjWnYzUEZXY2Fna01KQTAyQXBTaVRQM2pfVG1GSkR3aC1YTWFjMUFwdEltOW5mZW5HUGctNw?oc=5",
-      "summary": "トランプ関税は誰が負担したのか？ 米国の企業と消費者に跳ね返ったコスト&nbsp;&nbsp;日経BOOKプラス",
-      "published_at": "2026-10-28T20:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-01T14:58:28+08:00"
     },
     {
       "site_name": "日経新聞",
