@@ -1,7 +1,235 @@
 {
-  "last_updated": "2026-12-01T18:18:06.936715+08:00",
-  "total": 15485,
+  "last_updated": "2026-12-02T09:39:22.745832+08:00",
+  "total": 15521,
   "articles": [
+    {
+      "id": "97a1cd0879cc151e",
+      "title": "青木フルーツ「2027年福袋」各ブランドで予約開始　ジュース10杯分やタルトチケット5枚、フルーツ詰め合わせも",
+      "summary": "青木フルーツは12月1日、各ブランドの2027年「福袋」の予約受付を、オンラインショッピングサイト「アオキフルーツオンライン」などで順次開始した。 今年のテーマは「ふふふ♪なフルーツ生活」。「福袋」の“福”とフレッシュな...",
+      "url": "https://www.ssnp.co.jp/etc/714298/",
+      "published_at": "2026-12-02T09:19:11+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "59d033448bf7187c",
+      "title": "【2026年12月第1週】コンビニおにぎり・コンビニ手巻寿司の新商品！海老マヨやカニカマ寿司など冬の新作まとめ",
+      "summary": "12月がスタートし、コンビニのおにぎり・手巻き寿司コーナーに新商品が一斉に登場しました。地域限定ならではの素材を活かしたおむすびから、個性的な具材の手巻き寿司…",
+      "url": "https://mognavi.jp/news/matome/gen-newProduct-31264/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-02T09:15:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "8baeb90881abc7e8",
+      "title": "「登板」 高砂香料工業 代表取締役社長 水野直樹氏 収益性改善と海外事業拡大を 鎌倉に新研究所、中国に新工場",
+      "summary": "去る6月に高砂香料工業の代表取締役社長・執行役員に就任した水野直樹氏（一部既報）。水野氏は11月24日に開催した2027年3月期第2四半期業績発表会で「社長に就任して改めて意識することは、創業精神である、技術立脚の精神 […] ソース",
+      "url": "https://shokuhin.net/161048/2026/12/02/kakou/sozai/",
+      "published_at": "2026-12-02T09:08:39+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "f17919b069c389f3",
+      "title": "手延べ麺&乾麺版",
+      "summary": "・市場規模2.1％縮小 原料・資材高騰、春に価格改定続く ・コスト上昇受け全商品で価格改定 140周年へ商品開発を加速 兵庫県手延素麺協同組合 三木秀敏理事長 特集記事タイトル一覧はこちら→ *当記事は電子版でも閲覧でき […] ソース",
+      "url": "https://shokuhin.net/161046/2026/12/02/toku-info/",
+      "published_at": "2026-12-02T09:00:39+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "2dfa06441033ee80",
+      "title": "【2026年11月第4週】ヨーグルトランキング1位は湯田牛乳のギリシャヨーグルト！久しぶりランクインや急上昇商品も多数まとめ",
+      "summary": "2026年11月第4週のヨーグルトランキングが出揃いました。定番の人気商品から久しぶりのランクインまで、今週も個性豊かなラインナップが顔を揃えています。クチコ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31233/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-02T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "12b380400b373171",
+      "title": "包装餅特集",
+      "summary": "「1㎏千円」限界価格に到達 中～小容量シフト強まる 原料米は最高値「がまんの年」 ◇ ◇ ・朝食需要広がり手ごたえ 中間容量の拡大に懸念も サトウ食品社長 佐藤元氏（全国餅工業協同組合理事長） ◇ ◇ ・サト […] ソース",
+      "url": "https://shokuhin.net/161043/2026/12/02/toku-info/",
+      "published_at": "2026-12-02T08:52:49+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "a851dbb46b2a2473",
+      "title": "コカ・コーラはなぜ水源を守るのか　「沖縄の水がめ」で赤土流出対策も支援",
+      "summary": "日本コカ・コーラと沖縄コカ・コーラボトリングは12月1日、沖縄県国頭(くにがみ)村と水資源保全に関する連携協定を締結した。浦添工場周辺流域の水資源保全に向け、従来の森林保全に加え、農地からの赤土流出防止にも取り組む。 コ...",
+      "url": "https://www.ssnp.co.jp/beverage/714285/",
+      "published_at": "2026-12-02T07:55:22+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "d41e361880f42246",
+      "title": "病気の子どもに付き添う家族を「食」で支援　ロナルド・マクドナルド・ハウス",
+      "summary": "〈「平日毎日ミール」を2028年までに全国展開へ、食品企業などの寄付が支えに〉 病気の子どもに付き添う家族を支える公益財団法人ロナルド・マクドナルド・ハウス・ジャパンが、食事支援を強化している。同財団は、家族が病院のそば...",
+      "url": "https://www.ssnp.co.jp/foodservice/713686/",
+      "published_at": "2026-12-02T07:00:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "416614768f72dbdd",
+      "title": "今週新発売のコンビニホットスナックまとめ！『グラタンコロッケ』、『うさぎのピザまん』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックファミリーマート グラタンコロッケ宮城県蔵…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120201/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-02T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "f35313634b4b9da9",
+      "title": "Gambit Pivots From Consumer Food Robots and Brings on a Celebrity CPO in Martha Stewart. Was This The Right Move?",
+      "summary": "When I wrote about Gambit Robotics at the beginning of 2026, the company was preparing to launch a Kickstarter campaign for an AI sous chef that would watch your stove […]",
+      "url": "https://thespoon.tech/gambit-pivots-from-consumer-food-robots-and-brings-on-a-celebrity-cpo-in-martha-stewart-was-this-the-right-move/",
+      "published_at": "2026-12-02T02:55:40+08:00",
+      "source": "The Spoon",
+      "region": "欧美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "e1bc5cd8e310de1e",
+      "title": "GLP-1s Poised to Hit More Households in 2027",
+      "summary": "The post GLP-1s Poised to Hit More Households in 2027 appeared first on The Food Institute .",
+      "url": "https://foodinstitute.com/premium-primary/glp-1s-poised-hit-more-households-2027/?utm_source=rss&utm_medium=rss&utm_campaign=glp-1s-poised-hit-more-households-2027",
+      "published_at": "2026-12-02T01:12:46+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "f1829d94c44f26ca",
+      "title": "Third-Party Delivery Apps Are Eating Restaurant Profits",
+      "summary": "Third-party food delivery platforms: Hungry consumers love them; restaurant franchise owners hate what they’re doing to the bottom line. The post Third-Party Delivery Apps Are Eating Restaurant…",
+      "url": "https://foodinstitute.com/focus/third-party-delivery-apps-are-eating-restaurant-profits/?utm_source=rss&utm_medium=rss&utm_campaign=third-party-delivery-apps-are-eating-restaurant-profits",
+      "published_at": "2026-12-02T00:00:09+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "f55f0425ccea94c9",
+      "title": "Coca-Cola hires pharma vet for CFO",
+      "summary": "The beverage giant is breaking from its typical practice of appointing insiders, analysts noted.",
+      "url": "https://www.fooddive.com/news/cocacola-grants-new-cfo-10m-stock-cash-awards-beverage-capex/875973/",
+      "published_at": "2026-12-01T23:01:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "2e48e6241a1a55ab",
+      "title": "Maolac reports clinical benefits of bovine colostrum ingredient MaolactinGI for gut health",
+      "summary": "A 12-week clinical study found that Maolac’s AI-selected bovine colostrum ingredient MaolactinGI significantly improved digestive symptoms and gut-related quality of life at a daily dose of 500 mg",
+      "url": "https://nutraceuticalbusinessreview.com/maolac-clinical-benefits-bovine-colostrum-ingredient-maolactingi-gut-health",
+      "published_at": "2026-12-01T22:53:00+08:00",
+      "source": "Nutraceutical Business Review",
+      "region": "欧洲",
+      "category": "功能性食品",
+      "level": "B",
+      "language": "en"
+    },
+    {
+      "id": "99afe68eceeb03df",
+      "title": "General Mills brings Cinnamon Toast Crunch to the snack aisle",
+      "summary": "The Big Squares, which are three times the size of the original, come in a resealable pouch for on-the-go consumers.",
+      "url": "https://www.fooddive.com/news/cinnamon-toast-crunch-snack-cereal-general-mills/875900/",
+      "published_at": "2026-12-01T22:00:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "d9a824636c3209d7",
+      "title": "Ferrero’s Blue Bunny overhauls ingredients list in 10 most popular flavors",
+      "summary": "The ice cream brand’s new recipes reduced their ingredient lists from 20 to seven, with natural colors and flavors and no high-fructose corn syrup.",
+      "url": "https://www.fooddive.com/news/ferrero-reformulation-ingredients-make-america-healthy-again/875888/",
+      "published_at": "2026-12-01T22:00:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "715c4cbde516f6f5",
+      "title": "Eating less, needing more: the rise of the GLP-1 ally",
+      "summary": "How targeted nutrition products can help GLP-1 users maintain muscle, address nutritional gaps and support overall wellbeing while eating less",
+      "url": "https://nutraceuticalbusinessreview.com/eating-less-needing-more-the-rise-of-the",
+      "published_at": "2026-12-01T19:46:00+08:00",
+      "source": "Nutraceutical Business Review",
+      "region": "欧洲",
+      "category": "功能性食品",
+      "level": "B",
+      "language": "en"
+    },
+    {
+      "id": "c5657d65bde8a6ec",
+      "title": "CogniSHIELD Global wins two accolades at Biotech Breakthrough Awards",
+      "summary": "The Nutraceutical Company of the Year and Nourish recognitions follow the launch of CogniSHIELD ADVANCED, which adds clinically proven Cognizin Citicoline to fisetin, ipriflavone and quercetin for…",
+      "url": "https://nutraceuticalbusinessreview.com/cognishield-global-wins-two-awards-biotech-breakthrough",
+      "published_at": "2026-12-01T19:03:00+08:00",
+      "source": "Nutraceutical Business Review",
+      "region": "欧洲",
+      "category": "功能性食品",
+      "level": "B",
+      "language": "en"
+    },
+    {
+      "id": "af981f23a6b201d3",
+      "title": "テイクアウトスイーツのトレンド人気ランキング！",
+      "summary": "もぐナビ編集部です！今回ご紹介するのは「テイクアウトスイーツ」の最新・注目度ランキングです♪（2026年11月27日更新）食品クチコミサイト「もぐナビ」に投稿…",
+      "url": "https://mognavi.jp/news/matome/gen-tabetaiCategoryRanking-31132/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T18:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
     {
       "id": "fd6c4fae696f8149",
       "title": "テイクアウトスイーツのトレンド人気ランキング！",
@@ -36,6 +264,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "f4cbded20213e4bd",
+      "title": "今週新発売の菓子パン🍫まとめ！『あまおういちごのドーナツ』、『ふんわりスティック　北海道牛乳』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco あまおういちごのドーナツ 袋1個「あまおういちご」企画♪ …",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120108/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -147,6 +387,18 @@
       "language": "ja"
     },
     {
+      "id": "2b48a255e05a75ef",
+      "title": "今週新発売の菓子パン🍫まとめ！『うるおいブレッド　バター』、『バター餅風ケーキ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン うるおいブレッド バター 袋1個みずみずしいパン生地にバター…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120107/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "41449683ccb0ed47",
       "title": "今週新発売の菓子パン🍫まとめ！『うるおいブレッド　バター』、『バター餅風ケーキ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン うるおいブレッド バター 袋1個みずみずしいパン生地にバター…",
@@ -177,6 +429,18 @@
       "url": "https://shokuhin.net/161038/2026/12/01/kakou/reishoku/",
       "published_at": "2026-12-01T14:13:25+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "e06b84fd13b3aab7",
+      "title": "今週新発売の菓子パン🍫まとめ！『ホワイトチョコッペ』、『ドイツロール』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン ホワイトチョコッペ 袋1個ふんわりコッペパンにホワイトチョコ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120106/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T13:31:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -291,6 +555,30 @@
       "language": "en"
     },
     {
+      "id": "5e1586451d1ffc34",
+      "title": "FI Fast Break audio news: Dec. 2, 2026",
+      "summary": "In this week's food industry news in 2 minutes, we discuss how GLP-1 drugs reduce users' alcohol consumption. The post FI Fast Break audio news: Dec. 2, 2026 appeared first on The Food Institute .",
+      "url": "https://foodinstitute.com/podcast/fi-fast-break-audio-news-dec-2-2026-2/?utm_source=rss&utm_medium=rss&utm_campaign=fi-fast-break-audio-news-dec-2-2026-2",
+      "published_at": "2026-12-01T13:00:40+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "e503a0b9e8a5b513",
+      "title": "【2026年11月第4週】カップうどん・そばランキング1位は赤いきつねでか盛！どん兵衛だし比べ北海道が急上昇まとめ",
+      "summary": "2026年11月第4週のカップうどん・そばランキングが出揃いました。秋から冬へと深まるこの季節、温かいカップ麺が恋しくなる方も多いのではないでしょうか。今週は…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31232/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T13:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "3e0e83ca192c0f2c",
       "title": "【2026年11月第4週】カップうどん・そばランキング1位は赤いきつねでか盛！どん兵衛だし比べ北海道が急上昇まとめ",
       "summary": "2026年11月第4週のカップうどん・そばランキングが出揃いました。秋から冬へと深まるこの季節、温かいカップ麺が恋しくなる方も多いのではないでしょうか。今週は…",
@@ -312,6 +600,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "7379af9a77e8af11",
+      "title": "今週新発売の菓子パン🍫まとめ！『生どーなつ　ごろごろリンゴカスタード』、『生ちゅろす　おいも』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン 生どーなつ ごろごろリンゴカスタード 袋1個生クリームを練り…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120105/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -363,6 +663,18 @@
       "language": "ja"
     },
     {
+      "id": "d08678db50138040",
+      "title": "【2026年11月第4週】カップ焼きそば・パスタランキング1位は一平ちゃん！急上昇商品も続々まとめ",
+      "summary": "2026年11月第4週のカップ焼きそば・パスタランキングが出揃いました。今週は定番の人気商品から急上昇の話題作まで、バラエティ豊かなラインナップとなっています…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31231/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T12:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "df2e02ccf46bbde9",
       "title": "【2026年11月第4週】カップ焼きそば・パスタランキング1位は一平ちゃん！急上昇商品も続々まとめ",
       "summary": "2026年11月第4週のカップ焼きそば・パスタランキングが出揃いました。今週は定番の人気商品から急上昇の話題作まで、バラエティ豊かなラインナップとなっています…",
@@ -399,6 +711,18 @@
       "language": "en"
     },
     {
+      "id": "353ca8e4c438a8bd",
+      "title": "今週新発売の菓子パン🍫まとめ！『ふんわりスティック　あまおう苺』、『とろけるチョコデニッシュ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco ふんわりスティック あまおう苺 袋4本食べやすい形状のステ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120104/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "bef811f953c23785",
       "title": "今週新発売の菓子パン🍫まとめ！『ふんわりスティック　あまおう苺』、『とろけるチョコデニッシュ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco ふんわりスティック あまおう苺 袋4本食べやすい形状のステ…",
@@ -411,11 +735,35 @@
       "language": "ja"
     },
     {
+      "id": "d8e9287db903a550",
+      "title": "【2026年11月第4週】スープ・カップ春雨・味噌汁・その他ランキング1位はスープはるさめ鶏白湯！急上昇商品続出まとめ",
+      "summary": "2026年11月第4週のスープ・カップ春雨・味噌汁ランキングが出揃いました。急上昇商品が目立つ今週は、定番の顔ぶれに加えて気になる新顔もランクイン。寒さが増す…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31200/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "ad968ad8c9a66b9d",
       "title": "【2026年11月第4週】スープ・カップ春雨・味噌汁・その他ランキング1位はスープはるさめ鶏白湯！急上昇商品続出まとめ",
       "summary": "2026年11月第4週のスープ・カップ春雨・味噌汁ランキングが出揃いました。急上昇商品が目立つ今週は、定番の顔ぶれに加えて気になる新顔もランクイン。寒さが増す…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31200/?utm_source=rss&utm_medium=mognavinews_20261201",
       "published_at": "2026-12-01T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "1cdaa95500ed0dd4",
+      "title": "今週新発売の菓子パン🍫まとめ！『抹茶小豆デニッシュ』、『白雪りんご』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco 抹茶小豆デニッシュ 袋1個抹茶とかのこの色合いも楽しめるデ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120103/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T10:46:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -471,11 +819,35 @@
       "language": "ja"
     },
     {
+      "id": "1c39f2259c3ef560",
+      "title": "【2026年11月第4週】インスタントラーメン・袋めんランキング1位はサッポロ一番みそ！急上昇商品続出まとめ",
+      "summary": "秋も深まる11月の第4週、インスタントラーメン・袋めんランキングに熱い注目が集まっています。定番の名作から、久しぶりに顔を見せた懐かしの一品まで、今週も個性豊…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31199/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "0414cf33e08ef568",
       "title": "【2026年11月第4週】インスタントラーメン・袋めんランキング1位はサッポロ一番みそ！急上昇商品続出まとめ",
       "summary": "秋も深まる11月の第4週、インスタントラーメン・袋めんランキングに熱い注目が集まっています。定番の名作から、久しぶりに顔を見せた懐かしの一品まで、今週も個性豊…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31199/?utm_source=rss&utm_medium=mognavinews_20261201",
       "published_at": "2026-12-01T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "ddb380b61714972e",
+      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『旨塩だれの炙り豚カルビ弁当　麦入りご飯』、『ちいかわ　三ツ星のオムライス』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。今週新発売のコンビニ寿司・コンビニ弁当ローソン 旨塩だれの炙り豚カルビ弁…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120102/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T09:46:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -516,6 +888,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "ffd4531da94d4e7f",
+      "title": "【2026年11月第4週】カップラーメンランキング1位はカップヌードル！味噌・辛旨が急上昇まとめ",
+      "summary": "2026年11月第4週のカップラーメンランキングが出揃いました。冬に向けて温かい一杯が恋しくなるこの季節、定番の名品から久しぶりに顔を見せた話題作まで、バラエ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31198/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -588,6 +972,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "d6af3d8b159a08e2",
+      "title": "今週新発売の菓子パン🍫まとめ！『ジャンボむしケーキ　はちみつ』、『ジャンボむしケーキ　いちごミルク』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パン木村屋 ジャンボむしケーキ はちみつ 袋1個毎日の小さな甘やかし。はち…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120101/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-12-01T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -735,11 +1131,35 @@
       "language": "en"
     },
     {
+      "id": "baff79b16cff3d02",
+      "title": "レトルトカレーのトレンド人気ランキング！",
+      "summary": "もぐナビ編集部です！今回ご紹介するのは「レトルトカレー」の最新・注目度ランキングです♪（2026年11月27日更新）食品クチコミサイト「もぐナビ」に投稿された…",
+      "url": "https://mognavi.jp/news/matome/gen-tabetaiCategoryRanking-31099/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-11-30T18:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "1f4e1b7269d6de86",
       "title": "レトルトカレーのトレンド人気ランキング！",
       "summary": "もぐナビ編集部です！今回ご紹介するのは「レトルトカレー」の最新・注目度ランキングです♪（2026年11月27日更新）食品クチコミサイト「もぐナビ」に投稿された…",
       "url": "https://mognavi.jp/news/matome/gen-tabetaiCategoryRanking-31099/?utm_source=rss&utm_medium=mognavinews_20261201",
       "published_at": "2026-11-30T18:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "8adda0a2bdac7511",
+      "title": "今週新発売のおやつ🍩まとめ！『プレミアムロールケーキ　とろける２層のミルクティー』、『×　ゴディバ　どらもっち　ダブルショコラ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！おやつの新商品情報をお届けします。今週新発売の#おやつローソン Uchi Cafe’ プレミアムロールケーキ とろける2層のミ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026113008/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-11-30T17:31:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -864,6 +1284,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "1a8be7fe7b4c36d6",
+      "title": "今週新発売のコンビニホットスナックまとめ！『ファミから　麻辣味』、『からあげクン　黄金チキン味』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックファミリーマート ファミから 麻辣味花椒の…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026113007/?utm_source=rss&utm_medium=mognavinews_20261202",
+      "published_at": "2026-11-30T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
