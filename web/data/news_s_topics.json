@@ -2,9 +2,9 @@
   "total": 215,
   "s_plus_count": 44,
   "sites": [
+    "朝日グループYouTube",
     "日経新聞",
-    "日経xTrend",
-    "朝日グループYouTube"
+    "日経xTrend"
   ],
   "regions": [
     "日本"
@@ -20,8 +20,8 @@
     "营销创新": 12,
     "新原料": 1
   },
-  "last_updated": "2026-12-03 06:11",
-  "last_updated_iso": "2026-12-03T06:11:46.727224+08:00",
+  "last_updated": "2026-12-03 18:49",
+  "last_updated_iso": "2026-12-03T18:49:11.155487+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -150,6 +150,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-03T06:11:31+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rTWh4eGFKaUJJRUZzbGh2ZlBYNndYR1hKODV3OVB4bTR4LXM2T2JwM2Zha1ZzaVhEVE8wakhIYmNvdHdHbXg1cWRLTm1MQ3l5TXpCWDIzMExueVZXdkt3OFlsY2Z3dw?oc=5",
+      "summary": "米商戦でAI経由の流入が2倍増 代理購入ではメタのMuseが首位に&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-02T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-03T18:48:54+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4981,28 +5003,6 @@
       "is_video": true,
       "video_thumbnail": "https://i2.ytimg.com/vi/UOE2GN-SvP8/hqdefault.jpg",
       "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "AIの主戦場は“エージェント”へ 米大手4社の一斉参入でマーケが大変革",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oeXJYWlVJQlV4TkJVbWQ3LVUxNm5sZTFjQWNnTWJQQXE4VHN3SXdkR2RVQWpNRkpjaGlJS2k2Nm5BYXM4UXMxcGVrYVRVNEFJUlVhWGZDZnhhaVRYclduTmhsXzAxdw?oc=5",
-      "summary": "AIの主戦場は“エージェント”へ 米大手4社の一斉参入でマーケが大変革&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-01T15:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-02T14:58:08+08:00"
     },
     {
       "site_name": "日経新聞",
