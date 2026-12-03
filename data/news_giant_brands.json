@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03T06:11:31",
+  "last_updated": "2026-12-03T11:37:36",
   "retention_days": 7,
-  "total": 848,
+  "total": 850,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 779,
+  "b_count": 781,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -35,6 +35,28 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "'밸런스밀 저당 도시락', 식단 관리의 시공간을 재정의하다Food2026.12.03",
+      "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/134",
+      "published_at": "2026-12-03T00:00:00",
+      "summary": "다양한 CJ제일제당의 소식과 업계 트렌드를 만나볼 수 있습니다",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "“밥도둑에서 시선도둑으로”… CJ제일제당, 무신사와 '스팸'을 시작으로 국민 식품 브랜드 IP 릴레이 협업...2026.12.03",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1864",
+      "published_at": "2026-12-03T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "CJ",
       "brand_cn": "希杰",
