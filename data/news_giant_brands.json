@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-04T09:35:04",
+  "last_updated": "2026-12-04T13:06:08",
   "retention_days": 7,
-  "total": 855,
+  "total": 856,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 786,
+  "b_count": 787,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -35,6 +35,17 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.04湖池屋「VIVANTポテトチップス -衝撃-薫る柚子胡椒 / -旨みの方舟-集結のコンソメ」(12月7日発売)",
+      "url": "https://www.nissin.com/jp/news/14010/",
+      "published_at": "2026-12-04T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "CJ",
       "brand_cn": "希杰",
