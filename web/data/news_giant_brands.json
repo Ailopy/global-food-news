@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-03T16:32:28",
+  "last_updated": "2026-12-04T09:35:04",
   "retention_days": 7,
-  "total": 854,
+  "total": 855,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 785,
+  "b_count": 786,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -164,6 +164,17 @@
       "url": "https://news.ajinomoto.co.jp/2026/12/2026_12_01.pdf",
       "published_at": "2026-12-01T00:00:00",
       "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/more-of-the-cheerios-you-love",
+      "published_at": "2026-12-01T00:00:00",
+      "summary": "More of the Cheerios You Love: New Protein Shakes Bring Honey Nut Cheerios Flavor and More to Convenient, Ready-to-Drink Format for the Whole Family",
       "level": "B",
       "level_reason": "企业动态"
     },
