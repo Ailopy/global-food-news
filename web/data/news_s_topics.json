@@ -1,28 +1,268 @@
 {
-  "total": 215,
-  "s_plus_count": 44,
+  "total": 223,
+  "s_plus_count": 46,
   "sites": [
-    "朝日グループYouTube",
+    "日経xTrend",
     "日経新聞",
-    "日経xTrend"
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "新产品": 65,
-    "其他": 98,
+    "新产品": 67,
+    "渠道新物种": 7,
+    "营销创新": 14,
+    "其他": 102,
     "品牌故事": 14,
     "新包装": 7,
-    "联名营销": 10,
-    "渠道新物种": 6,
+    "联名营销": 9,
     "并购融资": 2,
-    "营销创新": 12,
     "新原料": 1
   },
-  "last_updated": "2026-12-03 18:49",
-  "last_updated_iso": "2026-12-03T18:49:11.155487+08:00",
+  "last_updated": "2026-12-04 09:35",
+  "last_updated_iso": "2026-12-04T09:35:20.413233+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "JAXA参入！川崎重工、ローソンも挑む フィジカルAIでの日本の勝ち筋",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00001/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。AIの主戦場が、画面の中から現実世界へ移ろうとしている。カメラやセンサーで状況を捉え、物理法則を踏まえて自ら動く「フィジカルAI」は、工場・倉庫から家庭、医療・介護、コンビニまで活躍の場を広げる。鍵を握るのは、ロボットに仕事を教える質の高い学習データだ。整備された現場の多さと実装力に強みを持つ日本は、この競争で勝機をつかめるのか。2027年から50年まで、AIが仕事と生活を塗り替える未来を展望する。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "セブンの危機感 ファミマ200億円、ローソン4割増…アパレルの反撃策",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00377/?n_cid=nbpnxr_rss",
+      "summary": "2026年はコンビニエンスストアのアパレル競争が本格的に始まった年として、歴史に残りそうだ。この分野でファミリーマートが存在感を示す中、ローソンやセブンイレブンも力を入れ始めた。とりわけ、業界王者のセブンが26年秋に打ち出した戦略は注目だ。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "渠道新物种",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "想起は競合の半分でもシェア1位 味の素を勝利に導いた「店頭力」",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01487/00005/?n_cid=nbpnxr_rss",
+      "summary": "メーカーと流通の相互理解をテーマにした本連載、前回に引き続き味の素でマーケティングと営業を経験した岡本達也氏と対談した。広告で世界観を築いても、最後の店頭で途切れれば投資は機会損失になる。味の素がインドネシアで販売している風味調味料「Masako」は、第一想起では競合品の半分ほどにとどまるにも関わらず、マーケットシェアは1位だ。理由は「現金直売」で売り場を押さえる店頭力にある。一方、国内では新製品の配荷率が目標ですら4割に落ち込み、定着に時間がかかる調味料は最初から棚に並びにくい。店頭でブランドを育てるために、メーカーは何をすべきかを聞いた。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 2
+        },
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "并购融资",
+          "icon": "💼",
+          "color": "#b45309",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "経営学者が説く、AI×商品開発の「落とし穴」 ChatGPTは“無料版”も正解",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01523/00005/?n_cid=nbpnxr_rss",
+      "summary": "「画期的な新商品のアイデアを出して」。生成AIにそう頼んで、ありきたり、あるいは荒唐無稽な答えにがっかりした人は少なくないだろう。それは、頼み方が間違っているからだ。商品開発には、顧客課題の発見や、コンセプト設計、顧客の受容度検証など様々な工程があり、工程ごとに効果的なAIの使い方は異なる。イノベーションやアイデア創出などを研究する、京都先端科学大学准教授の鈴木貴之氏に、商品開発でAIを使いこなすためのポイントを聞いた。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "画期的",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "“鈍感”なバイヤーを動かすマーケ戦略 新顔ベーカリーの苦悩と工夫",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02002/?n_cid=nbpnxr_rss",
+      "summary": "日本進出2年目に入った米国のベーカリーブランド「KING'S HAWAIIAN」が、販売エリアを全国に拡大しつつある。テレビCM、SNS広告はもちろん、イベント出展、外食とのコラボメニュー展開まで、あらゆるマーケティングを展開してきた。一般的には消費者へのアピール力が注目されがちだが、実は商品を扱う流通のバイヤーに対する働きかけにおいても重要な役割を果たしているという。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "コラボ",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 2
+        },
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "1位は「SUBARUが自社IPグッズを積極展開 米国からの要望がきっかけ」【デザイン】お薦め記事10選",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00958/00135/?n_cid=nbpnxr_rss",
+      "summary": "2026年11月に公開した記事の中から、有料会員の訪問者数（ユニークユーザー、UU）などを参考に、デザイン業界の皆さんにお薦め記事10本をピックアップ！ 1位は「SUBARUが自社IPグッズを積極展開 米国からの要望がきっかけ」でした。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "ユニーク",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "Googleのアプリ海外展開支援プログラム ゲームでも成果に手応え",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01184/00100/?n_cid=nbpnxr_rss",
+      "summary": "長らく海外展開に大きなハードルを抱えてきた日本のスマートフォンアプリ。ゲームをはじめとしたアプリ開発者の海外展開を支援するべく、米Googleの日本法人は2026年9月から11月にかけて、アプリ開発者向けの短期集中型ワークショップ「Google Play Accelerator Japan 2026」を実施した。日本のアプリ開発者が海外で成功を収める上で、Googleは何が必要と見ているのだろうか。",
+      "published_at": "2026-12-04T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-04T09:35:07+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "1位は「SUBARUが自社IPグッズを積極展開 米国からの要望がきっかけ」【デザイン】お薦め記事10選",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYjJHd3hWWEpITXR5WHZkVjVGUzZBY0I0OWlzcDFYemkyWWlGT1RPbGpyQnZMTUpBSDdRdlRSUHBSUklGV3QzTl9rc21vZXB5V1V0a3ppZ1VRZUhuUlJjMWhaMW84R01uMkVNUkpvcFJ0eVhXcURHWUpOZVF2YzgtVXA4bTFsRDV3VXNnS09tYjNHOE8zUExj?oc=5",
+      "summary": "1位は「SUBARUが自社IPグッズを積極展開 米国からの要望がきっかけ」【デザイン】お薦め記事10選&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-03T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-04T09:35:05+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "セブンの危機感 ファミマ200億円、ローソン4割増…アパレルの反撃策",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGlhTmhxZVNDZzJnTndjbFVKNl9sWXh5NmFFMXFqVzRjbHZZQnBjZ3hqaThhSXdyenhoZF9QT0tSQWNiQUtrZ0ZTQTZKenpQck1PRjktYlQzb2FJZVg1N29WZjlwbGxGUExrV05mWkFqRFNyZU9SQmN4UnVYZlEtSHJEZXRDUC1yWnFR?oc=5",
+      "summary": "セブンの危機感 ファミマ200億円、ローソン4割増…アパレルの反撃策&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-03T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-04T09:35:05+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -4966,43 +5206,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-03T15:21:15+08:00"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "未来のレモンサワー×攻殻機動隊 TGITS WEBCM「草薙素子×トグサ」篇 15秒",
-      "url": "https://www.youtube.com/watch?v=UOE2GN-SvP8",
-      "summary": "未来のレモンサワー×攻殻機動隊 THE GHOST IN THE SHELL WEBCM「草薙素子×トグサ」篇 15秒 ▼未来のレモンサワー ブランドサイト https://www.asahibeer.co.jp/brand/osakenomirai/ ▼未来のレモンサワー×攻殻機動隊 THE GHOST IN THE SHELL コラボキャンペーンサイト https://mirailemon-campaign-gits.jp/",
-      "published_at": "2026-11-02T01:00:05Z",
-      "is_s_plus": true,
-      "s_plus_reason": "コラボ",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 2
-        },
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-11-03T02:58:16+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i2.ytimg.com/vi/UOE2GN-SvP8/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
     },
     {
       "site_name": "日経新聞",
