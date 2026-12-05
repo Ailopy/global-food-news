@@ -1,7 +1,7 @@
 {
-  "last_updated": "2026-12-04T22:30:53.511498+08:00",
+  "last_updated": "2026-12-05T11:13:00.692017+08:00",
   "retention_hours": 24,
-  "total": 67,
+  "total": 57,
   "sources": [
     "Food Dive",
     "Food Safety News",
@@ -12,6 +12,114 @@
     "食品産業新聞社"
   ],
   "articles": [
+    {
+      "id": "bdf6b4cc0669d391",
+      "title": "にんにく約1玉分を使った焼肉丼やパスタ、総重量550gのG系まぜそばも!セブン-イレブン『欲望のままに 背徳メシフェア』",
+      "summary": "セブン‐イレブンは、『欲望のままに 背徳メシフェア』を12月8日から順次開催する。今回、「カロリーやにおいを気にせず、自分をねぎらってほしい」という思いから、SNSなどで関心が高まる、背徳感のあるガッツリとした味わいに着...",
+      "url": "https://www.ssnp.co.jp/distribution/714509/",
+      "published_at": "2026-12-05T10:57:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "c900a1452ccc7e71",
+      "title": "今週新発売の菓子パン🍫まとめ！『とちあいか　ふんわりサンド』、『白いウエハースサンド』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンリョーユーパン とちあいか ふんわりサンド 袋1個いちご風味のパンに、…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120503/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-05T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "776967c8d75258f4",
+      "title": "Publisher’s Platform: Organic, Natural, Non-GMO, Free Range and Now “Not Ultra-Processed.” None of Those Words Means Safe From E. coli, Salmonella or Listeria.",
+      "summary": "Every food policy should have to answer two questions together: will this food hurt you tonight, and will it hurt you in thirty years? Neither camp gets to answer only one.",
+      "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-organic-natural-non-gmo-free-range-and-now-not-ultra-processed-none-of-those-words-means-safe-from-e-coli-salmonella-or-listeria/",
+      "published_at": "2026-12-05T09:53:29+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "2108c2e8998c16b0",
+      "title": "今週新発売の菓子パン🍫まとめ！『シュトーレン風パン』、『ゆうべにメロンパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンリョーユーパン シュトーレン風パン 袋1個ほんのりバター風味の生地にオ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120502/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-05T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "a5b17f5d124fca84",
+      "title": "今週新発売の菓子パン🍫まとめ！『白いクリームチーズ蒸しケーキ』、『とちあいか　リング』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンリョーユーパン 白いクリームチーズ蒸しケーキ 袋1個北海道クリームチー…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120501/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-05T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "c65889ffe5cb2159",
+      "title": "2027 Economic Outlook for Food & Beverage",
+      "summary": "The post 2027 Economic Outlook for Food & Beverage appeared first on The Food Institute .",
+      "url": "https://foodinstitute.com/webinar/2027-economic-outlook-for-food-beverage/?utm_source=rss&utm_medium=rss&utm_campaign=2027-economic-outlook-for-food-beverage",
+      "published_at": "2026-12-05T03:00:27+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "43b71d622fb48c20",
+      "title": "GLP-1s shift entire household spending toward fresh products, research finds",
+      "summary": "Almost a third of surveyed U.S. households changed what they eat because somebody within their family uses weight loss medication, Dunnhumby said.",
+      "url": "https://www.fooddive.com/news/glp-1s-shift-entire-household-spending-toward-fresh-products-research-find/876421/",
+      "published_at": "2026-12-04T23:45:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "a15fa7d2ac01badb",
+      "title": "Leftovers: Cheez-It merges with pretzels | Buldak spices up grocery store sushi",
+      "summary": "The Mars-owned brand is mashing up textures with its latest release, while Quest teams with Cinnabon on its first sweet protein chip.",
+      "url": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
+      "published_at": "2026-12-04T23:44:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "97783eb03ea72339",
+      "title": "Yemeni Coffeehouses Brew Up a Late-Night Boom",
+      "summary": "Yemeni coffeehouses are booming in the U.S., capitalizing on demand for alcohol-free social spaces and late-night gatherings. Their growth offers foodservice operators lessons in daypart expansion.…",
+      "url": "https://foodinstitute.com/focus/yemeni-coffeehouses-brew-up-a-late-night-boom/?utm_source=rss&utm_medium=rss&utm_campaign=yemeni-coffeehouses-brew-up-a-late-night-boom",
+      "published_at": "2026-12-04T23:00:10+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
     {
       "id": "f72bab8ebda090df",
       "title": "What the Sustainable U.S. Soybean Means for Food Brands",
@@ -46,6 +154,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "42772493e7bf16ec",
+      "title": "今週新発売の惣菜パンまとめ！『ハムとベシャメルソースのフランスパン』、『喫茶店風グラタントースト』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。今週新発売の惣菜パンヤマザキ ハムとベシャメルソースのフランスパン 袋1個ソフトフランスパ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120408/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -193,6 +313,18 @@
       "language": "ja"
     },
     {
+      "id": "09580ae7104dc65d",
+      "title": "今週新発売の菓子パン🍫まとめ！『生もちっとリング　チョコ』、『ずっしりツイスト　おぐら＆マーガリン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン 生もちっとリング チョコ 袋1個生クリームを練り込み、チョコ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120407/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "8cc82000bb9ba9ed",
       "title": "今週新発売の菓子パン🍫まとめ！『生もちっとリング　チョコ』、『ずっしりツイスト　おぐら＆マーガリン』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン 生もちっとリング チョコ 袋1個生クリームを練り込み、チョコ…",
@@ -250,6 +382,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "1447acc3d64874de",
+      "title": "今週新発売の菓子パン🍫まとめ！『ポケモンおもち＆チョコパン』、『ピカチュウのミニ蒸しケーキ　チョコ　カルシウム入り』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンリョーユーパン ポケモンおもち＆チョコパン 袋1個チョコクリームとおも…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120406/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -337,6 +481,18 @@
       "language": "en"
     },
     {
+      "id": "c790e55e191756dc",
+      "title": "【2026年12月第1週】コンビニドーナツランキング1位はもちもちきなこ！新商品・急上昇商品まとめ",
+      "summary": "2026年12月第1週のコンビニドーナツランキングが出ました！寒い季節にほっとあたたまるドーナツを求めて、たくさんのクチコミが集まっています。今週はどんな商品…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31367/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T13:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "2325c8bd5ecf90ab",
       "title": "【2026年12月第1週】コンビニドーナツランキング1位はもちもちきなこ！新商品・急上昇商品まとめ",
       "summary": "2026年12月第1週のコンビニドーナツランキングが出ました！寒い季節にほっとあたたまるドーナツを求めて、たくさんのクチコミが集まっています。今週はどんな商品…",
@@ -358,6 +514,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "3714dbd488464495",
+      "title": "今週新発売の菓子パン🍫まとめ！『白いふわもちホットケーキ　つぶあん＆マーガリン』、『ドーナツステーション　ピザドーナツ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンヤマザキ 白いふわもちホットケーキ つぶあん＆マーガリン 袋2個白いふ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120405/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -403,6 +571,18 @@
       "url": "https://shokuhin.net/161196/2026/12/04/sonota/%e4%bc%81%e6%a5%ad%e6%b4%bb%e5%8b%95/",
       "published_at": "2026-12-04T12:17:35+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "af7f57b8e95f6b2a",
+      "title": "【2026年12月第1週】コンビニコーヒーランキング1位はセブンカフェ アイスコーヒー！ホットも急上昇の注目商品まとめ",
+      "summary": "2026年12月第1週のコンビニコーヒーランキングが出そろいました。寒さが増してくるこの時季、ホットドリンクからフラッペまで、各チェーンの個性豊かなラインアッ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31366/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T12:00:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -457,6 +637,18 @@
       "language": "en"
     },
     {
+      "id": "a53c833bb1433cd8",
+      "title": "今週新発売の菓子パン🍫まとめ！『ピカチュウのミニ蒸しケーキ　チョコ　カルシウム入り』、『ニンフィアのミニ蒸しケーキ　いちご　食物繊維入り』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パン第一パン ピカチュウのミニ蒸しケーキ チョコ カルシウム入りチョコ味の…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120404/?utm_source=rss&utm_medium=mognavinews_20261205",
+      "published_at": "2026-12-04T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "303e23a596e5e85c",
       "title": "今週新発売の菓子パン🍫まとめ！『ピカチュウのミニ蒸しケーキ　チョコ　カルシウム入り』、『ニンフィアのミニ蒸しケーキ　いちご　食物繊維入り』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パン第一パン ピカチュウのミニ蒸しケーキ チョコ カルシウム入りチョコ味の…",
@@ -503,318 +695,6 @@
       "category": "综合",
       "level": "A",
       "language": "ja"
-    },
-    {
-      "id": "e70786a081c7fee6",
-      "title": "【2026年12月第1週】コンビニドリンク・コンビニカップ飲料ランキング1位はファミマの牛乳！牛乳＆ミルク系が急上昇まとめ",
-      "summary": "2026年12月第1週のコンビニドリンク・コンビニカップ飲料ランキングが発表されました。今週は牛乳系ドリンクが上位を席巻しつつ、ミルクティーやラテ系も存在感を…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31365/?utm_source=rss&utm_medium=mognavinews_20261204",
-      "published_at": "2026-12-04T11:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "b67b19ba19c6c7bf",
-      "title": "大戸屋「冬の洋食ごちそうフェア」開催、ポークステーキ・シュクメルリなど",
-      "summary": "大戸屋は12月4日から、「冬の洋食ごちそうフェア」を数量限定で販売する。四元豚を低温調理した厚切りポークステーキや、白味噌を隠し味に使ったデミグラスソースのチーズミルフィーユかつ、豆乳仕立てのチキンシュクメルリなど、和の...",
-      "url": "https://www.ssnp.co.jp/foodservice/714724/",
-      "published_at": "2026-12-04T10:58:18+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "43233ad49232249f",
-      "title": "業界紙記者の一年",
-      "summary": "業界紙記者の一年は長くて早い。締切が時間を圧縮するのだ。われわれは常に未来の日付を見て仕事をする。次の発行日、次の特集、次の取材。そうこうしているうちに一か月が流れ去る。盛夏に鍋を思い厳冬に冷し中華を思う。寒暖の変化に […] ソース",
-      "url": "https://shokuhin.net/161138/2026/12/04/gyakukousen/",
-      "published_at": "2026-12-04T10:48:40+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "547aeda512d89aa0",
-      "title": "ジョナサンがハーゲンダッツ ストロベリーを使った限定スイーツ6品を発売、前回20万食超ヒットのコラボ企画が再登場",
-      "summary": "ジョナサンは、2026年12月10日から『Jonathan’s meets ハーゲンダッツ 苺と練乳のごほうび』フェアを開催し、ハーゲンダッツ ストロベリーアイスクリームを使った、いちごスイーツメニューを期間...",
-      "url": "https://www.ssnp.co.jp/foodservice/714698/",
-      "published_at": "2026-12-04T10:47:50+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "57ca791f97bbbdf9",
-      "title": "今週新発売の菓子パン🍫まとめ！『白いコッペパン　みたらし＆ホイップ』、『メロンパン　わたぼく牛乳入りクリーム』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンヤマザキ 白いコッペパン みたらし＆ホイップ 袋1個白いコッペパンにみ…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120403/?utm_source=rss&utm_medium=mognavinews_20261204",
-      "published_at": "2026-12-04T10:46:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "bb08f89f0b632062",
-      "title": "鳥越製粉 恒例の研究会が大盛況 来年創業150周年の節目",
-      "summary": "鳥越製粉は11月18日、福岡市のオリエンタルホテル福岡で「第73回経営技術総合研究会」を開催（第65回食品経営センター総会と併催）。メーカーや卸、商社など主要取引先多数が出席した。 冒頭の鳥越徹社長、福岡県パン協同組 […] ソース",
-      "url": "https://shokuhin.net/161162/2026/12/04/kakou/seifun/",
-      "published_at": "2026-12-04T10:45:21+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "618b0d60c5b73ab7",
-      "title": "永谷園「あさげ 減塩」九州で初のサンプリング 認知度向上目指す",
-      "summary": "永谷園は毎月17日の「減塩の日」に当たる11月17日に即席みそ汁「フリーズドライあさげ 減塩」のサンプリング（3000食以上）を実施した。 当日は同社がスポンサーになっている「大相撲十一月場所」（九州場所）の開催場所 […] ソース",
-      "url": "https://shokuhin.net/161169/2026/12/04/kakou/sokuseki/",
-      "published_at": "2026-12-04T10:38:12+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "7c2e6268cd9008ec",
-      "title": "国分グループ本社 第二本社ビル竣工 オフィスを順次移転",
-      "summary": "国分グループ本社は、日本橋地区の首都高地下化工事協力に伴い、東京駅八重洲口に建設中の第二本社ビルがこのほど竣工した。 2月1日から第二本社ビルでの業務を開始し、東京駅八重洲に開設する新オフィスも含め、年明けからグルー […] ソース",
-      "url": "https://shokuhin.net/161179/2026/12/04/ryutu/orosi/",
-      "published_at": "2026-12-04T10:33:56+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "fa509f8684af53c7",
-      "title": "【タリーズコーヒー】EC限定福袋「2027HAPPY BAG」3種を数量限定発売、干支ミニテディや限定トート、最大12枚のドリンクチケットも",
-      "summary": "タリーズコーヒージャパンは12月11日、タリーズコーヒーの福袋「2027HAPPY BAG」を「タリーズ 公式オンラインストア」と「タリーズコーヒー 公式楽天市場店」で発売する。数量限定のため、売り切れ次第販売を終了する...",
-      "url": "https://www.ssnp.co.jp/foodservice/714671/",
-      "published_at": "2026-12-04T10:16:05+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "d94d7cb7c92e3798",
-      "title": "〈こだわりのヒミツ〉日東醸造「足助仕込三河しろたまり」 たどり着いた唯一無二",
-      "summary": "白醤油の原点を見直し、辿り着いたのが国産小麦で作った小麦麹を通常の2倍量使用した、小麦100％の同商品。大豆を一切使わないため現行法では醤油の分類に入らないが、それこそがこの商品を唯一無二たらしめる。 ソース",
-      "url": "https://shokuhin.net/161166/2026/12/04/himitsu/",
-      "published_at": "2026-12-04T10:15:57+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "e1aa0b75c9bbfe07",
-      "title": "餃子の王将「創業祭」2日間限定で開催、会計500円ごとに250円割引券",
-      "summary": "王将フードサービスは12月24日・25日の2日間、全国の「餃子の王将」と「GYOZA OHSHO」で「創業祭」を開催する。 期間中は、各種割引適用後の会計金額税込500円ごとに、創業当時の餃子試食券を復刻したデザインの「...",
-      "url": "https://www.ssnp.co.jp/foodservice/714687/",
-      "published_at": "2026-12-04T10:04:19+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "1ce114d78ae5ea8d",
-      "title": "【2026年12月第1週】コンビニホットスナックランキング1位は黒豚まん！スライムまん登場＆急上昇商品まとめ",
-      "summary": "コンビニのホットスナックコーナーが充実する季節、今週もおいしい争いが繰り広げられました。中華まんからチキン、スナックまでバラエティ豊かな顔ぶれが揃った2026…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31364/?utm_source=rss&utm_medium=mognavinews_20261204",
-      "published_at": "2026-12-04T10:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "4f4dff9416a5cbe2",
-      "title": "大盛況 通販食品展示商談会（下） 「100時間カレー」や乾燥納豆、米粉パン",
-      "summary": "米加工・惣菜メーカーのこまち食品工業（秋田県山本郡）は、秋田県産「あきたこまち」を使ったおかゆやパンなどを製造し、中でも災害時の備蓄向け非常食シリーズが有名。 賞味期限5年の「災害備蓄用白がゆ」は、秋田の自然に育まれ […] ソース",
-      "url": "https://shokuhin.net/161159/2026/12/04/sonota/event/",
-      "published_at": "2026-12-04T09:58:42+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "315a26394e366329",
-      "title": "「ヱビスビール」8割超が認知も… 買うのは「年1」半数 特別な日以外も飲んで サッポロが新戦略",
-      "summary": "135年を超える歴史を持つヱビスビール。今月から「こんな日は、ヱビスがいい。」をメッセージに掲げ、日常を豊かにするビールとしてのポジション獲得をねらう。 サッポロビールの調べでは、ヱビスのブランド認知率は85％と圧倒 […] ソース",
-      "url": "https://shokuhin.net/161144/2026/12/04/inryou/sake/",
-      "published_at": "2026-12-04T09:47:40+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "725184554de95083",
-      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『かにあんかけ天津チャーハン』、『明太のり弁当５９８』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。今週新発売のコンビニ寿司・コンビニ弁当セブン-イレブン かにあんかけ天津…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120402/?utm_source=rss&utm_medium=mognavinews_20261204",
-      "published_at": "2026-12-04T09:46:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "fb84a43f15e485a4",
-      "title": "春水堂、3000円の「福茶袋2027」予約開始　ドリンクチケット5枚と6580円相当の茶葉付き",
-      "summary": "台湾カフェ「春水堂（チュンスイタン）」は12月4日午前10時、オンライン販売サイト「LINEギフト」で「春水堂福茶袋2027」（税込3,000円）の予約販売を開始した。数量限定で、売り切れ次第終了する。 福袋には、全国の...",
-      "url": "https://www.ssnp.co.jp/foodservice/714663/",
-      "published_at": "2026-12-04T09:28:47+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "44c49cdc752ecb90",
-      "title": "味噌・醤油、緑茶 販路求め海外へ 和食ブームだがハラルなど課題も",
-      "summary": "農水産物・食品の輸出が伸びている。農林水産省発表の今年1～9月累計輸出額は前年同期比約10％増の1兆3000億円強。品目では牛肉や緑茶、米、ソース調味料、国別では米国、中国、東南アジアなどが上位を占めた。海外での日本食 […] ソース",
-      "url": "https://shokuhin.net/161141/2026/12/04/topnews/",
-      "published_at": "2026-12-04T09:22:04+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "2bffa76a93800633",
-      "title": "【2026年12月第1週】コンビニスイーツランキング1位はプレミアムロールケーキ！新商品・急上昇注目作まとめ",
-      "summary": "2026年12月第1週のコンビニスイーツランキングが出そろいました！寒さが深まるこの時期、甘いスイーツへの恋しさもひとしおです。今週はローソンの「盛りすぎ！」…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31363/?utm_source=rss&utm_medium=mognavinews_20261204",
-      "published_at": "2026-12-04T09:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "5f3254c1f9780f83",
-      "title": "時代に適応できない給食の仕事、FAX当たり前で契約書なし、台風来ても出勤要",
-      "summary": "学校給食の商取引が依然、FAXのままで、食材購入のキャンセル条項がないなど契約書が不十分で、時代に取り残されてしまっている。 2023年12月、政府は25年度までに学校現場におけるFAXでのやり取りを原則廃止する方針を示...",
-      "url": "https://www.ssnp.co.jp/feeding/714661/",
-      "published_at": "2026-12-04T08:47:00+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "9c3c66521f342fc7",
-      "title": "九州小売流通特集",
-      "summary": "九州各小売の展望を分析 企業間での収益格差拡大 ・キリンビバレッジ 健康軸商品売れ行き好調 価値訴求による販促継続 執行役員 流通営業本部 西日本統括本部 本部長 長岡靖宏氏 〈九州エリア小売動向〉 ・イオン九州店舗 に […] ソース",
-      "url": "https://shokuhin.net/161135/2026/12/04/toku-info/",
-      "published_at": "2026-12-04T08:05:57+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "2ddbd980f5d90986",
-      "title": "ネスレ日本、「ミロ」店頭価格約25%上昇へ 「マギー」は約13～15%アップ、2027年3月1日納品分から",
-      "summary": "ネスレ日本は、麦芽飲料「ミロ」と調味料「マギー」の一部製品について、2027年3月1日納品分から価格改定を実施する。12月1日に発表した。対象は飲料2品と調味料3品の計5品。店頭価格の想定上昇率は「ミロ」が約25%、「マ...",
-      "url": "https://www.ssnp.co.jp/beverage/714654/",
-      "published_at": "2026-12-04T07:32:10+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "9d9b1670fb431d4a",
-      "title": "ディッパーダンからマシュマロ×濃厚チョコの冬季限定クレープ&ドリンク発売",
-      "summary": "「ディッパーダン」は、2026年12月4日から冬季シーズンメニューとして、『mellow marshmallow (メロウ マシュマロ)』クレープ&ドリンクメニューの取り扱いを開始する。 販売期間:2026年12...",
-      "url": "https://www.ssnp.co.jp/snack/714523/",
-      "published_at": "2026-12-04T07:29:00+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "0808b7ffd8707896",
-      "title": "今週新発売のコンビニホットスナックまとめ！『スペシャルななチキ　骨付き』、『おでん　お餅の巾着』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックセブン-イレブン スペシャルななチキ 骨付…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026120401/?utm_source=rss&utm_medium=mognavinews_20261204",
-      "published_at": "2026-12-04T06:01:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "f284e379d9eb7075",
-      "title": "Ultraprocessed foods definition immediately sparks confusion",
-      "summary": "Carveouts and contradictions raise questions among experts around how the long-awaited proposal could be implemented.",
-      "url": "https://www.fooddive.com/news/ultraprocessed-foods-definition-analysis-artificial-dyes/876332/",
-      "published_at": "2026-12-04T04:02:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "0474d62f20270ff4",
-      "title": "Trump admin releases first federal definition of ultraprocessed foods",
-      "summary": "The highly anticipated definition focuses on food ingredient lists and could have implications for federal policy down the line.",
-      "url": "https://www.fooddive.com/news/ultraprocessed-foods-definition-proposal-rfk/876288/",
-      "published_at": "2026-12-04T00:08:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "5b40eca008ac08cf",
-      "title": "THC beverage industry races to prevent federal ban",
-      "summary": "A looming Dec. 11 deadline could prevent the sale of hemp-derived products, including drinks from fast-growing beverage companies like Cann.",
-      "url": "https://www.fooddive.com/news/hemp-thc-beverages-ban-bill/876290/",
-      "published_at": "2026-12-04T00:04:30+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
     }
   ]
 }
