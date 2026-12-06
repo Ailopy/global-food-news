@@ -1,28 +1,222 @@
 {
-  "total": 208,
-  "s_plus_count": 43,
+  "total": 210,
+  "s_plus_count": 44,
   "sites": [
-    "日経xTrend",
     "日経新聞",
-    "朝日グループYouTube"
+    "朝日グループYouTube",
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "新产品": 60,
-    "渠道新物种": 5,
+    "新产品": 59,
+    "其他": 101,
     "营销创新": 10,
-    "其他": 100,
+    "新包装": 8,
+    "联名营销": 10,
+    "渠道新物种": 5,
     "品牌故事": 14,
-    "新包装": 7,
-    "联名营销": 9,
     "并购融资": 2,
     "新原料": 1
   },
-  "last_updated": "2026-12-06 16:21",
-  "last_updated_iso": "2026-12-06T16:21:45.927466+08:00",
+  "last_updated": "2026-12-07 01:33",
+  "last_updated_iso": "2026-12-07T01:33:09.776825+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "「日清のどん兵衛 おあげ風アイス」限定発売 未来消費カレンダー",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00480/00258/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンド「未来消費カレンダー」は、将来話題となりそうな新製品、新施設、商戦・イベントなどの予定を一覧できるサービスだ。新着情報を毎週更新している。2026年12月8日「『日清のどん兵衛 おあげ風アイス』数量限定発売」ほか19件の情報を追加した。",
+      "published_at": "2026-12-07T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 2
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-07T01:32:57+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "論文「AI 2040」の“人類滅亡”は来るか AI専門家3人が賛否両論",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00002/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。生成AIの進化は、人類の判断力や存続そのものを脅かすのか。論文「AI 2040：Plan A」は、規制なき米中の開発競争が「知能爆発」を招くシナリオを描く。国際協調、アライメント、ヒト脳型AGI、そしてAI依存からの脱却。3人の識者の意見を通じて、企業と社会が今から備えるべき課題を考える。",
+      "published_at": "2026-12-07T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "新技术",
+          "icon": "⚡",
+          "color": "#0891b2",
+          "score": 1
+        },
+        {
+          "name": "行业政策",
+          "icon": "📋",
+          "color": "#374151",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-07T01:32:57+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "IBM、スタバは組織をどう変革したか パーパスを駆動するリチュアル",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01376/00014/?n_cid=nbpnxr_rss",
+      "summary": "これまでお伝えしてきたように、パーパスを掲げるだけでは組織を動かすことはできません。重要なのは、抽象的な理念を社員が実践できる行動や体験へ変換することです。ここでは、筆者である福田が所属するSYPartnersが日本IBMとスターバックスの変革にどのように関わり、パーパスを駆動するリチュアルを設計していったのか、ひもといていきましょう。",
+      "published_at": "2026-12-07T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-07T01:32:57+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "1位は「『手帳は高橋』若き営業の女性エース 前年比2倍の納品を呼ぶ関係構築術」 ちょうど1年前振り返りランキング",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00142/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年12月7日～26年1月3日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
+      "published_at": "2026-12-07T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-07T01:32:57+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "アサヒもFDEを募集、現場の救世主か マーケ×AI請負人「FDM」の実像",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01524/00004/?n_cid=nbpnxr_rss",
+      "summary": "AIを導入し、議事録まとめのような一般業務の効率は上がった。それでも、売り上げ増など実業の成果につながった実感はない――。そんな課題を抱える企業に向け、大手コンサルや広告代理店が、顧客企業の現場に入り、AIの導入や実装を支援する事業を強化している。FDEあるいはFDMと呼ばれるそれらのサービスは、日本企業のマーケティング変革を促す打開策となるのか。それとも、単なるバズワードで終わるのか。アサヒグループがFDEを募集するなど、事業会社にも広がり始めている。",
+      "published_at": "2026-12-07T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "バズ",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 2
+        },
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-07T01:32:57+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00002/00122/?n_cid=nbpnxr_rss",
+      "summary": "店頭で商品を見ていると、派手なものからシンプルなものまで、様々なデザインのパッケージが並んでいる。パッケージ調査の自由回答を見ると、「シンプルで好き」「派手でかっこいい」といったコメントがある一方で、「地味過ぎる」「派手過ぎて嫌い」など、ポジティブとネガティブ双方の声がある。「魅力的」だったものが「やり過ぎ」に変わってしまう境界は、どこにあるのだろうか。",
+      "published_at": "2026-12-07T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-07T01:32:57+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdTR2c3Z2dnpRU2d4OVU5RzlkeEtrODhwM2tmR0NMRVc3RlBHYkJWY0tKbEVHcmVaLTJaRkV5NnI0eWI1emQ0dVdFRDJXSkt1bTl4TEdUWTZjeGE3SlRNNmc2UFIxY2FJYlN1NW1pbGo3YzhtOFpJWFYyRTkwSzhablc2bFhlVF9mYWg4?oc=5",
+      "summary": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-06T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-07T01:32:54+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "アサヒもFDEを募集、現場の救世主か マーケ×AI請負人「FDM」の実像",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdW8ycmNpUDdVMGx4SC01blg5M0lGZ2xPYmVvend5NjhORHVtZktmRTlTSWtITUZUdTRpNXBhUGNMNU1NUlExRXNIbEVIc3FtUi1LM1NVdmRhRzhUZFd4b252NU5iTWVfSXlRVzU2Ump3eE5LMjVSNi1vZXpvc184UWQzVVhRSnJ1WnN5WlY3S2s4WWM?oc=5",
+      "summary": "アサヒもFDEを募集、現場の救世主か マーケ×AI請負人「FDM」の実像&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-06T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        }
+      ],
+      "primary_category": "联名营销",
+      "scraped_at": "2026-12-07T01:32:54+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -4668,150 +4862,6 @@
       "is_video": true,
       "video_thumbnail": "https://i3.ytimg.com/vi/RRAI2hpDIOE/hqdefault.jpg",
       "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "2026年「若者ヒット大賞」を発表 大賞は意外なアレを使ったチャーム",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00622/00048/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月3日発売の「日経トレンディ2026年12月号」では、この1年、若者に最も支持された商品・サービスを決める「若者ヒット大賞」の総集編ページを設けた。若者は独自の感性やアンテナを持っている。キーキャップ風アクセサリー、異色の芋焼酎、“逆輸入”ファッションスクーターなど、26年も様々な商品が若者に売れた。PR会社マテリアルのトレンドを研究する組織「若者リアルラボ」の協力を得て、10～20代に人気の商品を探った。",
-      "published_at": "2026-11-06T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 2
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-06T00:56:37+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "対ClaudeでMetaが本気 “無料エージェントAI”が小型アクセサリー化",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00004/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。AIが予約も買い物も代行する時代が、いよいよ現実味を帯びてきた。Metaが投入を準備する携帯型AI端末「Muse Charm」は、バッグに付けて持ち歩き、指先ひとつでAIエージェントと対話できる。仕事から家族の予定管理まで担う存在として注目を集める中、人とAIの関係は「便利なツール」から「暮らしのパートナー」へと進化しようとしている。なお、本文の最後には「日経トレンディ」該当ページの誌面をそのままPDFで表示するリンクを用意している。ぜひ活用してほしい。",
-      "published_at": "2026-11-06T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-06T00:56:37+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "OpenAIのAI司令塔「dots」、驚異の実力 企画作業の全自動化で検証",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01502/00006/?n_cid=nbpnxr_rss",
-      "summary": "生成AI企業が次々と投入する「パーソナルAIエージェント」。プライベート用途に向く「Muse」に話題が集中しがちだが、実は業務の世界も激変させるインパクトを秘める。そこで、米OpenAIの「dots」に、洗濯洗剤のリニューアル商品の企画進行を任せてみた。やってみて分かった、驚きの実力とは……。",
-      "published_at": "2026-11-06T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "話題",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-06T00:56:37+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "カルビー白黒化で87％が「ポテチ」離れ 高齢層ほど顕著な影響",
-      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01986/?n_cid=nbpnxr_rss",
-      "summary": "カルビーは2026年11月6日、26年7～9月期の決算を発表する。注目されるのが、26年5月25日から主要14品のパッケージを白黒に順次変えたことが、売り上げに与えた影響だ。カルビー自身が影響について口を閉ざす中、日経クロストレンドはロイヤリティマーケティングの協力を得て、ポイントカード「Ponta」会員の購買行動の変化を分析した。約9万人分のID-POSデータから見えたのは、売り上げは減少傾向にあり、特に高年層の購入減が目立つこと。さらに意外にも、離脱者の86.8％は競合に流れず、ポテトチップスというカテゴリー自体を買わなくなっていた。分析担当者への取材から、その背景を読み解く。",
-      "published_at": "2026-11-06T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "新包装",
-          "icon": "📦",
-          "color": "#7c3aed",
-          "score": 1
-        },
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-06T00:56:37+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "「差別化」と「独自性」はどう違う？ マーケ理論の本当の実践法",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01416/00007/?n_cid=nbpnxr_rss",
-      "summary": "バイロン・シャープ氏の『ブランディングの科学』（朝日新聞出版）シリーズの監訳者であり、初著書『マーケティングの真実 P＆G・グリコで学んだ失敗と成長の法則』（日経BP）を出版した加藤巧氏と、マーケティング理論への造詣が深いデータサイエンティストの松本健太郎氏が現在の日本のマーケティング界にはびこる誤解を徹底議論。後編では、フィリップ・コトラー氏が説く「差別化」とシャープ氏が説く「独自性」の違いを議論した。",
-      "published_at": "2026-11-06T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        }
-      ],
-      "primary_category": "营销创新",
-      "scraped_at": "2026-11-06T00:56:37+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "カルビーのポテチ、白黒パッケージで顧客が消えた？",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOWp5aU9ZeDVHYVJmN0pFNGI5ZHp2ek9YbGJERF9zNXVfb1ZMWDkzS2h1OVRTN2VzcmZuMUxHcVVmMGtSNm9HOFNxMlQ0RmUtQkNXLTlPenNMaVpZMXJxSHFGc1FPT21XWnV6eGZ0WWVkTzcwTjFjMmZNQWR6UWxHUDIxV3BTNTR6RzhkVzYzTTlsSTlxVlFSeE1CYmJ6Ujg?oc=5",
-      "summary": "カルビーのポテチ、白黒パッケージで顧客が消えた？&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-05T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新包装",
-          "icon": "📦",
-          "color": "#7c3aed",
-          "score": 1
-        }
-      ],
-      "primary_category": "新包装",
-      "scraped_at": "2026-11-06T00:56:35+08:00"
     },
     {
       "site_name": "日経新聞",
