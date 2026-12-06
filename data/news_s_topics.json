@@ -1,5 +1,5 @@
 {
-  "total": 211,
+  "total": 208,
   "s_plus_count": 43,
   "sites": [
     "日経xTrend",
@@ -10,18 +10,18 @@
     "日本"
   ],
   "category_stats": {
-    "新产品": 61,
+    "新产品": 60,
     "渠道新物种": 5,
     "营销创新": 10,
-    "其他": 102,
+    "其他": 100,
     "品牌故事": 14,
     "新包装": 7,
     "联名营销": 9,
     "并购融资": 2,
     "新原料": 1
   },
-  "last_updated": "2026-12-06 01:36",
-  "last_updated_iso": "2026-12-06T01:36:38.776673+08:00",
+  "last_updated": "2026-12-06 16:21",
+  "last_updated_iso": "2026-12-06T16:21:45.927466+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4840,50 +4840,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "イオン系生鮮食品クレーンゲームが店舗3.8倍へ 冷凍ステーキ肉も100円",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QeExMdHowMEJNSHNUUElXaXJUbnNCYjQ5Qld2elhYb3NPOW9SZ0cxTzdHbE5RT1dEQmdqVTNLT1N2ODgtdHNhbTBmN1B2cTBQOURUajk3ZHp2NTJIbV96d1pBcUFDdw?oc=5",
-      "summary": "イオン系生鮮食品クレーンゲームが店舗3.8倍へ 冷凍ステーキ肉も100円&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-04T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-05T15:29:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "Walmartが放つAIコマース普及に3本の矢 Amazonと対照的な戦略を分析",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1RT3c5UW9xUjZodlJjVHR4N0F3cDZIVmVGVXBQTkVFUW9tRW52b2FnLXFuMnVoTEEzbDFIUWZrLUstUl9KNHdiVFI3bFJQdEVJYlQyY0h1Ukw2QU1jNG5iTVVIVTB4Zw?oc=5",
-      "summary": "Walmartが放つAIコマース普及に3本の矢 Amazonと対照的な戦略を分析&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-04T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-05T15:29:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "「認知9割」サッポロ黒ラベルの限界 元日清マーケターが戦略を大改革",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRWdkNm9Dd2Jna1ZwVWI4QTJ5RF8zcjFuM2JZOXN6RFdYUTEweGI4dTNZb04tUVpVNWFoaXlIc1dxdEoyU2U4dUVrQjJscGVhWC04UmYyZHdmdHNEWl9KY2tEcHJjQ2thYWdrZkc2VQ?oc=5",
       "summary": "「認知9割」サッポロ黒ラベルの限界 元日清マーケターが戦略を大改革&nbsp;&nbsp;日経クロストレンド",
@@ -4900,28 +4856,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-06T15:29:24+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "「健康疲れ」の生活者向けにネスレが新商品 頑張らない栄養ケア食品 （2ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBNaVZEWXhHdGJrSURuSzBLNUR4eFJGeHB0aXZwc3RiN2ZweUV3dUF3Y1dDVHVackZEU3BCZ2dJSUZDaFo0YVBNUURvNmxqQ29EaVU3RGlUUXVTd19KZEFYVnNGNkJsNnZQUjlFMDVTOA?oc=5",
-      "summary": "「健康疲れ」の生活者向けにネスレが新商品 頑張らない栄養ケア食品 （2ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-10-27T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-05T15:29:57+08:00"
     }
   ]
 }
