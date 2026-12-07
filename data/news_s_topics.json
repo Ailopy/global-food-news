@@ -1,28 +1,116 @@
 {
-  "total": 211,
+  "total": 214,
   "s_plus_count": 44,
   "sites": [
-    "日経新聞",
+    "日経xTrend",
     "朝日グループYouTube",
-    "日経xTrend"
+    "日経新聞"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "新产品": 60,
-    "其他": 100,
+    "其他": 102,
+    "新产品": 62,
     "营销创新": 10,
     "新包装": 8,
     "并购融资": 3,
-    "联名营销": 10,
-    "渠道新物种": 5,
-    "品牌故事": 14,
+    "联名营销": 11,
+    "渠道新物种": 4,
+    "品牌故事": 13,
     "新原料": 1
   },
-  "last_updated": "2026-12-07 17:10",
-  "last_updated_iso": "2026-12-07T17:10:44.467264+08:00",
+  "last_updated": "2026-12-08 06:16",
+  "last_updated_iso": "2026-12-08T06:16:53.781777+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "LinkedInが“名刺”を復活 米企業に広がる「アナログ」への郷愁",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00079/00378/?n_cid=nbpnxr_rss",
+      "summary": "日本のビジネス社会では、いまだ活用されている紙の名刺をスキャンしてデータ化する「デジタル名刺」サービスが普及している。これに対し、特に若い世代の間で、既に紙の名刺が死滅してしまったとされる米国でも、紙の名刺のような見た目を備えたデジタル名刺を提供する動きが始まった。米国のビジネス社会に広がりつつある、かつてのアナログツールを見直し、回帰しようとする動きの一環である。",
+      "published_at": "2026-12-08T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "見た目",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-08T06:16:40+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ソニー初代ウォークマンの復刻ヘッドホンがヒット なぜ「有線」が人気",
+      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03013/?n_cid=nbpnxr_rss",
+      "summary": "1979年に初代ウォークマンとともに登場したソニーのヘッドホン「MDR-3」シリーズ。そのデザインと思想を受け継いだ復刻モデル「MDR-3R」が発売直後から品薄になるなど注目を集めている。現代向けの機能を備えながら、当時の意匠を細部まで再現。ソニーが製品を復活させた背景には何があるのか。",
+      "published_at": "2026-12-08T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-08T06:16:40+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "LinkedInが“名刺”を復活 米企業に広がる「アナログ」への郷愁",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXh0MkR5T3U2UlJWSWtFM1JaZmlmbDFzcjAxZm1zOUpCYnJwNUYtVzJ4RVJHcmF4cEhLcl9RZU5XamRqdHhfVzdUaDNFUlZYMmVnSW9qcjlvbkwxZ1lzZ1k4YXI4T0NCMU1ucXlrRzZRUG8tX3BPM2pWQ3M5bkxQYmpBb1FUSjMwaFA0?oc=5",
+      "summary": "LinkedInが“名刺”を復活 米企業に広がる「アナログ」への郷愁&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-07T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-08T06:16:37+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "当社新商品「Deep Re:Jelly（ディープリゼリー）」販売開始のお知らせ ～美容家 mimi プロデュース",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQ3J1TWR4ZHZEZWhwU0tHVG1Ia25FaU5mS2NDdE5EUWpHd09ERDlwQkVVMEpuaHVLa1o5MFRWMGhwVU9LcFlUQjdWQ2VkMHpqN2FXYWZnQ1lfbU15UEUwVWRUZktJYU4zMDFDMFdubUlGQWViWS1TVWZ5STIzNUlPN0VocERYNFRxbU1TcWoxZXVFdE9wTUdQVm9CWWM?oc=5",
+      "summary": "当社新商品「Deep Re:Jelly（ディープリゼリー）」販売開始のお知らせ ～美容家 mimi プロデュース&nbsp;&nbsp;日本経済新聞",
+      "published_at": "2026-12-07T08:07:38Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-08T06:16:37+08:00"
+    },
     {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
@@ -282,6 +370,28 @@
       ],
       "primary_category": "新包装",
       "scraped_at": "2026-12-07T17:10:29+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "アサヒもFDEを募集、現場の救世主か マーケ×AI請負人「FDM」の実像",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5rOEl4blRDNi02Qy1GcHJlRjZZTFJ5aFB6OVlKMnBzWVdLUXF4RkhWNGdTdjd6V3BGYmFPbEN5NEJsWGZ5a0JPVkV4YmtNM1dXZ2ZFUWRXNDlEQXN1TDIxa01lbXFJUQ?oc=5",
+      "summary": "アサヒもFDEを募集、現場の救世主か マーケ×AI請負人「FDM」の実像&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-06T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        }
+      ],
+      "primary_category": "联名营销",
+      "scraped_at": "2026-12-08T06:16:37+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4872,62 +4982,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-10T03:19:25+08:00"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "ザ・ビタリスト WEBCM「それがええねん。」篇 30秒 くっきー！",
-      "url": "https://www.youtube.com/watch?v=eYrbStkGePs",
-      "summary": "くっきー！さん出演！それがええねん。 コンビニで周りに流されず「ビタリスト」を選ぶくっきー！さん。 流行りよりも自分の直感やこだわりを信じて選ぶ姿を描いています。 ザ・ビタリスト WEBCM「それがええねん。」篇 30秒 出演者：くっきー！ ▼ブランドサイトはこちら▼ https://www.asahibeer.co.jp/brand/bitter-ist/",
-      "published_at": "2026-11-06T01:00:11Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "渠道新物种",
-          "icon": "🏪",
-          "color": "#0f766e",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "渠道新物种",
-      "scraped_at": "2026-11-07T00:28:51+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i2.ytimg.com/vi/eYrbStkGePs/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "ザ・ビタリスト WEBCM「くっきー！初めての新ビタリスト。」篇 30秒 くっきー！",
-      "url": "https://www.youtube.com/watch?v=RRAI2hpDIOE",
-      "summary": "くっきー！さん出演！苦味を貫く、\"\"わかる大人\"\"専用のビール。 くっきー！さんがグラスに丁寧に注ぎ、一口。 流行を追わず「苦味」をこだわり抜いた、新ビタリストの味わいと魅力を表情で語ります！ ザ・ビタリスト WEBCM「くっきー！初めての新ビタリスト。」篇 30秒 出演者：くっきー！ ▼ブランドサイトはこちら▼ https://www.asahibeer.co.jp/brand/bitter-ist/",
-      "published_at": "2026-11-06T01:00:06Z",
-      "is_s_plus": true,
-      "s_plus_reason": "初めて",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-07T00:28:51+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i3.ytimg.com/vi/RRAI2hpDIOE/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
     }
   ]
 }
