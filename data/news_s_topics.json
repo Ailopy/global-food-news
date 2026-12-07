@@ -1,5 +1,5 @@
 {
-  "total": 210,
+  "total": 211,
   "s_plus_count": 44,
   "sites": [
     "日経新聞",
@@ -10,19 +10,41 @@
     "日本"
   ],
   "category_stats": {
-    "新产品": 59,
-    "其他": 101,
+    "新产品": 60,
+    "其他": 100,
     "营销创新": 10,
     "新包装": 8,
+    "并购融资": 3,
     "联名营销": 10,
     "渠道新物种": 5,
     "品牌故事": 14,
-    "并购融资": 2,
     "新原料": 1
   },
-  "last_updated": "2026-12-07 01:33",
-  "last_updated_iso": "2026-12-07T01:33:09.776825+08:00",
+  "last_updated": "2026-12-07 17:10",
+  "last_updated_iso": "2026-12-07T17:10:44.467264+08:00",
   "articles": [
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "ビタブリッドジャパン[542A]：当社新商品「Deep Re:Jelly（ディープリゼリー）」販売開始のお知らせ 2026年12月7日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1DdGJmQmpJN3kxOGVVdmxtY2hYUTdqU2NHT2UtRFRybkItekUxUTdQUVZUMUFMdHc0Yklac25VQ0VwREJocllVdUdtSTlSYUE5aWU5Q25LQzBIa0FFQUNKbnBiX3YyelV5UXc?oc=5",
+      "summary": "ビタブリッドジャパン[542A]：当社新商品「Deep Re:Jelly（ディープリゼリー）」販売開始のお知らせ 2026年12月7日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
+      "published_at": "2026-12-07T08:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-07T17:10:29+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -178,6 +200,28 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
+      "title": "「リスキリングと健康管理」に積極投資を “ロンジェビティ経営”に二つの勝機",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xZkptVTRCd1Vra0Vrdm1pbVAtR0lVREU3N2RmV2owelJGTWZ6QVVVVkZDUEpyWjUyemF1UjZPZEJLeHRjS1o3cHpQcVQ2SlZCcW1WQl80bHpkQkNxY3VEVllhSlZLa0NJQS0wag?oc=5",
+      "summary": "「リスキリングと健康管理」に積極投資を “ロンジェビティ経営”に二つの勝機&nbsp;&nbsp;日経BOOKプラス",
+      "published_at": "2026-12-06T20:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "并购融资",
+          "icon": "💼",
+          "color": "#b45309",
+          "score": 1
+        }
+      ],
+      "primary_category": "并购融资",
+      "scraped_at": "2026-12-07T17:10:29+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
       "title": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdTR2c3Z2dnpRU2d4OVU5RzlkeEtrODhwM2tmR0NMRVc3RlBHYkJWY0tKbEVHcmVaLTJaRkV5NnI0eWI1emQ0dVdFRDJXSkt1bTl4TEdUWTZjeGE3SlRNNmc2UFIxY2FJYlN1NW1pbGo3YzhtOFpJWFYyRTkwSzhablc2bFhlVF9mYWg4?oc=5",
       "summary": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界&nbsp;&nbsp;日経クロストレンド",
@@ -216,6 +260,28 @@
       ],
       "primary_category": "联名营销",
       "scraped_at": "2026-12-07T01:32:54+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSVdEUjlhZ0V4WElhTE9LYzJZVWtVMVBGc29LU3FPQW5JdFFtLVdNOUxKV2Vxbnpzb2RFOHFPdmpwOF9EaGlvVHMyUW12LWR2YUNoT1VGX21BVXk0c0U0azdaamNWNVFWQzMzXzh6N0E0Uy1uV0Vla0liUURMSUR0ZTRGbS1BcF9sX1JWbXE5LXJLQ0lB?oc=5",
+      "summary": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-06T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-07T17:10:29+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4862,50 +4928,6 @@
       "is_video": true,
       "video_thumbnail": "https://i3.ytimg.com/vi/RRAI2hpDIOE/hqdefault.jpg",
       "channel_name": "朝日グループYouTube"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "カルビーのポテチ、白黒パッケージで顧客が消えた？",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBhcVpiMDhBWUJudW84TkFjMk9iOTdnaV92Q2xCUmRxRVBOdjlwaElQTlR5a3kzbGZQemZFVXJodEs3Z2E5QW5ESktRYmVXTDN1Y1Y2TWcxejBhTUxrOEUybncyZnRrQ0Z3RDhjbzlrVQ?oc=5",
-      "summary": "カルビーのポテチ、白黒パッケージで顧客が消えた？&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-05T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新包装",
-          "icon": "📦",
-          "color": "#7c3aed",
-          "score": 1
-        }
-      ],
-      "primary_category": "新包装",
-      "scraped_at": "2026-11-06T15:29:24+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "「認知9割」サッポロ黒ラベルの限界 元日清マーケターが戦略を大改革",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1tRWdkNm9Dd2Jna1ZwVWI4QTJ5RF8zcjFuM2JZOXN6RFdYUTEweGI4dTNZb04tUVpVNWFoaXlIc1dxdEoyU2U4dUVrQjJscGVhWC04UmYyZHdmdHNEWl9KY2tEcHJjQ2thYWdrZkc2VQ?oc=5",
-      "summary": "「認知9割」サッポロ黒ラベルの限界 元日清マーケターが戦略を大改革&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-04T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-06T15:29:24+08:00"
     }
   ]
 }
