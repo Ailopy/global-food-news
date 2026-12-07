@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-07T00:04:04",
+  "last_updated": "2026-12-07T17:10:28",
   "retention_days": 7,
-  "total": 856,
+  "total": 862,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 787,
+  "b_count": 793,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -35,6 +35,83 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "2026年度CDP水セキュリティで11年連続最高評価「Aリスト」を獲得",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1207_01.pdf",
+      "published_at": "2026-12-07T02:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "Asahi Group Philosophy（グループ理念）",
+      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
+      "published_at": "2026-12-07T00:00:00",
+      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "url": "https://www.asahigroup-holdings.com/newsroom/detail/20261207-0102.html",
+      "published_at": "2026-12-07T00:00:00",
+      "summary": "業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "業績連動型株式報酬制度に係る自己株式の処分に関するお知らせ",
+      "url": "https://www.asahigroup-holdings.com/newsroom/detail/20261207-0101.html",
+      "published_at": "2026-12-07T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.07日清食品「タクシー運転手100名に聞いた 本当は教えたくないウマい店in札幌 らーめん四代目いちまる監修 しょうが味噌ラーメン」 (12月21日発売)",
+      "url": "https://www.nissin.com/jp/news/14012/",
+      "published_at": "2026-12-07T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "버려진 햇반 용기에 새로운 쓰임을 더하다ESG2026.12.07",
+      "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/138",
+      "published_at": "2026-12-07T00:00:00",
+      "summary": "다양한 CJ제일제당의 소식과 업계 트렌드를 만나볼 수 있습니다",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "CJ제일제당 ‘비비고 꽉찬 왕만두’, 맛·식감 높여 리뉴얼… 왕만두 시장 1위 이어간다2026.12.07",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1865",
+      "published_at": "2026-12-07T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "Nissin",
       "brand_cn": "日清食品",
@@ -124,13 +201,13 @@
       "level_reason": "企业动态"
     },
     {
-      "brand": "Asahi",
-      "brand_cn": "朝日",
-      "region": "日本",
-      "title": "Asahi Group Philosophy（グループ理念）",
-      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/more-of-the-cheerios-you-love",
       "published_at": "2026-12-02T00:00:00",
-      "summary": "2026年12月期 第3四半期 決算業績について",
+      "summary": "More of the Cheerios You Love: New Protein Shakes Bring Honey Nut Cheerios Flavor and More to Convenient, Ready-to-Drink Format for the Whole Family",
       "level": "B",
       "level_reason": "企业动态"
     },
@@ -175,17 +252,6 @@
       "url": "https://news.ajinomoto.co.jp/2026/12/2026_12_01.pdf",
       "published_at": "2026-12-01T00:00:00",
       "summary": "",
-      "level": "B",
-      "level_reason": "企业动态"
-    },
-    {
-      "brand": "General Mills",
-      "brand_cn": "通用磨坊",
-      "region": "北美",
-      "title": "Continue Reading",
-      "url": "https://www.generalmills.com/news-and-stories/press-releases/more-of-the-cheerios-you-love",
-      "published_at": "2026-12-01T00:00:00",
-      "summary": "More of the Cheerios You Love: New Protein Shakes Bring Honey Nut Cheerios Flavor and More to Convenient, Ready-to-Drink Format for the Whole Family",
       "level": "B",
       "level_reason": "企业动态"
     },
