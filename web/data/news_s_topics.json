@@ -1,16 +1,16 @@
 {
-  "total": 214,
+  "total": 215,
   "s_plus_count": 44,
   "sites": [
     "日経xTrend",
-    "朝日グループYouTube",
-    "日経新聞"
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 102,
+    "其他": 103,
     "新产品": 62,
     "营销创新": 10,
     "新包装": 8,
@@ -20,8 +20,8 @@
     "品牌故事": 13,
     "新原料": 1
   },
-  "last_updated": "2026-12-08 06:16",
-  "last_updated_iso": "2026-12-08T06:16:53.781777+08:00",
+  "last_updated": "2026-12-08 19:26",
+  "last_updated_iso": "2026-12-08T19:26:46.510358+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -88,6 +88,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-08T06:16:37+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "LinkedInが“名刺”を復活 米企業に広がる「アナログ」への郷愁",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UMHNQTWRpZlJZd0NQT0w1QnR6dnJvSXU0YjFFUmgyUElFZjBuZDB1WWtwSHFSN1FCRkhQQUlnejRScF9FSV9CeVEwNnZtYksyTzFNN3dQRzVPMm1lOTlONEpGZ0xvQQ?oc=5",
+      "summary": "LinkedInが“名刺”を復活 米企業に広がる「アナログ」への郷愁&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-07T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-08T19:26:30+08:00"
     },
     {
       "site_name": "日経新聞",
