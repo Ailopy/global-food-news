@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-08T04:24:41",
+  "last_updated": "2026-12-08T19:26:30",
   "retention_days": 7,
-  "total": 862,
+  "total": 865,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 793,
+  "b_count": 796,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,6 +36,50 @@
   ],
   "articles": [
     {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "Asahi Group Philosophy（グループ理念）",
+      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
+      "published_at": "2026-12-08T00:00:00",
+      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.08明星食品「明星 若鯱家 コク旨カレーうどん」（1月11日発売）",
+      "url": "https://www.nissin.com/jp/news/14011/",
+      "published_at": "2026-12-08T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.08明星食品「明星 博多ラーメン和監修 バリカタ豚骨ラーメン」（12月21日発売）",
+      "url": "https://www.nissin.com/jp/news/14014/",
+      "published_at": "2026-12-08T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "CJ제일제당, ‘M.AX 얼라이언스’ 합류… 식품 제조 AI 전환 속도2026.12.08",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1866",
+      "published_at": "2026-12-08T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -43,17 +87,6 @@
       "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1207_01.pdf",
       "published_at": "2026-12-07T02:00:05",
       "summary": "",
-      "level": "B",
-      "level_reason": "企业动态"
-    },
-    {
-      "brand": "Asahi",
-      "brand_cn": "朝日",
-      "region": "日本",
-      "title": "Asahi Group Philosophy（グループ理念）",
-      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-12-07T00:00:00",
-      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
       "level": "B",
       "level_reason": "企业动态"
     },
