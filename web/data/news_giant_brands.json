@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-08T19:26:30",
+  "last_updated": "2026-12-08T23:22:13",
   "retention_days": 7,
-  "total": 865,
+  "total": 866,
   "s_count": 61,
   "a_count": 8,
-  "b_count": 796,
+  "b_count": 797,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -76,6 +76,17 @@
       "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1866",
       "published_at": "2026-12-08T00:00:00",
       "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/cheerios-heads-to-the-big-game-as-general-mills-doubles-down-on-bold-marketing",
+      "published_at": "2026-12-08T00:00:00",
+      "summary": "Cheerios Heads to the Big Game as General Mills Doubles Down on Bold Marketing",
       "level": "B",
       "level_reason": "企业动态"
     },
