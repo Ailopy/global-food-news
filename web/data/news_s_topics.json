@@ -1,28 +1,103 @@
 {
-  "total": 217,
+  "total": 220,
   "s_plus_count": 44,
   "sites": [
-    "日経新聞",
     "朝日グループYouTube",
-    "日経xTrend"
+    "日経xTrend",
+    "日経新聞"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
+    "品牌故事": 15,
+    "其他": 105,
     "营销创新": 11,
-    "其他": 104,
     "新产品": 62,
     "新包装": 8,
     "并购融资": 3,
     "联名营销": 11,
     "渠道新物种": 4,
-    "品牌故事": 13,
     "新原料": 1
   },
-  "last_updated": "2026-12-09 05:00",
-  "last_updated_iso": "2026-12-09T05:00:28.261681+08:00",
+  "last_updated": "2026-12-09 20:07",
+  "last_updated_iso": "2026-12-09T20:07:45.965966+08:00",
   "articles": [
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "スタイルフリー CM「食べたい時には糖質ゼロの＜生＞」篇 15秒",
+      "url": "https://www.youtube.com/watch?v=dPSWQenkRMc",
+      "summary": "バナナマンさんと出演する『アサヒスタイルフリー』CM 「食べたい時には糖質ゼロの＜生＞」篇15秒 出演者：バナナマン ▼アサヒスタイルフリー ブランドサイト https://www.asahibeer.co.jp/stylefree/",
+      "published_at": "2026-12-09T04:51:33Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-09T20:07:45+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i1.ytimg.com/vi/dPSWQenkRMc/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "人権の尊重を、ともに",
+      "url": "https://www.youtube.com/watch?v=75wc2CrbIrQ",
+      "summary": "アサヒグループは、「グループ人権方針」において、事業に関わるすべての人の人権を尊重することを約束しています。「人の尊重」は、グループ理念である「アサヒグループフィロソフィー（AGP）」のValueのひとつでもあり、私たちの事業活動の基盤です。 本動画は、人権研修のために制作しました。自身の権利を知ること、チームをサポートすること、サプライヤーと連携すること―さまざまな地域、役職の社員たちが、それぞれの言葉で、一人一人が日々の業務において、どうしたら人権の尊重に貢献できるかを語ります。 共に学び、人権への取り組みを毎日の行動に移すことを通し、「つながりを広げ、世界を輝かせる」というPurposeの実現に貢献します。",
+      "published_at": "2026-12-09T03:00:50Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-09T20:07:45+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i4.ytimg.com/vi/75wc2CrbIrQ/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "Respecting Human Rights, Together",
+      "url": "https://www.youtube.com/watch?v=kzmduEB2ZGc",
+      "summary": "Asahi Group is committed to respecting the human rights of all people associated with our business. For us, respecting people is a foundation of how we do business, as we uphold “People-Centricity” as one of the Values of the Asahi Group Philosophy (AGP). In this video, developed for human rights training, colleagues across different regions and roles share, in their own words, what respecting hum",
+      "published_at": "2026-12-09T03:00:42Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-09T20:07:45+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i4.ytimg.com/vi/kzmduEB2ZGc/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
