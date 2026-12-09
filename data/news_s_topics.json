@@ -1,6 +1,6 @@
 {
-  "total": 220,
-  "s_plus_count": 44,
+  "total": 219,
+  "s_plus_count": 43,
   "sites": [
     "朝日グループYouTube",
     "日経xTrend",
@@ -10,19 +10,200 @@
     "日本"
   ],
   "category_stats": {
-    "品牌故事": 15,
     "其他": 105,
-    "营销创新": 11,
-    "新产品": 62,
+    "营销创新": 14,
+    "新产品": 58,
+    "品牌故事": 16,
     "新包装": 8,
     "并购融资": 3,
     "联名营销": 11,
-    "渠道新物种": 4,
-    "新原料": 1
+    "渠道新物种": 4
   },
-  "last_updated": "2026-12-09 20:07",
-  "last_updated_iso": "2026-12-09T20:07:45.965966+08:00",
+  "last_updated": "2026-12-10 07:46",
+  "last_updated_iso": "2026-12-10T07:46:47.882745+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "韓国6つの“珍”業態をトレンディが三つ星評価 日本でヒットするのは？",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01530/00004/?n_cid=nbpnxr_rss",
+      "summary": "日本のすぐ隣の国なのに、韓国では独自に発達した業態がいくつもある。アイスクリームや菓子、飲料などを無人販売する小売店は、その一例だ。低価格と24時間営業が支持されて、店舗数は1万店以上あるとされている。こうしたユニークな店を取り上げ、日本での期待度を編集部が3段階で評価した。",
+      "published_at": "2026-12-10T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "ユニーク",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-10T07:46:34+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "マーケティングの未来を変える11社 米国発、3つの新潮流",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01520/00009/?n_cid=nbpnxr_rss",
+      "summary": "生成AI（人工知能）を活用したマーケティングが、米国ではますます進化している。例えば消費者へのインタビュー中に商品デザインを修正するAIや、顧客一人ひとりへの販促施策を自律的に判断するAIが登場。消費者自身が使うAIを、新たな売り場に変える技術も台頭している。「未来の市場をつくる100社【2027年版】」の特別記事として、今後3〜5年でマーケティングの常識を変える可能性を秘めた、注目の米国発スタートアップ11社を紹介する。",
+      "published_at": "2026-12-10T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-10T07:46:34+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ブランドマーケに台頭「PR発想」 キットカット盗難でネスレが奇策",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01451/00004/?n_cid=nbpnxr_rss",
+      "summary": "本連載ではこれまで3回にわたり、広報・PRパーソンが理解すべきブランドマーケティングについてお伝えしてきた。プレッシャーを感じた読者もいるかもしれない。今回は、そんな皆さんのモチベーションが上がる話をしよう。広報PRパーソンが現場で身につけてきた発想やスキルが、いま逆に、ブランドマーケティングの進化につながっている。3つのテーマで見ていこう。",
+      "published_at": "2026-12-10T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-10T07:46:34+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ひっつき虫",
+      "url": "https://xtrend.nikkei.com/atcl/contents/skillup/00013/00111/?n_cid=nbpnxr_rss",
+      "summary": "＠Yam_eye・2026年9月18日 草むらを歩いてたらパンツにかわいいぎざぎざシールが貼られてた。黄緑色の三角が4連になっていて、なんだか新撰組の隊服を思い出してしまった。よく見ると一つ一つにタネが透けて見える。マメ科の北米原産の帰化植物「アレチヌスビトハギ」の実であるらしい。",
+      "published_at": "2026-12-10T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-10T07:46:34+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ユニリーバの「クリエイター軍団」は2年で約7倍の50万人に ROIは1.5倍",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01446/00014/?n_cid=nbpnxr_rss",
+      "summary": "英Unileverが、ソーシャルファーストのマーケティング転換を加速している。協業するクリエイターは2024年の7万5000人から50万人超へと急増した。データ分析の基盤を構築し、クリエイターが主導するコンテンツのROIは約1.5倍に高まるという。同社が目指すマーケティング変革のポイントを、米有力メディア「ADWEEK」がリポートする。",
+      "published_at": "2026-12-10T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-10T07:46:34+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "メタ「Muse」新端末を使って分かった狙い 会話で顧客を丸ごと理解",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00109/00246/?n_cid=nbpnxr_rss",
+      "summary": "まるでパーソナルAIエージェント時代の「たまごっち」。米Metaが「Muse」専用の小型AI端末「Muse Charm」を発売した。実際に数日使って見えてきたのは、生活者の「用事のない時間」に入り込み、何気ない会話をすべてAIの“文脈”に転換してしまうことを狙うしたたかな戦略だった。",
+      "published_at": "2026-12-10T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-10T07:46:34+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "マーケティングの未来を変える11社 米国発、3つの新潮流",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5aZUVTNk9EWEU2VGl6MUdxeHpfQVY4Rm5BYVdYTDVtaElabnBWSC1ZdkxEc0p1WmduNHcwcUlnZUxYMEh4UllkQTlyeTBGYXRxZGg3SFRxM21VU1VMNWdsVTBqQzVfUQ?oc=5",
+      "summary": "マーケティングの未来を変える11社 米国発、3つの新潮流&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-09T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-10T07:46:32+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "ブランドマーケに台頭「PR発想」 キットカット盗難でネスレが奇策",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53cUJPMWRBM0VQaHptOE5Jb2RvWG03MGxLM1NsNUxpcUtLUS01X1g0eVNOMnhmbWpxUTZVOUlqTDZuN0JnNGlOWDZEamJoTm1rYXRnb2V4S3pfVXg0YmJGY0dBeW5Ndw?oc=5",
+      "summary": "ブランドマーケに台頭「PR発想」 キットカット盗難でネスレが奇策&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-09T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-10T07:46:32+08:00"
+    },
     {
       "site_name": "朝日グループYouTube",
       "site_name_en": "Asahi Group YouTube",
@@ -4875,210 +5056,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-11T00:40:13+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "TikTok内の偶然の“おすすめ”を買う新潮流 広告嫌いにも刺さり655億円",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00003/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。「TikTok Shop」は、商品との偶然の出合いという新たな価値をライブコマースにもたらした。26年4月に加わった「LIVEオークション」機能も熱狂を生んだ。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-09T00:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 2
-        },
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "营销创新",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "「未来のレモンサワー」超え 折って飲むカード型容器が推し活の定番に",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00006/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。飲料や食品のヒットを支えてきた革新的容器の系譜に、2027年、「カード型」のパウチが加わる。片手で開封できる手軽さに加え、トレーディングカードのようなコレクション性も備える。今後の登場が期待される商品の顔ぶれには、サプリメント系以外に、水や炭酸水、酒に入れる“味変”用の濃縮液タイプも。果たして、その実力は？",
-      "published_at": "2026-11-09T00:01:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "革新的",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "半年に150の機能が追加されるShopify AIに選ばれるショップへの近道に",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01505/00002/?n_cid=nbpnxr_rss",
-      "summary": "世界175カ国以上で使われているEC構築プラットフォームのShopify。半年ごとの大規模アップデートでは150以上の機能が追加され続けている。AIは作業代替にとどまらず、売れ行きの分析から施策の提案、実行までこなす。さらにエージェンティックコマースへの対応も進んでおり、AIに選ばれるショップづくりの道が開ける。",
-      "published_at": "2026-11-09T00:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "傘にもバッグにも付く“推しの目印”が衝撃の1.2億個超 なぜ売れた？",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00002/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。「目印チャーム」は、持ち物の識別という実用性を備えることで、推し活グッズの日常化を後押しした。日常生活に自然に取り入れられ、同じ推しを持つ人との交流のきっかけにもなる。重ね付け人気の高まりもあり、チャームを収納・展示するアイテムもヒットした。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-09T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "26年12月、「アトレ中野」開業 未来消費カレンダー",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00480/00254/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンド「未来消費カレンダー」は、将来話題となりそうな新製品、新施設、商戦・イベントなどの予定を一覧できるサービスだ。新着情報を毎週更新している。2026年12月9日「『アトレ中野』開業」ほか18件の情報を追加した。",
-      "published_at": "2026-11-09T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "話題",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "「食べるサボテン」が本気 NEXTブロッコリー、大手スーパーに広がる？",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00005/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年4月号」では、「2027年ヒット予測ベスト30」を特集。近年人気のブロッコリーが国の「指定野菜」に加わり、早くも “NEXTブロッコリー”として食用ウチワサボテンが期待を集める。栄養価が高く、便通改善や腹持ちの良さなど複数の健康機能について研究が進む。首都圏ではいくつもの大手スーパーがテスト販売を開始。サボテンが観葉植物から食べる野菜へ変わる日が、間もなくやって来る。",
-      "published_at": "2026-11-09T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "1位は「発表！「未来の市場をつくる100社」 26年に飛躍する企業を大予測」 ちょうど1年前振り返りランキング",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00138/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年11月9日～12月6日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
-      "published_at": "2026-11-09T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "世界最大級のインテリア見本市に見るトレンド ロープ、韓紙国の新素材",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00947/00330/?n_cid=nbpnxr_rss",
-      "summary": "パリ郊外で年に2回行われる欧州最大規模のインテリア見本市「メゾン・エ・オブジェ」。2026年秋は規模が縮小されていたが、欧米だけでなく中国や韓国の展示も注目を集めていた。欧州屈指のデザインの祭典から、注目の展示を紹介する。",
-      "published_at": "2026-11-09T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新原料",
-          "icon": "🧪",
-          "color": "#059669",
-          "score": 1
-        }
-      ],
-      "primary_category": "新原料",
-      "scraped_at": "2026-11-08T23:39:41+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "「未来のレモンサワー」超え 折って飲むカード型容器が推し活の定番に",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcmFPY3c4Z0tqcEp1QU5zLXF5VFNiMk1IelJ3UWc3b2dJUUtyZWVNME43a2NxV3VHNTE4RXd5VmpHT0pRTUhRT0NiZnBROFRWbUJidnAtRmJmNHZrVEkzeGFNVmZJZmZJamxCWXAxUl9WRHF4MXBSd2pMOXNGYWozTEJhUmxORW52YXZv?oc=5",
-      "summary": "「未来のレモンサワー」超え 折って飲むカード型容器が推し活の定番に&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-08T15:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-08T23:39:38+08:00"
     },
     {
       "site_name": "日経新聞",
