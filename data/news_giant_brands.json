@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-09T03:14:00",
+  "last_updated": "2026-12-09T20:07:28",
   "retention_days": 7,
-  "total": 866,
-  "s_count": 61,
+  "total": 870,
+  "s_count": 62,
   "a_count": 8,
-  "b_count": 797,
+  "b_count": 800,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,13 +36,57 @@
   ],
   "articles": [
     {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "キリンビール、従業員とともに適正飲酒啓発を推進 日常のお酒の疑問から飲み方を考える新Webコンテンツ「アルある調査団」を公開",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1209_03.html",
+      "published_at": "2026-12-09T04:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "オレンジの爽やかな香りとほろ苦さを楽しむ、ひと手間かけた上質なうまさ。「麒麟特製 ビターオレンジサワー（期間限定）」新発売",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1209_01.html",
+      "published_at": "2026-12-09T02:00:05",
+      "summary": "",
+      "level": "S",
+      "level_reason": "营销创新"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "パナソニック株式会社と協同した実証実験を開始",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1209_02.pdf",
+      "published_at": "2026-12-09T01:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Asahi",
       "brand_cn": "朝日",
       "region": "日本",
       "title": "Asahi Group Philosophy（グループ理念）",
       "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-12-08T00:00:00",
+      "published_at": "2026-12-09T00:00:00",
       "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.09日清食品「カップヌードル ドミノ・ピザ チリトマト」(12月14日発売)",
+      "url": "https://www.nissin.com/jp/news/14015/",
+      "published_at": "2026-12-09T00:00:00",
+      "summary": "",
       "level": "B",
       "level_reason": "企业动态"
     },
