@@ -1,27 +1,99 @@
 {
-  "total": 219,
+  "total": 221,
   "s_plus_count": 43,
   "sites": [
+    "日経新聞",
     "朝日グループYouTube",
-    "日経xTrend",
-    "日経新聞"
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
     "其他": 105,
+    "品牌故事": 18,
     "营销创新": 14,
     "新产品": 58,
-    "品牌故事": 16,
     "新包装": 8,
     "并购融资": 3,
     "联名营销": 11,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-10 07:46",
-  "last_updated_iso": "2026-12-10T07:46:47.882745+08:00",
+  "last_updated": "2026-12-10 22:55",
+  "last_updated_iso": "2026-12-10T22:55:18.632129+08:00",
   "articles": [
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "旭松食品[2911]：「新あさひ豆腐（高野豆腐）」が「わが社の看板商品」を受賞 ～食文化振興と技術向上への取り組みが高く評価～ 2026年12月10日(適時開示) ：日経会社情報DIGITAL",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE03NVdYV1BucVJXQ25WS1l6enhwRngxZURXT1RXeEkyYjZOV1RhQ2pzVXlLZnR5Vk9vcG5CeWR0UUdYMWlPYWw5X3E0MWxYclhkZVBxUkJEU1E1OFZJRU1RTnBUeTRNMXBldWc?oc=5",
+      "summary": "旭松食品[2911]：「新あさひ豆腐（高野豆腐）」が「わが社の看板商品」を受賞 ～食文化振興と技術向上への取り組みが高く評価～ 2026年12月10日(適時開示) ：日経会社情報DIGITAL&nbsp;&nbsp;日本経済新聞",
+      "published_at": "2026-12-10T01:30:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-10T22:55:03+08:00"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "アサヒスーパードライ WEBCM 「刷新 BEER is DRY！ ビールのど真ん中へ 久々に飲んだ人の『生声』」篇",
+      "url": "https://www.youtube.com/watch?v=_HagZjd-1Yw",
+      "summary": "アサヒスーパードライ WEBCM 「刷新 BEER is DRY！ ビールのど真ん中へ 久々に飲んだ人の『生声』」篇 楽曲：ONE OK ROCK / We are ▼アサヒスーパードライ ブランドサイト https://www.asahibeer.co.jp/superdry/",
+      "published_at": "2026-12-10T01:00:07Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-10T22:55:18+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i4.ytimg.com/vi/_HagZjd-1Yw/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "アサヒスーパードライ WEBCM 「刷新 BEER is DRY！ ビールのど真ん中へ 飲んだ人の『生声』」篇",
+      "url": "https://www.youtube.com/watch?v=kQGCPsn6mlY",
+      "summary": "アサヒスーパードライ WEBCM 「刷新 BEER is DRY！ ビールのど真ん中へ 飲んだ人の『生声』」篇 楽曲：ONE OK ROCK / We are ▼アサヒスーパードライ ブランドサイト https://www.asahibeer.co.jp/superdry/",
+      "published_at": "2026-12-10T01:00:05Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-10T22:55:18+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i4.ytimg.com/vi/kQGCPsn6mlY/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -5056,28 +5128,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-11T00:40:13+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "「未来のレモンサワー」超え 折って飲むカード型容器が推し活の定番に",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9pdXlhM0pyZ2pncHBxajhNREgyUERqWElfMHdNcUFEMmEyLVBKUlM3a3N0djM1WGVhNE9EOFozdTNvYzhocjBYc0draFRPdU9vd0FqbVdoTXh6TlBiblRvbF9FcWtTUQ?oc=5",
-      "summary": "「未来のレモンサワー」超え 折って飲むカード型容器が推し活の定番に&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-08T15:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-09T15:20:45+08:00"
     },
     {
       "site_name": "日経新聞",

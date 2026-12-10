@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-10T05:56:05",
+  "last_updated": "2026-12-10T22:55:02",
   "retention_days": 7,
-  "total": 870,
+  "total": 872,
   "s_count": 62,
   "a_count": 8,
-  "b_count": 800,
+  "b_count": 802,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -35,6 +35,28 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "「メルシャン・ワインズ ダンデライオン」が発売から３カ月で年間販売目標を達成！",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1210_01.pdf",
+      "published_at": "2026-12-10T06:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "소비자 트렌드를 콘텐츠와 제품으로… CJ제일제당, 경계 넘나드는 마케팅으로 브랜드 경쟁력 강화2026.12.10",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1867",
+      "published_at": "2026-12-10T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "Kirin",
       "brand_cn": "麒麟",
