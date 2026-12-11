@@ -1,27 +1,143 @@
 {
-  "total": 221,
-  "s_plus_count": 43,
+  "total": 219,
+  "s_plus_count": 41,
   "sites": [
-    "日経新聞",
     "朝日グループYouTube",
+    "日経新聞",
     "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 105,
+    "营销创新": 15,
+    "新产品": 54,
+    "其他": 106,
     "品牌故事": 18,
-    "营销创新": 14,
-    "新产品": 58,
     "新包装": 8,
     "并购融资": 3,
     "联名营销": 11,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-10 22:55",
-  "last_updated_iso": "2026-12-10T22:55:18.632129+08:00",
+  "last_updated": "2026-12-11 10:10",
+  "last_updated_iso": "2026-12-11T10:10:31.092793+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01524/00007/?n_cid=nbpnxr_rss",
+      "summary": "米国でFDMと呼ばれる、新しいマーケティング職種による求人が相次いでいる。単にAIを道具として使いこなすだけでなく、業務で有用なAIエージェントの仕組みまで、自ら手を動かしてつくり出せるマーケター人材だ。その登場によって、マーケターの働き方はもちろん、マーケティング組織の姿そのものが大きく変わるかもしれない。日本のマーケターは、この動きから何を学ぶべきか。",
+      "published_at": "2026-12-11T00:02:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-11T10:10:18+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "辛ラーメンをなぜ辛いまま売るのか 近くて“遠い”、日韓消費者の好み",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01530/00005/?n_cid=nbpnxr_rss",
+      "summary": "2026年、渋谷や表参道に生まれた店が若者の間で大きな話題になった。韓国の大手百貨店を運営する2社がそれぞれ日本に進出したのだ。一方で、お手軽韓国グルメの代表格「辛ラーメン」は、1986年に韓国で発売して以来、徐々に日本で広がり、着実に売り上げを伸ばしている。こうした韓国の有名企業は、日本の消費者をどう攻略しようとしているのか。「日本進出」の成功法則を聞いた。",
+      "published_at": "2026-12-11T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-11T10:10:18+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "Amazonの自前化でネットスーパー市場が大混乱 専門家が見る強みと課題",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02007/?n_cid=nbpnxr_rss",
+      "summary": "Amazonが倉庫出荷型のネットスーパーに本格参入する。米国と同様に、生鮮食品と日用品をワンストップで購入できるサービスを実現するのが狙いだ。一方、Amazon経由で店舗から生鮮食品を販売していた提携スーパー8社は重要な販路を失うことになる。注文・決済と配送という重要な顧客接点を押さえるAmazonに対抗するのは容易ではない。",
+      "published_at": "2026-12-11T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-11T10:10:18+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaWFEajdzaGZESFBJOUl0WW1PLWlwYVlVUDhNZHVNd3hVZ01vWDBpTHhTWm5MVGlHMnlMam4tc1JHUTZoSVdxWmQzWnJmS3JOdVlURzZ6UDRGUlNiYVNQN0oyNWxvcHowcEZQWmVDaU5fV015NU1uS25mcUZGNnpiR0JIQVlPdWR1cjI4?oc=5",
+      "summary": "米国で爆誕、年収3000万円の新職種「FDM」 仕組みがつくれるマーケター&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-10T15:02:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-11T10:10:15+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "日清食品が新ブランド「完全メシ」発売 宿願のおいしい栄養食 （2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8tRlBmNlZtcDVCZEtraWxrUmpYWnNPZHJDb09mSDRmQXZfbkJadWhLc2YtQ29Vb01oZUhreHRndS12cG83UjMtd1VvLV96SHZSYWVRRW1vSno5eGhYdC1VLTRtckRZTnplTERLRzJIRjB2dzNG?oc=5",
+      "summary": "日清食品が新ブランド「完全メシ」発売 宿願のおいしい栄養食 （2ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-10T09:09:59Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-11T10:10:15+08:00"
+    },
     {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
@@ -43,6 +159,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-10T22:55:03+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "旭松食品",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORXE1LS1pVkJadFFsMmQ4em9OWEhDUkZjM2NUcHF1Z2pQNmpKWGFjSjBmSldlQVFjUWhmUjhuX1hONWNsTFAwQW1rOE5GbEhnOGViRnd6NEVnNkotYWZ1amU4VldmTWFhc29sZGRpb2tkYmVRTTdjN0tOOU5nN1pVSWRsQlBURTBjMU5TeU1GVWlxb1BvX3JyWWE4b3czT2tPNGpxU0NpTUdBbFA3MlpPcHN6S0ZyZW9YR3E5SUdyXzB0SV85U0I0QnZwc2M?oc=5",
+      "summary": "旭松食品&nbsp;&nbsp;日本経済新聞",
+      "published_at": "2026-12-10T01:30:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-11T10:10:15+08:00"
     },
     {
       "site_name": "朝日グループYouTube",
@@ -4954,160 +5092,6 @@
       "scraped_at": "2026-11-12T00:45:24+08:00"
     },
     {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【日経トレンディヒット予測8、9位】食洗機の75％の不満を解消する洗剤",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00008/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。推し活は「消費」から「資産形成」へ変わるのか。純金製トレーディングカード「キントレ」は、日本発の人気IPと金という実物資産を組み合わせ、コレクション価値と資産価値の両立を狙う新発想の商品だ。一方、家事領域ではライオンの「CHARMYクリスタ 予洗い専用泡スプレー」が、食洗機利用者の不満だった予洗いの手間を解消する。2027年は、従来にない付加価値を提供する商品が、需要を生み出す年になりそうだ。",
-      "published_at": "2026-11-10T00:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-10T03:19:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "発売150日で1億本出荷 賛否両論のNOPEで炭酸飲料市場が爆伸び",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00005/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。「ギルティ炭酸 NOPE」は若年層が炭酸飲料を飲みたくなる「ストレスを発散する時間」に着目。“甘濃い”味わいに仕上げ、あえてカロリーを気にせず欲望のままに楽しむ「ギルティ消費」を生み出した。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-10T00:01:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "億本",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-10T03:19:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "KFCが看板バーガー刷新 1兆円市場で起きている「利用時間帯」争奪戦",
-      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03000/?n_cid=nbpnxr_rss",
-      "summary": "日本ケンタッキー・フライド・チキンは、1983年発売の「チキンフィレサンド」をルーツとする定番バーガーを43年ぶりに刷新し、「オリジナルチキンバーガーズ」として発売した。その背景には、1兆円を超えて拡大するハンバーガー市場と、各チェーンによる利用時間帯の獲得競争がある。",
-      "published_at": "2026-11-10T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-10T03:19:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【日経トレンディヒット予測6、7位】おすすめ疲れを解消する音楽SNS",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00007/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。「熟成を待つ楽しみ」と「偶然の出合い」を消費価値に変える動きが広がっている。缶の中で2次発酵が進み、好みのタイミングで味わえるスパークリングワインや、街ですれ違った人が聞いている楽曲と出合える音楽SNSが登場。待つ時間や人との接点まで価値化する発想が、新たな市場を切り開こうとしている。そんな“体験型消費”を象徴する2つの注目サービスを追う。",
-      "published_at": "2026-11-10T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-10T03:19:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "大盛況の「ボンボンドロップ」。ブームの“熱源”は推し活＆平成女児",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00004/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。ぷっくりとした見た目が特徴の「ボンボンドロップシール」は、「平成女児ブーム」と“推し活”を背景に市場が急拡大。平成時代にシール帳遊びに夢中だった子供たちが大人になり、懐かしさや「推し」のキャラクター目当てに、シールの収集や交換に熱中している。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-10T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "見た目",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-10T03:19:27+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "発売150日で1億本出荷 賛否両論のNOPEで炭酸飲料市場が爆伸び",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQjdDVkVzMkFOZEhldU4xeVhGYjVKX1BzUXBPNFJZVjNSZVpZb2toS1ZsU08tWDFIZEJ2dkp1UlhiNVNoS1pZbU5OaVRRM0NRQVRBWWJLci1hdzVQSV9XWUM4ZXJ3eW1tdjRWTzlDeXlRM1o5by1FYTZZWVRjeERkZGZWVzNjWFVOM3h6UGhRaw?oc=5",
-      "summary": "発売150日で1億本出荷 賛否両論のNOPEで炭酸飲料市場が爆伸び&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-09T15:01:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "億本",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-10T03:19:25+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "缶の中で熟成するスパークリングワイン 音楽と偶然出合うSNSに注目",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQWFdEbW5rZE45VkVHQUd2V1ZWLW1BZ1N2QndySU5vcHM1ZkFUTVh1NVZHbThyOEhfWnpjYUFGUnJTdVRSSFRjRXFFR2ZPWkpSeFNkeWxxeE5HQ1ZaV1ZSekI0cFhEdC1tV0Rzckl1RjVLam8yd1hfdDJfVGNVOTFnYnF4b2hMNG9ORHA4?oc=5",
-      "summary": "缶の中で熟成するスパークリングワイン 音楽と偶然出合うSNSに注目&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-09T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-10T03:19:25+08:00"
-    },
-    {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
       "region": "日本",
@@ -5128,28 +5112,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-11T00:40:13+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "－196〈マンゴー〉",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaDNDSHhWc1FvcWw0ei1HWVMwd3d1VWpVYWxZaC1KTkh4MmhzWmNlYkF4dzVvNDFTSzZRREZOZ2ZLNEJMS1ZGeFBqWk83UDhKb2c0TUIzcFZJOU9ucUJNSERiN3AydkZDZ0xfNzhDM1ZjSVRSY1o0eEJMU2JIS0lvMk1UbVZfVGVucnc?oc=5",
-      "summary": "－196〈マンゴー〉&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-08T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-10T03:19:25+08:00"
     }
   ]
 }
