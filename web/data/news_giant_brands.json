@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-11T07:41:52",
+  "last_updated": "2026-12-11T23:55:42",
   "retention_days": 7,
-  "total": 872,
+  "total": 875,
   "s_count": 62,
   "a_count": 8,
-  "b_count": 802,
+  "b_count": 805,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -39,6 +39,28 @@
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
+      "title": "修学旅行を控えた高校で「免疫ケア」セミナーを開催 大切な学校行事に向け、日々の生活習慣と体調管理を考える機会を提供",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1211_01.html",
+      "published_at": "2026-12-11T06:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.11日清食品ホールディングス日清食品ホールディングスがCDPの「気候変動」分野で最高評価の「A」を初めて獲得",
+      "url": "https://www.nissin.com/jp/news/14016/",
+      "published_at": "2026-12-11T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
       "title": "「メルシャン・ワインズ ダンデライオン」が発売から３カ月で年間販売目標を達成！",
       "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1210_01.pdf",
       "published_at": "2026-12-10T06:00:05",
@@ -54,6 +76,17 @@
       "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1867",
       "published_at": "2026-12-10T00:00:00",
       "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/cheerios-brings-harry-potter-into-the-muggle-world-with-new-pumpkin-spice-cheeriowls-cereal",
+      "published_at": "2026-12-10T00:00:00",
+      "summary": "Cheerios Brings Harry Potter™ into the Muggle World with New Pumpkin Spice ‘CheeriOwls’ Cereal",
       "level": "B",
       "level_reason": "企业动态"
     },

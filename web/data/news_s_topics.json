@@ -1,10 +1,10 @@
 {
-  "total": 219,
+  "total": 220,
   "s_plus_count": 41,
   "sites": [
-    "朝日グループYouTube",
     "日経新聞",
-    "日経xTrend"
+    "日経xTrend",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
@@ -12,15 +12,15 @@
   "category_stats": {
     "营销创新": 15,
     "新产品": 54,
-    "其他": 106,
+    "其他": 107,
     "品牌故事": 18,
     "新包装": 8,
     "并购融资": 3,
     "联名营销": 11,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-11 10:10",
-  "last_updated_iso": "2026-12-11T10:10:31.092793+08:00",
+  "last_updated": "2026-12-11 23:55",
+  "last_updated_iso": "2026-12-11T23:55:59.636086+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -1230,6 +1230,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-05T01:31:53+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "無塩ポテトチップス、二郎風ラーメンが上半期にヒット【食品】",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeVNkcnVCLV9ITl9zYUZBTHQyNkk2U0ttajlfSWNrOEotV1lGdnVIZ0xvSVYzUk10SUdMUGlpWm9ERzRxazJMaFBJRU1aeWItdmtmQTFPZDNRSXhGdC15Q3M5VG9KQ25qRmdxTkg3clJQeGtTR1BmSm5uUnZWTEJoU3dxOWh4WlNzd19QaHVIYVpGOHNqWEE?oc=5",
+      "summary": "無塩ポテトチップス、二郎風ラーメンが上半期にヒット【食品】&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-03T13:54:51Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-11T23:55:43+08:00"
     },
     {
       "site_name": "日経xTrend",
