@@ -1,22 +1,43 @@
 {
-  "last_updated": "2026-12-12T19:36:14.330871+08:00",
+  "last_updated": "2026-12-13T05:47:41.701677+08:00",
   "retention_hours": 24,
-  "total": 31,
+  "total": 35,
   "sources": [
-    "Food Dive",
     "Food Safety News",
     "Mognavi",
-    "Nutraceutical Business Review",
-    "The Food Institute",
     "食品産業新聞社"
   ],
   "articles": [
+    {
+      "id": "6f775000a347b754",
+      "title": "今週新発売のセブンイレブンお弁当🍱まとめ！『ハンバーグ弁当　デミグラスソース』、『よくばり中華　海老チリ＆玉子のせ炒飯』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！セブンイレブンお弁当の新商品情報をお届けします。今週新発売の#セブンイレブンお弁当セブン-イレブン ハンバーグ弁当 デミグラス…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121208/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
     {
       "id": "e2bd3eaede83de70",
       "title": "今週新発売のセブンイレブンお弁当🍱まとめ！『ハンバーグ弁当　デミグラスソース』、『よくばり中華　海老チリ＆玉子のせ炒飯』など♪",
       "summary": "こんにちは、もぐナビ編集部です！セブンイレブンお弁当の新商品情報をお届けします。今週新発売の#セブンイレブンお弁当セブン-イレブン ハンバーグ弁当 デミグラス…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121208/?utm_source=rss&utm_medium=mognavinews_20261212",
       "published_at": "2026-12-12T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "e6b794a25eeed5fa",
+      "title": "今週新発売の惣菜パンまとめ！『ハムとベシャメルソースのフランスパン』、『喫茶店風グラタントースト』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンヤマザキ ハムとベシャメルソースのフランスパン 袋1個ソフトフランスパンに…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121207/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T15:01:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -36,11 +57,35 @@
       "language": "ja"
     },
     {
+      "id": "4c8b277f5a53072a",
+      "title": "【2026年12月第2週】和菓子・その他ランキング1位はどら焼きヌーボー！冬の和スイーツ急上昇まとめ",
+      "summary": "2026年12月第2週、和菓子・その他カテゴリのランキングが出揃いました。冬ならではの温かみのある和スイーツから、ロングセラーの安定した人気商品まで、今週も目…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31831/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T15:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "64754ab77c5b214e",
       "title": "【2026年12月第2週】和菓子・その他ランキング1位はどら焼きヌーボー！冬の和スイーツ急上昇まとめ",
       "summary": "2026年12月第2週、和菓子・その他カテゴリのランキングが出揃いました。冬ならではの温かみのある和スイーツから、ロングセラーの安定した人気商品まで、今週も目…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31831/?utm_source=rss&utm_medium=mognavinews_20261212",
       "published_at": "2026-12-12T15:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "fbde152191190b7b",
+      "title": "【2026年12月第2週】アイス・コンビニアイスランキング1位はハーゲンダッツ抹茶ショコラタルト！新商品・急上昇注目商品まとめ",
+      "summary": "2026年12月第2週のアイス・コンビニアイスランキングが発表されました！寒い季節でもアイスへの愛は止まらない、そんなもぐナビユーザーの熱い投票結果をお届けし…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31830/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T14:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -60,11 +105,35 @@
       "language": "ja"
     },
     {
+      "id": "1d2abc0e53e7816f",
+      "title": "今週新発売の菓子パン🍫まとめ！『ピカチュウのミニ蒸しケーキ　チョコ　カルシウム入り』、『うるおいサンド　ブルーベリー』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンリョーユーパン ピカチュウのミニ蒸しケーキ チョコ カルシウム入り 袋1個…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121206/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "1f23a3e2dcf5030c",
       "title": "今週新発売の菓子パン🍫まとめ！『ピカチュウのミニ蒸しケーキ　チョコ　カルシウム入り』、『うるおいサンド　ブルーベリー』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンリョーユーパン ピカチュウのミニ蒸しケーキ チョコ カルシウム入り 袋1個…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121206/?utm_source=rss&utm_medium=mognavinews_20261212",
       "published_at": "2026-12-12T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "b5120a6d00b9135b",
+      "title": "【2026年12月第2週】プリン・ゼリー・カップデザートランキング1位は至福のカスタードプリン！苺スイーツ新登場まとめ",
+      "summary": "2026年12月第2週のプリン・ゼリー・カップデザートランキングが出揃いました。冬の寒い季節にこそ食べたくなる、とろりと濃厚なカップデザートたちが勢揃いです。…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31829/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T13:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -84,6 +153,18 @@
       "language": "ja"
     },
     {
+      "id": "69f9e1acd40b8bf6",
+      "title": "今週新発売の菓子パン🍫まとめ！『冬の温州みかんぱん』、『熟ふわロール　チョコホイップ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンYKベーキング 冬の温州みかんぱんもちっと柔らかい生地に、和歌山県産温州み…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121205/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "edddce9b31e0aeeb",
       "title": "今週新発売の菓子パン🍫まとめ！『冬の温州みかんぱん』、『熟ふわロール　チョコホイップ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンYKベーキング 冬の温州みかんぱんもちっと柔らかい生地に、和歌山県産温州み…",
@@ -96,11 +177,35 @@
       "language": "ja"
     },
     {
+      "id": "213ce922b568104d",
+      "title": "【2026年12月第2週】ケーキ・洋菓子ランキング1位はヤマザキ厚切りロールケーキ！新商品・急上昇アイテムまとめ",
+      "summary": "2026年12月第2週のケーキ・洋菓子ランキングが出揃いました。冬ならではのスイーツや定番の人気商品が顔をそろえ、今週も目が離せない結果となっています。さっそ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31828/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T12:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "307720a4908b55ed",
       "title": "【2026年12月第2週】ケーキ・洋菓子ランキング1位はヤマザキ厚切りロールケーキ！新商品・急上昇アイテムまとめ",
       "summary": "2026年12月第2週のケーキ・洋菓子ランキングが出揃いました。冬ならではのスイーツや定番の人気商品が顔をそろえ、今週も目が離せない結果となっています。さっそ…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31828/?utm_source=rss&utm_medium=mognavinews_20261212",
       "published_at": "2026-12-12T12:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "84f238ebd3d26991",
+      "title": "今週新発売の菓子パン🍫まとめ！『ピカチュウのミニ蒸しケーキ　チョコ　カルシウム入り』、『アップルカスタードコッペ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パン第一パン ピカチュウのミニ蒸しケーキ チョコ カルシウム入りチョコ味のふん…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121204/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T11:31:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -130,6 +235,18 @@
       "category": "综合",
       "level": "A",
       "language": "en"
+    },
+    {
+      "id": "950f8a773c8aa6cf",
+      "title": "【2026年12月第2週】惣菜パンランキング1位は炙りチャーシューてりマヨ！久しぶりランクインも見逃せないまとめ",
+      "summary": "2026年12月第2週の惣菜パンランキングが出そろいました。寒い季節にうれしいボリューム系やチーズ系が顔をそろえ、今週も目移りするラインナップです。さっそくト…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31827/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
     },
     {
       "id": "b72de70df5fb3a5e",
@@ -168,6 +285,18 @@
       "language": "ja"
     },
     {
+      "id": "409046f4f45df0e6",
+      "title": "今週新発売の菓子パン🍫まとめ！『メロンパン　わたぼく牛乳入りクリーム』、『ドーナツステーション　クロワッサンドーナツ　アーモンドチョコ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ メロンパン わたぼく牛乳入りクリーム 袋1個わたぼく牛乳入りのミ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121203/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "dfa485ddbefe28f2",
       "title": "今週新発売の菓子パン🍫まとめ！『メロンパン　わたぼく牛乳入りクリーム』、『ドーナツステーション　クロワッサンドーナツ　アーモンドチョコ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ メロンパン わたぼく牛乳入りクリーム 袋1個わたぼく牛乳入りのミ…",
@@ -190,6 +319,18 @@
       "category": "综合",
       "level": "A",
       "language": "en"
+    },
+    {
+      "id": "d9241a948e73cc61",
+      "title": "【2026年12月第2週】シリアル・その他パンランキング1位はオールブラン！冬の健康シリアル注目商品まとめ",
+      "summary": "2026年12月第2週のシリアル・その他パンカテゴリランキングが出揃いました。寒い季節にも手軽においしく食べられるシリアルを中心に、今週はどんな商品がTop3…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31826/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
     },
     {
       "id": "289ec9d040748bdc",
@@ -216,11 +357,35 @@
       "language": "ja"
     },
     {
+      "id": "f8a1626abd98ca74",
+      "title": "今週新発売の菓子パン🍫まとめ！『白いコッペパン　みたらし＆ホイップ』、『梨クリームパイ　市川のなしジャム入りクリーム』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ 白いコッペパン みたらし＆ホイップ 袋1個白いコッペパンにみたら…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121202/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "fed514a1f071026f",
       "title": "今週新発売の菓子パン🍫まとめ！『白いコッペパン　みたらし＆ホイップ』、『梨クリームパイ　市川のなしジャム入りクリーム』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ 白いコッペパン みたらし＆ホイップ 袋1個白いコッペパンにみたら…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121202/?utm_source=rss&utm_medium=mognavinews_20261212",
       "published_at": "2026-12-12T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "835f6381f5b28483",
+      "title": "【2026年12月第2週】菓子パンランキング1位はヤマザキ もっちりとした牛乳ホイップパン！新商品・急上昇商品まとめ",
+      "summary": "2026年12月第2週の菓子パンランキングが発表されました。冬らしいあたたかみのある風味の商品や、フルーツの甘さが光る一品など、今週も個性豊かなラインナップが…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31825/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T09:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -240,6 +405,18 @@
       "language": "ja"
     },
     {
+      "id": "34b3fca9c366505c",
+      "title": "今週新発売のコンビニホットスナックまとめ！『コク濃！ビーフシチューコロッケ』、『スペシャルななチキ　骨付き』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックセブン-イレブン コク濃！ビーフシチューコ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121201/?utm_source=rss&utm_medium=mognavinews_20261213",
+      "published_at": "2026-12-12T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "3fbb414f7c83993e",
       "title": "今週新発売のコンビニホットスナックまとめ！『コク濃！ビーフシチューコロッケ』、『スペシャルななチキ　骨付き』など♪",
       "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックセブン-イレブン コク濃！ビーフシチューコ…",
@@ -250,138 +427,6 @@
       "category": "综合",
       "level": "A",
       "language": "ja"
-    },
-    {
-      "id": "fd33c7e469e4113f",
-      "title": "YouTuber’s Joyride candy brand says Mondelēz lawsuit seeks to ‘shut down fair competition’",
-      "summary": "The allegation comes a month after the food giant said Joyride was illegally copying its popular Sour Patch Kids.",
-      "url": "https://www.fooddive.com/news/joyride-candy-says-mondelez-lawsuit-hurts-competition/877086/",
-      "published_at": "2026-12-12T03:00:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "def1ad2f978c39bd",
-      "title": "Food and beverage giants undergo wave of restructuring",
-      "summary": "From Hershey to General Mills, companies are taking more aggressive steps to reorganize their businesses to jumpstart growth and improve profitability.",
-      "url": "https://www.fooddive.com/news/food-bev-restructuring-hershey-general-mills/877068/",
-      "published_at": "2026-12-11T23:57:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "89cf353bcb2f7857",
-      "title": "Mars inks California solar deal to cut supply chain emissions",
-      "summary": "The Snickers maker is backing two solar projects through an agreement with renewable energy developer Terra-Gen.",
-      "url": "https://www.fooddive.com/news/mars-inks-california-solar-deal-to-cut-supply-chain-emissions/876483/",
-      "published_at": "2026-12-11T23:36:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "07c7deda26b89b0f",
-      "title": "Leftovers: Dortios Protein adds first new flavor | Sour Patch Kids get crunchy",
-      "summary": "The PepsiCo-owned brand is adding spice to its protein lineup, while Kings Hawaiian give bread rolls a holiday twist.",
-      "url": "https://www.fooddive.com/news/doritos-protein-sweet-spicy-chili-sour-patch-kids-crunch-kings-hawaiian-gingerbread/877070/",
-      "published_at": "2026-12-11T23:01:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "c63a1ebb775e1100",
-      "title": "Malls Are Making a Comeback – and F&B Is Fueling Much of the Growth",
-      "summary": "Malls are making a comeback as restaurants, beverage shops, and specialty grocers become major traffic drivers. Gen Z shoppers are helping fuel the resurgence, prompting mall operators to rethink…",
-      "url": "https://foodinstitute.com/focus/malls-are-making-a-comeback-and-fb-is-fueling-much-of-the-growth/?utm_source=rss&utm_medium=rss&utm_campaign=malls-are-making-a-comeback-and-fb-is-fueling-much-of-the-growth",
-      "published_at": "2026-12-11T23:00:15+08:00",
-      "source": "The Food Institute",
-      "region": "北美",
-      "category": "综合",
-      "level": "A",
-      "language": "en"
-    },
-    {
-      "id": "652179d4a67bcd85",
-      "title": "Beyond beauty: how cosmetics and nutraceuticals are shaping skin longevity",
-      "summary": "As nutricosmetics matures, increasingly targeted beauty needs, a holistic understanding of skin health and cross-industry inspiration are opening new territories for innovation and differentiation",
-      "url": "https://nutraceuticalbusinessreview.com/beyond-beauty-how-cosmetics-and-nutraceuticals-are-shaping",
-      "published_at": "2026-12-11T20:32:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "2ab83e1396758155",
-      "title": "Liquid supplements: connecting formulation science and industrial innovation",
-      "summary": "How can liquid supplements create new opportunities for brands? Cecilia Cavazzuti (Modena General Manager) and Martina Montanari (Modena R&D Manager) discuss customer-driven industrial investments,…",
-      "url": "https://nutraceuticalbusinessreview.com/liquid-supplements-connecting-formulation-science-and-industrial-innovation",
-      "published_at": "2026-12-11T20:32:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "fab190fa54c925b0",
-      "title": "Women’s health: unlocking new innovation opportunities at every life stage",
-      "summary": "Women's health is moving towards more targeted supplementation. Discover how life-stage nutrition, scientific advances and tailored formulations create new opportunities for nutraceutical brands",
-      "url": "https://nutraceuticalbusinessreview.com/women-s-health-unlocking-new-innovation-opportunities-at-every",
-      "published_at": "2026-12-11T20:32:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "8aef95bae227d7a4",
-      "title": "Bridging science and consumer experience to drive nutraceutical innovation",
-      "summary": "How can brands turn market trends into meaningful product innovations? Naturacare's Marketing and Product Innovation Lead, Charlène Buisson, shares her perspective on science, differentiation and…",
-      "url": "https://nutraceuticalbusinessreview.com/bridging-science-and-consumer-experience-to-drive-nutraceutical",
-      "published_at": "2026-12-11T20:31:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "d63abba1143be44e",
-      "title": "One shared health ambition, endless possibilities for product innovation",
-      "summary": "What makes a dosage form the right choice for your product? Explore how ingredient characteristics, consumer preferences and brand positioning can guide your next nutraceutical development project",
-      "url": "https://nutraceuticalbusinessreview.com/one-shared-health-ambition-endless-possibilities-for-product",
-      "published_at": "2026-12-11T20:31:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "31c04e25c846d9eb",
-      "title": "Chewable omega-3 emulsion improves EPA and DHA bioavailability by 25%, study finds",
-      "summary": "A randomised crossover trial found that a chewable, pre-emulsified fish oil supplement increased EPA and DHA absorption compared with conventional soft-gel capsules",
-      "url": "https://nutraceuticalbusinessreview.com/chewable-omega-3-emulsion-improves-epa-dha-bioavailability-study",
-      "published_at": "2026-12-11T20:06:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
     }
   ]
 }
