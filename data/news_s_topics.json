@@ -1,27 +1,137 @@
 {
-  "total": 198,
-  "s_plus_count": 39,
+  "total": 197,
+  "s_plus_count": 35,
   "sites": [
     "日経xTrend",
-    "朝日グループYouTube",
-    "日経新聞"
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "营销创新": 14,
-    "新产品": 47,
-    "其他": 98,
+    "其他": 99,
+    "新产品": 43,
+    "营销创新": 15,
     "品牌故事": 17,
-    "新包装": 6,
+    "新包装": 7,
     "并购融资": 2,
     "联名营销": 10,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-13 21:59",
-  "last_updated_iso": "2026-12-13T21:59:05.955919+08:00",
+  "last_updated": "2026-12-14 08:18",
+  "last_updated_iso": "2026-12-14T08:18:45.456351+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "AI大予測2027⇒2050～AI社会実装予測～",
+      "url": "https://xtrend.nikkei.com/info/podcast/19/00435/?n_cid=nbpnxr_rss",
+      "summary": "編集部のトレンド・キーワード解説を音声で聴けるポッドキャスト。前半の最新トレンドをチェックする「WEEKLY TREND KEYWORDS」は、ぬいぐるみを持ち歩くぬい活に着目した、東横インの「推し活応援！～ぬいと一緒にお泊り会プラン～」と、乾麺パスタ市場で約4割のシェアを占める日清製粉ウェルナの「マ・マー」の変遷をピックアップ。後半は「AI大予測2027⇒2050～AI社会実装予測～」をお送りします。今回は先週に引き続き、月刊誌『日経トレンディ』2027年1月号の特集「AI大予測」から、ロボディスタンス、AIカンパニー、交代制自動運転 トラック、ドローン枯れ木検知などのAI社会実装予測を紹介します。解説は日経トレンディの川内一史編集長。",
+      "published_at": "2026-12-14T05:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T08:18:32+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "アトムは200台学習、川崎重工は遠隔操作 ヒューマノイド2.0の新局面",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00003/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。2026年、ヒューマノイドロボットの開発競争が新たな段階に入った。アクチュエーターの高性能化やAIの進化を背景に、人型ロボットの実用化が現実味を帯びている。ただし、完全自律型の実現には課題も多い。そこで注目されるのが、自律動作と遠隔操作を組み合わせるなど、実用性を優先した「ヒューマノイド2.0」だ。川崎重工業やugoなどが社会実装を急ぐ一方、ロボットの動きを進化させる学習データの獲得競争も熱を帯びている。なお、本文の最後には「日経トレンディ」該当ページの誌面をそのままPDFで表示するリンクを用意している。ぜひ活用してほしい。",
+      "published_at": "2026-12-14T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-14T08:18:32+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "1位は「オプト、カルタ、ADK…急速に進む広告業界再編 生き残りに3つの道」 ちょうど1年前振り返りランキング",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00143/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年12月14日～2026年1月10日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
+      "published_at": "2026-12-14T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-14T08:18:32+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "企業キャラクター売り上げ貢献ランキング初公開 250キャラの頂点は？",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01521/00002/?n_cid=nbpnxr_rss",
+      "summary": "Suicaのペンギンの“卒業”と後継キャラクターの投票、愛称募集が大きなニュースになるなど、企業キャラクターの存在感が高まっている。では、企業が育ててきたキャラクターは、実際に商品・サービスの売り上げにどれだけ貢献しているのか。日経クロストレンドはBtoC企業・商品サービスの250キャラクターを対象に、3200人規模の消費者調査を実施した。売り上げ貢献ランキングの首位に立ったのは、不二家の「ペコちゃん」。食品関連のキャラクターが強さを見せた。長く愛され、売り上げにも貢献する企業キャラクターの条件を探る。",
+      "published_at": "2026-12-14T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T08:18:32+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "22年に売れるモノは？ 食品・飲料の「ヒット期待商品」13選",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15Q21oUWlzUGlwOHhwZk5kZ2ttTTFDdl9ldGVjQy1PbjM3Ylk3bmZ3ejQ0MGVTc3lxR2drWnZkQWhrd0xqd013SnJVaGk0NTZVb1RFTXZ3eUdSRmNhUmN5bVlSV3p3UHhUMlBj?oc=5",
+      "summary": "22年に売れるモノは？ 食品・飲料の「ヒット期待商品」13選&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-12T03:42:59Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T08:18:30+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -946,6 +1056,28 @@
       ],
       "primary_category": "联名营销",
       "scraped_at": "2026-12-08T06:16:37+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CNFRxLWVTLUdjMkk1RUxLQWNSX0NRanpqWE8wREpZQWRxdm1kM0Y2MFhLQ3plSVBoQU5sWGlsUGtySVl6TUtRZjNuN3RVNUFKUEJPTFJ1dnBQZEpSYnRCNGR5aWhXZw?oc=5",
+      "summary": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-06T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-14T08:18:30+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4334,178 +4466,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-18T16:01:36+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【日経トレンディヒット商品17～20位】キッコーマン開拓“飲む保冷剤”",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00011/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。17位は片手で手軽に食べられる「デルモンテ ピュレフルーツ」。豊富な種類とまとめ買い需要に支えられ、朝の新習慣として定着した。18位は世界累計販売本数800万本以上を記録した「トモダチコレクション わくわく生活」。19位は25年10月の発売から約10カ月で出荷本数1億本を突破した「キリングッドエール」。20位は重要文化財を活用した「奈良監獄ミュージアム」。奈良周辺の観光活性化にも貢献した。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-13T00:01:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "累計販売",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-13T01:13:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "TSIがEC統合で年5億円のコスト削減 AIはニッチに有利、推奨される戦略",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01505/00006/?n_cid=nbpnxr_rss",
-      "summary": "ECプラットフォーム「Shopify」が2026年11月5日に開催したイベント「Shopify Connect Tokyo 2026」では、グローバルで展開するShopifyにおいて、AIによるエージェンティックコマースがどのような影響を与えているのかが語られた。示されたのは、CVRの高さや、ニッチな商品にも光が当たるようになるといったデータだ。AI時代に取るべき対策を紹介する。",
-      "published_at": "2026-11-13T00:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-13T01:13:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【日経トレンディヒット商品13～16位】ファミマが攻略“見るASMR”市場",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00010/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。13位は累計2000万本を売り上げ、26年を代表する一本となったインディーゲーム「めっちゃカメレオン」。14位は「見る」もっちり系グルメ。生地を裂いたり、引き伸ばしたりする動画が話題になり、爆発的に広がった。15位は上下セットで1万2980円（税込み）を実現した「みんなのスーツ」。16位は独自の「生ねり製法」による濃厚な味わいでメガヒットした「生のとき しっとりミルク」。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-13T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "爆発的",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-13T01:13:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "「キリンでは作れない」と言われたクラフトジン 5年で売り上げ10倍",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00782/00015/?n_cid=nbpnxr_rss",
-      "summary": "広島県の老舗酒造である三宅本店が、コロナ禍を機に開発したブランド「クラフトジン瀬戸内」。発売から約5年で売り上げは10倍規模にまで伸長し、全国の飲食店で取り扱われるブランドへと成長した。国内外の品評会でも数々の賞を獲得し、三宅本店が日本酒メーカーから総合酒類メーカーへと転換する象徴的な存在になっている。なぜ、このクラフトジンは多くの支持を集めたのか。その鍵を探っていくと、「瀬戸内」という地域を生かしたブランド戦略が見えてきた。",
-      "published_at": "2026-11-13T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-13T01:13:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【日経トレンディヒット予測19～22位】4000円超えの白黒写ルンです",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00013/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。節約、サステナブル、ペット共生、レトロブームなど、生活者の価値観が多様化するなか、2027年のヒット候補には日常の不満を解消しながら新たな体験を提供する商品・サービスが並んだ。中身が見える断熱ボトル、白黒フィルムの写ルンです、愛犬向け個室サービス、食品ロス削減アプリなど、身近な行動変化を捉えた注目株を追った。なお、本文の最後には「日経トレンディ」該当ページの誌面をそのままPDFで表示するリンクを用意している。ぜひ活用してほしい。",
-      "published_at": "2026-11-13T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "新たな体験",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-13T01:13:27+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "阪神コラボは数分で完売 近澤レース店のブランドを支える商品作り",
-      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/02998/?n_cid=nbpnxr_rss",
-      "summary": "ドラえもんにサザエさん、阪神百貨店のいか焼き…。ハンカチの縁をキャンバスに、デコラティブでありながら美しいレースで描き出す世界に、誰もが夢中になる。近澤レース店には今、コラボの依頼が殺到し、実現まで数年待ちという状況だ。発売のたびに起きる争奪戦を、同社はどうさばいているのか。オンラインでも超人気なのにあえて全国を専用車で回る狙いを聞いた前編に続き、後編では、人気を支える「コラボ」と「仕組み」の裏側に迫る。",
-      "published_at": "2026-11-13T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "完売",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-13T01:13:27+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "Shopifyイベントで明らかにされた、AIコマースの影響",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWUwzeHlJM0t0MGZDcVp5OWdiaHJtR2xqTGRSLU1NeGpjdGlNWE9jdUxSOFV4aUVlZ1RBdjl2VGVuNmFhbDhMbWdUZEVyYjR5LTFrMnJmYkZkb0dJZzljWGx2U1hJS3E4Y2pLb2s5eVllVzdvZElTZ1Q3TzJEamxtUmE1T3JETEc2WWlV?oc=5",
-      "summary": "Shopifyイベントで明らかにされた、AIコマースの影響&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-12T15:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-13T01:13:24+08:00"
     },
     {
       "site_name": "日経新聞",
