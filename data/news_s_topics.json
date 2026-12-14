@@ -1,27 +1,218 @@
 {
-  "total": 197,
+  "total": 206,
   "s_plus_count": 35,
   "sites": [
-    "日経xTrend",
     "日経新聞",
-    "朝日グループYouTube"
+    "朝日グループYouTube",
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 99,
-    "新产品": 43,
+    "其他": 105,
+    "新产品": 45,
     "营销创新": 15,
     "品牌故事": 17,
-    "新包装": 7,
+    "新包装": 8,
     "并购融资": 2,
     "联名营销": 10,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-14 08:18",
-  "last_updated_iso": "2026-12-14T08:18:45.456351+08:00",
+  "last_updated": "2026-12-14 23:00",
+  "last_updated_iso": "2026-12-14T23:00:21.959578+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "消費単価1位がドイツ人に 訪日客の心残り「次こそ体験したい」ことは",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01492/00007/?n_cid=nbpnxr_rss",
+      "summary": "前回は都道府県別に“インバウン度”を探ったが、今回は訪日客の国籍に目を向ける。日本旅行で最もお金を使うのはどの国の人か。観光庁「インバウンド消費動向調査」の2025年のデータを国籍別に分析すると、旅行消費額の総額では中国が首位だった。しかし1人当たりの単価で見ると順位は大きく入れ替わる。1位は米国でも中国でもなく、前年5位から浮上した欧州の国だった。",
+      "published_at": "2026-12-15T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "東大発“ロボット番犬”がクマ撃退へ AIで暗闇も悪路も走破する",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00004/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。クマから人を守るのは、イヌ型の四足歩行ロボット。そんな新たなクマ対策が動き出した。AIでクマを見つけ、大きな音と強い光で山へ追い払う。急斜面や茂みを進むため、AIに歩き方を学習させるなど、山間部での活動を想定した技術開発も進む。機体設計からAI開発、量産まで国内で完結する純国産ロボットは、人と野生動物が共存する社会の実現に貢献できるか。",
+      "published_at": "2026-12-15T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-14T23:00:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "具だくさんタルタル市場1.5倍 キユーピー、明星が主役級を投入",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02010/?n_cid=nbpnxr_rss",
+      "summary": "タルタルソースの市場が急拡大している。2025年の市販用市場は19年比で約1.5倍に成長。従来は揚げ物に添える調味料だったが、パンや麺類、ご飯などにも用途が広がっている。キユーピーは具だくさんのタルタルソースをマヨネーズ、ドレッシングに次ぐ事業の柱に育てようとしている。ファミリーマートや明星食品も具材感や量感を高めた商品を投入し、顧客獲得を狙う。",
+      "published_at": "2026-12-15T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:07+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ファミマCMO足立氏が27年2月で退任 後任は元丸亀製麺CMO南雲氏",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02012/?n_cid=nbpnxr_rss",
+      "summary": "ファミリーマートは2026年12月14日、エグゼクティブ・ディレクターCMO（最高マーケティング責任者）兼 マーケティング本部長 兼 デジタル事業本部長である足立光氏が、2027年2月末で同社を退任すると発表した。後任のCMOには、現エグゼクティブ・ディレクターCSCO 補佐（商品価値・MD 改革）兼2030 プロジェクト室長の南雲克明氏が就く。",
+      "published_at": "2026-12-14T15:15:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-14T23:00:07+08:00"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "アサヒ贅沢搾りDELUXE WEBCM 「裏技」篇改訂版 20秒",
+      "url": "https://www.youtube.com/watch?v=0WH1zTv5ZxU",
+      "summary": "アサヒ贅沢搾りDELUXE WEBCM 「裏技」篇改訂版 ▼贅沢搾りデラックス特設サイトはこちら https://www.asahibeer.co.jp/brand/zeitaku_s/deluxe/",
+      "published_at": "2026-12-14T09:00:10Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:21+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i1.ytimg.com/vi/0WH1zTv5ZxU/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "アサヒ贅沢搾りDELUXE WEBCM 「飲んでみた」篇改訂版 20秒",
+      "url": "https://www.youtube.com/watch?v=2WK5lTngIJo",
+      "summary": "アサヒ贅沢搾りDELUXE WEBCM 「飲んでみた」篇改訂版 ▼贅沢搾りデラックス特設サイトはこちら https://www.asahibeer.co.jp/brand/zeitaku_s/deluxe/",
+      "published_at": "2026-12-14T09:00:08Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:21+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i3.ytimg.com/vi/2WK5lTngIJo/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
+    {
+      "site_name": "朝日グループYouTube",
+      "site_name_en": "Asahi Group YouTube",
+      "region": "日本",
+      "positioning": "产品广告&视频",
+      "title": "アサヒ贅沢搾りDELUXE WEBCM 「一緒にごろごろしよ？」篇 改訂版15秒",
+      "url": "https://www.youtube.com/watch?v=Oys8wXvjE1o",
+      "summary": "アサヒ贅沢搾りDELUXE WEBCM 「一緒にごろごろしよ？」篇 改訂版 ▼贅沢搾りデラックス特設サイトはこちら https://www.asahibeer.co.jp/brand/zeitaku_s/deluxe/",
+      "published_at": "2026-12-14T09:00:05Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:21+08:00",
+      "is_video": true,
+      "video_thumbnail": "https://i4.ytimg.com/vi/Oys8wXvjE1o/hqdefault.jpg",
+      "channel_name": "朝日グループYouTube"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "ファミマCMO足立氏が27年2月で退任 後任は元丸亀製麺CMO南雲氏",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQV1BETnliN3FZRVM4NHpGa2w1aGdmVkpJdjFQeDItc1ltYWhTSlpDMzlpVUphWTh1OWx5ME50TE5ES3ZFYW42VERvMGh3Y0JXYkloWnRzbll0ODliWUVIZFFFQUZfS0NsNnFjQWZrUVg3UVJiaFNWa0dtTTQyOG11OFF0cnJqOXd2YzFXSEVnazdaWFpD?oc=5",
+      "summary": "ファミマCMO足立氏が27年2月で退任 後任は元丸亀製麺CMO南雲氏&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-14T06:15:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:05+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -109,6 +300,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-14T08:18:32+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品・飲料（2ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJbGNreTNxVG9DRTNvZHJDa1NQMlIyNHVMN1hscVJYeDZpT29fZVVCSTAzRDQ4M0dxa3drUURSMWNUYkI1R2dBbmM4cU9KR1Z1QldDOUlHMXR4NmFwOUV0b0xHa0E?oc=5",
+      "summary": "食品・飲料（2ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-13T07:38:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-14T23:00:05+08:00"
     },
     {
       "site_name": "日経新聞",
@@ -1078,6 +1291,28 @@
       ],
       "primary_category": "新包装",
       "scraped_at": "2026-12-14T08:18:30+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb092eDJrenJiQzd2QWFMRV9BZ3Z5Z2lXckRFUDREd0l0QTU3WnhwTVF6QTZUNHNJZEpkZ19XWGJPMUhYcTdYNFNmb0NvMk40T0hRWHYzTHJMVkFlTDhzdVU4TWlHYTZ4RnFCWjB1R0NTTzJyT0hWLU5TMXVlbDNNRzVhTEotSzc4MnJHWXV3OVJhSmJzbWtWLWdqc0ZpWGtmZHd3MlZMSEF5MndLMzM0?oc=5",
+      "summary": "食品パッケージ「地味・派手過ぎ」の境目は？ 313商品調査で見えた境界&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-06T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-14T23:00:05+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4488,28 +4723,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-14T00:50:43+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "「キリンでは作れない」と言われたクラフトジン 5年で売り上げ10倍",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1zTXJuck0wYVRaMjYxajI4M0VmLXpDWWVCY2lrc0dnZjJhZlYxMFFVQnJFME8yUXdGTkdmUmF2VEtIY3RreExreW5oRWg2cEJPT0pVRmIweHpTWEtpQWdQT0dXSUpMQQ?oc=5",
-      "summary": "「キリンでは作れない」と言われたクラフトジン 5年で売り上げ10倍&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-12T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-13T15:27:48+08:00"
     },
     {
       "site_name": "日経新聞",
