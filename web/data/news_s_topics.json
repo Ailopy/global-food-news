@@ -1,27 +1,243 @@
 {
-  "total": 206,
-  "s_plus_count": 35,
+  "total": 215,
+  "s_plus_count": 36,
   "sites": [
+    "日経新聞",
     "朝日グループYouTube",
-    "日経xTrend",
-    "日経新聞"
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 105,
-    "新产品": 45,
+    "其他": 109,
+    "新产品": 49,
+    "新包装": 10,
     "营销创新": 15,
     "品牌故事": 17,
-    "新包装": 9,
     "并购融资": 2,
     "联名营销": 9,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-15 13:53",
-  "last_updated_iso": "2026-12-15T13:53:01.099431+08:00",
+  "last_updated": "2026-12-16 03:55",
+  "last_updated_iso": "2026-12-16T03:55:04.240814+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "女性人気ポン・デ・ライオン、男性はガリガリ君 20代で共通の強さ",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01521/00004/?n_cid=nbpnxr_rss",
+      "summary": "250の企業キャラクターの売り上げ貢献度を男女別、年代別に分析すると、意外な顔ぶれが浮かび上がった。女性に強いミスタードーナツ「ポン・デ・ライオン」、男性に強い赤城乳業「ガリガリ君」。一見対照的な両者が、ある年代ではそろって上位に。UHA味覚糖「ぷっちょくん」やナルミヤ・インターナショナル「ベリエちゃん」の強さにも迫る。",
+      "published_at": "2026-12-16T00:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ふるさと納税、“訳ありサバ”が人気 さとふるなどに聞く27年の狙い目",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00382/?n_cid=nbpnxr_rss",
+      "summary": "ふるさと納税サイトによるポイント付与が禁止されてから1年余り。2026年は物価高を背景に、食費や生活費の節約につながる「訳あり」の食品や日用品が一段と支持を集めた。来たる27年は、制度改正を追い風に旅行・体験型の返礼品が存在感を増しそうだ。年末の駆け込み寄付で狙うべき返礼品は何か。ふるさと納税サイト大手4社への取材から、26年の人気返礼品を振り返り、27年の潮流を予測する。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "“演技派”の音声AIがエンタメ界に進出 推しの声優が90言語対応に！？",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00005/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。「合成音声は棒読み」という常識が覆ろうとしている。米国の音声AI企業が提供する「Eleven v4」は、台本の文脈を理解し、喜怒哀楽を人間のように表現できる。声に感情が宿ることで、AIキャラクターはより人間らしい存在へと進化する。さらに、声優の声質を保ったまま多言語で話すことも可能に。VTuberやゲーム、アニメなど、エンタメ産業の可能性を広げる音声AIの進化に迫る。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ゲーム表彰TGA2026で『GTA6』が8冠 イベントでは『AC』新作発表も",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01182/00120/?n_cid=nbpnxr_rss",
+      "summary": "米国ロサンゼルスで開催された「The Game Awards 2026」は年間のベストゲームなどを表彰するイベントだ。2026年の「Game of the Year」に選ばれたのは『グランド・セフト・オートVI（GTA6）』。ボイスやモーション、パフォーマンスキャプチャーなどの演技をした個人に贈られる「Best Performance」を含め、8部門を受賞した。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "三角チョコパイがCM好感度で最高記録 ドンキ・Amazonに見る物語の力",
+      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03016/?n_cid=nbpnxr_rss",
+      "summary": "2カ月連続1位の日本マクドナルドの「三角チョコパイ」は、ほぼすべての階層で1位を記録した。唯一、1位を逃したのが30代男性の支持層だ。ところが、この層が最も支持したの、日本マクドナルドの新商品のCMだった。一方、「ドン・キホーテ」と「Amazon」はストーリー性の高いCMで上位にランクイン。消費者の支持を集めた理由はどこにあるのか。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "老舗マッチメーカーがリブランディング 価格30倍でも問い合わせ殺到",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00947/00341/?n_cid=nbpnxr_rss",
+      "summary": "老舗マッチメーカーの日東社がD&amp;DEPARTMENT PROJECTとリブランディングに取り組んでいる。2025年11月に新商品「BLUE LABEL MATCH」を発売し、新たな販路を開拓。新しいことに慎重だった社員が自ら試作に取り組むようになるという変化もあった。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 2
+        },
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "物価高で意外にも料理離れ加速 コスパ重視で手作りに広がる新常識",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00401/00079/?n_cid=nbpnxr_rss",
+      "summary": "物価上昇が収まらず、「食」に関して節約志向が高まっている。例えば、生活総合研究所の調査データからは外食を控える動きが見えている。そうなると、自宅調理が増えると思いきや、意外にも料理離れが進んでいるという。では、食事はどうしているのか。詳細にデータを見ていくと、新しい“手作り”の形も見えてきた。新潮流の「中食アレンジ」とは何か。同研究所の研究員が解説する。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "若手のアイデアで「ポリンキー」売上1.8倍 ブランド再生にキャラの力",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01521/00003/?n_cid=nbpnxr_rss",
+      "summary": "湖池屋が、長年親しまれてきた自社キャラクターの活用を強化している。中心となるのは、1990年に誕生した「スリーポリンキーズ」だ。グッズ販売やSNSでの情報発信、パッケージの刷新などを進めた結果、スナック菓子「ポリンキー」の売り上げは大きく伸びている。仕掛けたのは、若手社員を中心とする部門横断チームだ。眠っていたキャラクター資産を掘り起こし、ブランドの再成長につなげる戦略に迫った。",
+      "published_at": "2026-12-16T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "仕掛け",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-16T03:54:52+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "女性人気ポン・デ・ライオン、男性はガリガリ君 20代で共通の強さ",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdUNvWUZFcEw0T0Z3X1o2aW5oZGtTUFkzZzcwZ01UYzBrMThFT2ZMNEJZcnNfNnVhcGMzNGoyU3c0WmJfNmxPamNjSWEzYklLN2MyUlRvOXhXVm9pTDFMMGhlUlpyT205bzBEVkt0a1h3aWtNakptTGpuSjE1bHpxMXFQMk5wSU5VMEJF?oc=5",
+      "summary": "女性人気ポン・デ・ライオン、男性はガリガリ君 20代で共通の強さ&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-15T15:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-16T03:54:50+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
