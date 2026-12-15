@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-15T11:01:35",
+  "last_updated": "2026-12-16T03:54:49",
   "retention_days": 7,
-  "total": 880,
+  "total": 886,
   "s_count": 63,
   "a_count": 8,
-  "b_count": 809,
+  "b_count": 815,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -250,6 +250,17 @@
       "region": "日本",
       "title": "2026年度CDP水セキュリティで11年連続最高評価「Aリスト」を獲得",
       "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1207_01.pdf",
+      "published_at": "2026-12-07T02:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "2026年度CDP水セキュリティで11年連続最高評価「Aリスト」を獲得",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1207_01.html",
       "published_at": "2026-12-07T02:00:05",
       "summary": "",
       "level": "B",
@@ -9712,6 +9723,61 @@
       "url": "https://www.yakult.co.jp/maintenance/products/",
       "published_at": "",
       "summary": "ヤクルトの製品情報や栄養成分などをご覧いただけます。",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Shaquille O’Neal Teams Up with General Mills Again to Go BIG for Game Day",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/shaquille-o-neal-teams-up-with-general-mills-again-to-go-big-for-game-day",
+      "published_at": "",
+      "summary": "The game day lineup features a new limited-edition Lucky Charms flavor, fan-favorite products in Shaq-inspired packaging and $15 back when shoppers spend $25 on eligible General Mills products.",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ferrero",
+      "brand_cn": "费列罗",
+      "region": "欧洲",
+      "title": "Nutella®",
+      "url": "https://www.ferrero.com/int/en/our-brands/nutella",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ferrero",
+      "brand_cn": "费列罗",
+      "region": "欧洲",
+      "title": "Ferrero Rocher®",
+      "url": "https://www.ferrero.com/int/en/our-brands/ferrero-rocher",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ferrero",
+      "brand_cn": "费列罗",
+      "region": "欧洲",
+      "title": "Tic Tac®",
+      "url": "https://www.ferrero.com/int/en/our-brands/tic-tac",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ferrero",
+      "brand_cn": "费列罗",
+      "region": "欧洲",
+      "title": "All Ferrero Brands",
+      "url": "https://www.ferrero.com/int/en/our-brands/all-ferrero-brands",
+      "published_at": "",
+      "summary": "",
       "level": "B",
       "level_reason": "企业动态"
     }
