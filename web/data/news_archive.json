@@ -1,7 +1,175 @@
 {
-  "last_updated": "2026-12-14T17:45:36.397348+08:00",
-  "total": 16285,
+  "last_updated": "2026-12-15T08:58:38.916038+08:00",
+  "total": 16317,
   "articles": [
+    {
+      "id": "edb1331ceaf29e0e",
+      "title": "セブン‐イレブン「クリスマスチキンセール」開催　ななチキ・骨付きチキンなど2個ごとに50円引き、最大500円引きのセットも",
+      "summary": "セブン‐イレブン・ジャパンは12月19日から25日までの7日間、全国のセブン‐イレブン店舗で「クリスマスチキンセール」を開催する。期間中は、対象のチキンを一度に2個購入するごとに50円引きとなる。 対象商品は、定番の「な...",
+      "url": "https://www.ssnp.co.jp/distribution/716209/",
+      "published_at": "2026-12-15T08:45:52+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "3988aa1177f80446",
+      "title": "Yellow dock root recalled because of Salmonella contamination",
+      "summary": "Hanscomb & Marra Inc. doing business as San Francisco Herb Company of San Francisco, CA, is recalling 226 one-pound packages of imported Yellow Dock Root, because it has the potential to be…",
+      "url": "https://www.foodsafetynews.com/2026/12/yellow-dock-root-recalled-because-of-salmonella-contamination/",
+      "published_at": "2026-12-15T06:56:03+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "ab8eeef1940d79a1",
+      "title": "Zenith Foods recalls Taranka with caviar because of botulism risk",
+      "summary": "Zenith Foods LLC of Staten Island, NY, is recalling its “BAKREU Dried Taranka with Caviar” and “BAKREU Dried Goby” because the products were found to be improperly eviscerated. Uneviscerated fish…",
+      "url": "https://www.foodsafetynews.com/2026/12/zenith-foods-recalls-taranka-with-caviar-because-of-botulism-risk/",
+      "published_at": "2026-12-15T06:35:46+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "1d0b1ad6dcf40f68",
+      "title": "今週新発売のコンビニホットスナックまとめ！『ファミマプレミアムチキン　骨付き』、『直火焼ローストチキンレッグ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックファミリーマート ファミマプレミアムチキン…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121501/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-15T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "b48e29e9ab35ae53",
+      "title": "Revive Collagen enters UK functional drinks market with Sainsbury’s launch",
+      "summary": "The collagen supplement brand has launched its first sparkling functional drinks in Sainsbury’s nationwide, targeting growing demand for healthier soft drinks with added functional ingredients",
+      "url": "https://nutraceuticalbusinessreview.com/revive-collagen-uk-functional-drinks-market-sainsburys",
+      "published_at": "2026-12-15T01:02:00+08:00",
+      "source": "Nutraceutical Business Review",
+      "region": "欧洲",
+      "category": "功能性食品",
+      "level": "B",
+      "language": "en"
+    },
+    {
+      "id": "8325440bc6745429",
+      "title": "Springhouse Wants to Reinvent the Refrigerator. So It Built a Factory in Kentucky.",
+      "summary": "If there’s one appliance in the kitchen that holds significant promise for reinvention, it’s the refrigerator. And yet, despite dozens of startups, tens of millions of dollars in investment, and […]",
+      "url": "https://thespoon.tech/springhouse-wants-to-reinvent-the-refrigerator-so-it-built-a-factory-in-kentucky/",
+      "published_at": "2026-12-15T00:21:22+08:00",
+      "source": "The Spoon",
+      "region": "欧美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "5465aad4b656aba1",
+      "title": "2027 Restaurant Trend to Watch: Familiar Foods, Fresh Twists",
+      "summary": "Diners want comfort, novelty, value, indulgence, and wellness in 2027, according to the National Restaurant Association. Experts recommend balancing these demands through reimagined classics,…",
+      "url": "https://foodinstitute.com/focus/2027-restaurant-trend-to-watch-familiar-foods-fresh-twists/?utm_source=rss&utm_medium=rss&utm_campaign=2027-restaurant-trend-to-watch-familiar-foods-fresh-twists",
+      "published_at": "2026-12-14T23:58:33+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "84d8f634bf81a8db",
+      "title": "Chobani launches unsweetened coffee creamer as consumers cut back on sugar",
+      "summary": "The Greek yogurt giant, which controls 12.9% of the creamer space, said one-fifth of coffee drinkers are avoiding sweetness in their favorite brew.",
+      "url": "https://www.fooddive.com/news/chobani-innovation-coffee-creamer-natural-sugar/876992/",
+      "published_at": "2026-12-14T23:00:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "e7787fb463055d9c",
+      "title": "‘Absolutely devastating’: Hemp ban pulls rug out from THC beverage industry",
+      "summary": "Companies are rethinking their business models and launching alternative products, but insiders remain hopeful the prohibition is only temporary.",
+      "url": "https://www.fooddive.com/news/hemp-ban-thc-beverages-industry-adapts/877193/",
+      "published_at": "2026-12-14T22:29:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "ec020ea3cb8006a4",
+      "title": "JBSL-USA launches higher-potency NSK-SD120 nattokinase ingredient",
+      "summary": "The new 120,000 FU/g nattokinase ingredient will enable supplement manufacturers to develop higher-dose cardiovascular health formulations with smaller serving sizes",
+      "url": "https://nutraceuticalbusinessreview.com/jbsl-usa-higher-potency-nsk-nattokinase-cardiovascular-heart-health",
+      "published_at": "2026-12-14T19:35:00+08:00",
+      "source": "Nutraceutical Business Review",
+      "region": "欧洲",
+      "category": "功能性食品",
+      "level": "B",
+      "language": "en"
+    },
+    {
+      "id": "1f16db05392f8970",
+      "title": "Post Holdings May Have Reached the End of Its Profitable Path",
+      "summary": "Post Holdings’ acquisition strategy faces a test as the company prioritizes debt reduction amid pressure in cereal and pet food. The post Post Holdings May Have Reached the End of Its Profitable Path…",
+      "url": "https://foodinstitute.com/focus/post-holdings-may-have-reached-the-end-of-its-profitable-path/?utm_source=rss&utm_medium=rss&utm_campaign=post-holdings-may-have-reached-the-end-of-its-profitable-path",
+      "published_at": "2026-12-14T18:00:26+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "c51365c14e772f00",
+      "title": "How should food manufacturers handle a patchwork of state ingredient laws?",
+      "summary": "States are writing their own food ingredient rules. Here is how manufacturers can keep up.",
+      "url": "https://www.fooddive.com/spons/how-should-food-manufacturers-handle-a-patchwork-of-state-ingredient-laws/876639/",
+      "published_at": "2026-12-14T18:00:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "2a2aedaf85b740e7",
+      "title": "Purity is the new competitive arena for food colors",
+      "summary": "Why purity is becoming a competitive differentiator in the evolving food color landscape.",
+      "url": "https://www.fooddive.com/spons/purity-is-the-new-competitive-arena-for-food-colors/877108/",
+      "published_at": "2026-12-14T18:00:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "5e22b7ff14b56b36",
+      "title": "コンビニバーガーのトレンド人気ランキング！",
+      "summary": "もぐナビ編集部です！今回ご紹介するのは「コンビニバーガー」の最新・注目度ランキングです♪（2026年12月11日更新）食品クチコミサイト「もぐナビ」に投稿され…",
+      "url": "https://mognavi.jp/news/matome/gen-tabetaiTagRanking-31891/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T18:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
     {
       "id": "08194cbe6423cc8e",
       "title": "ラー麺ずんどう屋、『替玉』を150円から100円に値下げ、12月16日から全国で実施",
@@ -12,6 +180,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "272bc29a64d9a809",
+      "title": "今週新発売の惣菜パンまとめ！『白いボロネーゼ＆チーズパン』、『いぶりがっこタルタルウインナーパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンリョーユーパン 白いボロネーゼ＆チーズパン 袋1個ボロネーゼ風ミートソース…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121408/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -87,6 +267,18 @@
       "language": "ja"
     },
     {
+      "id": "182808d53afc3a1b",
+      "title": "今週新発売の惣菜パンまとめ！『ビーフシチューパン』、『ふっくら焼きそばパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パン木村屋 ビーフシチューパン 袋1個バター仕立ての芳醇な香りとブラウンルゥの…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121407/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "d6eb44c630123042",
       "title": "今週新発売の惣菜パンまとめ！『ビーフシチューパン』、『ふっくら焼きそばパン』など♪",
       "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パン木村屋 ビーフシチューパン 袋1個バター仕立ての芳醇な香りとブラウンルゥの…",
@@ -147,6 +339,18 @@
       "language": "ja"
     },
     {
+      "id": "9d6d32d4ffa5ccf0",
+      "title": "【2026年12月第2週】コンビニ惣菜ランキング1位はかぶとサーモンのフレンチサラダ！新商品・久しぶりランクインまとめ",
+      "summary": "コンビニ惣菜のランキング、2026年12月第2週の結果が出ました！寒さが増すこの季節、コンビニのお惣菜コーナーもますます充実してきています。今週はどんな商品が…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31842/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T14:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "9ed60443198f57ce",
       "title": "【2026年12月第2週】コンビニ惣菜ランキング1位はかぶとサーモンのフレンチサラダ！新商品・久しぶりランクインまとめ",
       "summary": "コンビニ惣菜のランキング、2026年12月第2週の結果が出ました！寒さが増すこの季節、コンビニのお惣菜コーナーもますます充実してきています。今週はどんな商品が…",
@@ -192,6 +396,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "68f677baf00fe78c",
+      "title": "今週新発売のアイスクリーム🍨🍦まとめ！『ＭＯＷ　チョコ＆ミルク　生チョコレート仕立て』、『ミニカップ　あふれる苺ソース　ショコラトリュフ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！アイスクリームの新商品情報をお届けします。今週新発売の#アイスクリーム森永 MOW チョコ＆ミルク 生チョコレート仕立て カッ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121406/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -339,6 +555,18 @@
       "language": "en"
     },
     {
+      "id": "24db9ed1a631b349",
+      "title": "【2026年12月第2週】コンビニ麺・コンビニパスタランキング1位は味噌バターコーンラーメン！新商品・久しぶりランクイン続々まとめ",
+      "summary": "コンビニ麺・コンビニパスタのランキング、2026年12月第2週の結果が出ました！寒い季節にぴったりのあったかラーメンや、食べごたえ抜群のサラダ麺まで、今週もバ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31841/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T13:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "b77153f72f2f5488",
       "title": "【2026年12月第2週】コンビニ麺・コンビニパスタランキング1位は味噌バターコーンラーメン！新商品・久しぶりランクイン続々まとめ",
       "summary": "コンビニ麺・コンビニパスタのランキング、2026年12月第2週の結果が出ました！寒い季節にぴったりのあったかラーメンや、食べごたえ抜群のサラダ麺まで、今週もバ…",
@@ -375,11 +603,35 @@
       "language": "ja"
     },
     {
+      "id": "af1976b07f2e8088",
+      "title": "今週新発売のローソンスイーツ🍰まとめ！『×　Ｍｒｓ．　ＧＲＥＥＮ　ＡＰＰＬＥ　もち食感ロール　ティラミス』、『ノエルピスターシュ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！ローソンスイーツの新商品情報をお届けします。今週新発売の#ローソンスイーツローソン Uchi Cafe’ × Mrs. GRE…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121405/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "3441a9e3337ba95d",
       "title": "今週新発売のローソンスイーツ🍰まとめ！『×　Ｍｒｓ．　ＧＲＥＥＮ　ＡＰＰＬＥ　もち食感ロール　ティラミス』、『ノエルピスターシュ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！ローソンスイーツの新商品情報をお届けします。今週新発売の#ローソンスイーツローソン Uchi Cafe’ × Mrs. GRE…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121405/?utm_source=rss&utm_medium=mognavinews_20261214",
       "published_at": "2026-12-14T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "5d09f2f7519aacd0",
+      "title": "【2026年12月第2週】コンビニスープ・コンビニ味噌汁ランキング1位はつるもち太麺春雨 麻辣湯！新商品・急上昇商品まとめ",
+      "summary": "寒さが増すこの季節、温かいスープや味噌汁がコンビニに並ぶと思わず手が伸びてしまいますよね。今週のコンビニスープ・味噌汁ランキングには、麻辣湯や参鶏湯といった個…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31840/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T12:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -435,6 +687,18 @@
       "language": "ja"
     },
     {
+      "id": "d8eb8ee865d69c1b",
+      "title": "今週新発売のファミマスイーツ🍰まとめ！『ピエール・エルメ　アンソロジー監修　トリプルショコラ＆バニラ』、『ピエール・エルメ　アンソロジー監修　チョコレート＆ベリーのケーキ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！ファミマスイーツの新商品情報をお届けします。今週新発売の#ファミマスイーツファミリーマート ピエール・エルメ アンソロジー監修…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121404/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "23e008086c70816d",
       "title": "今週新発売のファミマスイーツ🍰まとめ！『ピエール・エルメ　アンソロジー監修　トリプルショコラ＆バニラ』、『ピエール・エルメ　アンソロジー監修　チョコレート＆ベリーのケーキ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！ファミマスイーツの新商品情報をお届けします。今週新発売の#ファミマスイーツファミリーマート ピエール・エルメ アンソロジー監修…",
@@ -483,11 +747,35 @@
       "language": "ja"
     },
     {
+      "id": "0954c3b84b2d56ef",
+      "title": "【2026年12月第2週】コンビニサンドイッチ・コンビニパンランキング1位はカリッじゅワッサン！新商品・急上昇注目まとめ",
+      "summary": "2026年12月第2週のコンビニサンドイッチ・パンランキングが出揃いました。冬の寒さが深まるこの季節、コンビニ各社から目が離せない商品が続々と登場しています。…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31839/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "f7c885ff314ab723",
       "title": "【2026年12月第2週】コンビニサンドイッチ・コンビニパンランキング1位はカリッじゅワッサン！新商品・急上昇注目まとめ",
       "summary": "2026年12月第2週のコンビニサンドイッチ・パンランキングが出揃いました。冬の寒さが深まるこの季節、コンビニ各社から目が離せない商品が続々と登場しています。…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31839/?utm_source=rss&utm_medium=mognavinews_20261214",
       "published_at": "2026-12-14T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "841e6f9195843454",
+      "title": "今週新発売のセブンイレブンスイーツ🍰まとめ！『マロンもこ』、『カスタード＆スイートポテトパイ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！セブンイレブンスイーツの新商品情報をお届けします。今週新発売の#セブンイレブンスイーツセブン-イレブン マロンもこもちっとした…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121403/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T10:46:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -555,6 +843,18 @@
       "language": "ja"
     },
     {
+      "id": "b45ffd7df9fc10bb",
+      "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当ランキング1位はミニストップ サーモンづくし！新商品・久しぶりランクイン続々まとめ",
+      "summary": "2026年12月第2週のコンビニ寿司・コンビニ弁当ランキングが出そろいました。寒さが増すこの季節、温かいご飯ものから彩り豊かなお弁当まで、コンビニ各社の力作が…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31838/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "77a63ffc54cdc33c",
       "title": "【2026年12月第2週】コンビニ寿司・コンビニ弁当ランキング1位はミニストップ サーモンづくし！新商品・久しぶりランクイン続々まとめ",
       "summary": "2026年12月第2週のコンビニ寿司・コンビニ弁当ランキングが出そろいました。寒さが増すこの季節、温かいご飯ものから彩り豊かなお弁当まで、コンビニ各社の力作が…",
@@ -585,6 +885,18 @@
       "url": "https://shokuhin.net/161585/2026/12/14/kakou/sokuseki/",
       "published_at": "2026-12-14T09:47:10+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "78cdfc970c1608b7",
+      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『牛肉と玉ねぎの旨味広がる　牛丼』、『ゴディバ監修　プレミアムビーフカレー』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。今週新発売のコンビニ寿司・コンビニ弁当ローソン 牛肉と玉ねぎの旨味広がる…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121402/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T09:46:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -636,6 +948,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "646b0477446ae386",
+      "title": "【2026年12月第2週】コンビニおにぎり・コンビニ手巻寿司ランキング1位はローソン盛りすぎ！高菜明太おにぎり！新商品・久しぶりランクイン続々まとめ",
+      "summary": "2026年12月第2週のコンビニおにぎり・コンビニ手巻寿司ランキングが出揃いました。冬らしい素材や食べごたえのある一品が顔を揃え、今週もにぎやかな顔ぶれです。…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-31837/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -699,6 +1023,18 @@
       "language": "ja"
     },
     {
+      "id": "95602a60996ca741",
+      "title": "今週新発売の菓子パン🍫まとめ！『あまおう銀チョコ』、『あまおうマンハッタン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンリョーユーパン あまおう銀チョコ 袋1個練乳風味フィリングをサンドしたパン…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121401/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-14T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "d416ddc5f721b481",
       "title": "今週新発売の菓子パン🍫まとめ！『あまおう銀チョコ』、『あまおうマンハッタン』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンリョーユーパン あまおう銀チョコ 袋1個練乳風味フィリングをサンドしたパン…",
@@ -723,6 +1059,18 @@
       "language": "en"
     },
     {
+      "id": "f3360c2dba7f8b1e",
+      "title": "カワイイ「まん」！コンビニホットスナックのトレンド人気ランキング！",
+      "summary": "もぐナビ編集部です！今回ご紹介するのは「コンビニホットスナック」の最新・注目度ランキングです♪（2026年12月11日更新）食品クチコミサイト「もぐナビ」に投…",
+      "url": "https://mognavi.jp/news/matome/gen-tabetaiCategoryRanking-31858/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-13T18:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "3d20c246305c7c1b",
       "title": "カワイイ「まん」！コンビニホットスナックのトレンド人気ランキング！",
       "summary": "もぐナビ編集部です！今回ご紹介するのは「コンビニホットスナック」の最新・注目度ランキングです♪（2026年12月11日更新）食品クチコミサイト「もぐナビ」に投…",
@@ -735,11 +1083,35 @@
       "language": "ja"
     },
     {
+      "id": "364ccf7aed4b3561",
+      "title": "今週新発売の惣菜パンまとめ！『フレンチコッペハム＆マヨ』、『スナックサンド　ツナサラダ＆マヨ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンYKベーキング フレンチコッペハム＆マヨもっちりとした食感のソフトフランス…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121308/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-13T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "f717d61b06ae9ab2",
       "title": "今週新発売の惣菜パンまとめ！『フレンチコッペハム＆マヨ』、『スナックサンド　ツナサラダ＆マヨ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンYKベーキング フレンチコッペハム＆マヨもっちりとした食感のソフトフランス…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121308/?utm_source=rss&utm_medium=mognavinews_20261214",
       "published_at": "2026-12-13T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "dc6fdfdc6a2e815f",
+      "title": "今週新発売の惣菜パンまとめ！『お好み焼き風と焼きそば』、『コロッケが主役のサンドパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンヤマザキ ランチパック お好み焼き風と焼きそば食パンマークのパンには焼きそ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121307/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-13T15:01:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -764,6 +1136,18 @@
       "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンヤマザキ ランチパック お好み焼き風と焼きそば食パンマークのパンには焼きそ…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121307/?utm_source=rss&utm_medium=mognavinews_20261213",
       "published_at": "2026-12-13T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "e4c39db1b683e807",
+      "title": "今週新発売の惣菜パンまとめ！『チキンナゲットとタコスミート』、『チーズビーフシチューパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！惣菜パンの新商品情報をお届けします。発売中の惣菜パンヤマザキ ランチパック チキンナゲットとタコスミート食パンマークのパンには…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121306/?utm_source=rss&utm_medium=mognavinews_20261215",
+      "published_at": "2026-12-13T13:31:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
