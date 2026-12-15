@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-15T04:39:11",
+  "last_updated": "2026-12-15T11:01:35",
   "retention_days": 7,
-  "total": 877,
+  "total": 880,
   "s_count": 63,
   "a_count": 8,
-  "b_count": 806,
+  "b_count": 809,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,6 +36,28 @@
   ],
   "articles": [
     {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.15明星食品「明星 一平ちゃん夜店の焼そば 大盛 紅白マヨ合戦」(12月28日発売)",
+      "url": "https://www.nissin.com/jp/news/14020/",
+      "published_at": "2026-12-15T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "CJ제일제당, 美서 ‘비비고 김’ 디지털 캠페인 5,000만 뷰 돌파… ‘바삭한 건강 스낵’ 앞세워 현지 ...2026.12.15",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1868",
+      "published_at": "2026-12-15T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -54,6 +76,17 @@
       "url": "https://www.nissin.com/jp/news/14018/",
       "published_at": "2026-12-14T00:00:00",
       "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-names-ben-irby-chief-marketing-officer",
+      "published_at": "2026-12-14T00:00:00",
+      "summary": "General Mills Names Ben Irby Chief Marketing Officer",
       "level": "B",
       "level_reason": "企业动态"
     },
