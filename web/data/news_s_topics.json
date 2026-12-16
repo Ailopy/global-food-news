@@ -1,16 +1,16 @@
 {
-  "total": 215,
+  "total": 216,
   "s_plus_count": 36,
   "sites": [
-    "日経新聞",
+    "日経xTrend",
     "朝日グループYouTube",
-    "日経xTrend"
+    "日経新聞"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 109,
+    "其他": 110,
     "新产品": 49,
     "新包装": 10,
     "营销创新": 15,
@@ -19,8 +19,8 @@
     "联名营销": 9,
     "渠道新物种": 4
   },
-  "last_updated": "2026-12-16 03:55",
-  "last_updated_iso": "2026-12-16T03:55:04.240814+08:00",
+  "last_updated": "2026-12-16 11:59",
+  "last_updated_iso": "2026-12-16T11:59:51.262612+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -303,6 +303,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-14T23:00:07+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "アイデア会議の前のランチは鶏肉がいい？ 手軽にドーパミンを増やす方法",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BTnAxOHpBQjJkc3dESnp6blQ3Q3JBemh2aHM0NTVncUgxTXVvazVrTC1rWWNWMFkzM3hCalY1X2ZNXy1NR2MzNzFIZ3pLYkZ0R2NRdTkyeVJ5bTVwNDB6dGtDTkxwWVdsT1VSNg?oc=5",
+      "summary": "アイデア会議の前のランチは鶏肉がいい？ 手軽にドーパミンを増やす方法&nbsp;&nbsp;日経BOOKプラス",
+      "published_at": "2026-12-14T20:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-16T11:59:34+08:00"
     },
     {
       "site_name": "日経xTrend",
