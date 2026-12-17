@@ -1,5 +1,5 @@
 {
-  "total": 209,
+  "total": 210,
   "s_plus_count": 31,
   "sites": [
     "日経xTrend",
@@ -13,14 +13,14 @@
     "联名营销": 10,
     "营销创新": 16,
     "新产品": 45,
-    "其他": 106,
+    "其他": 107,
     "新包装": 10,
     "品牌故事": 17,
     "并购融资": 2,
     "渠道新物种": 3
   },
-  "last_updated": "2026-12-17 03:13",
-  "last_updated_iso": "2026-12-17T03:13:11.807423+08:00",
+  "last_updated": "2026-12-17 14:45",
+  "last_updated_iso": "2026-12-17T14:45:07.655196+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -127,6 +127,28 @@
       ],
       "primary_category": "新产品",
       "scraped_at": "2026-12-17T03:12:57+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "米コカ・コーラの26年クリスマスCM 2年連続のAI生成から人間へ回帰",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SWGJKOVlJQjBGTkFXcFc5c25EbGxwTWd5Nkl5WlB3T1RtWWtyeDhqN2tfbXcyLTJ3bzdFZG9kZ3dmQ2FLREtXaXo3Y201QlhxYWN0dW5jSFY4YTN0Z3FRbWZHS0FjUQ?oc=5",
+      "summary": "米コカ・コーラの26年クリスマスCM 2年連続のAI生成から人間へ回帰&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-16T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-17T14:44:52+08:00"
     },
     {
       "site_name": "日経xTrend",
