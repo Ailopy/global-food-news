@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17T18:53:38",
+  "last_updated": "2026-12-17T21:55:41",
   "retention_days": 7,
-  "total": 892,
+  "total": 893,
   "s_count": 63,
   "a_count": 8,
-  "b_count": 821,
+  "b_count": 822,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -43,6 +43,17 @@
       "url": "https://www.nissin.com/jp/news/14021/",
       "published_at": "2026-12-17T00:00:00",
       "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "General Mills",
+      "brand_cn": "通用磨坊",
+      "region": "北美",
+      "title": "Continue Reading",
+      "url": "https://www.generalmills.com/news-and-stories/press-releases/general-mills-reports-fiscal-2027-second-quarter-results-and-reaffirms-full-year-outlook",
+      "published_at": "2026-12-17T00:00:00",
+      "summary": "General Mills Reports Fiscal 2027 Second-quarter Results and Reaffirms Full-year Outlook",
       "level": "B",
       "level_reason": "企业动态"
     },
