@@ -1,5 +1,5 @@
 {
-  "total": 210,
+  "total": 216,
   "s_plus_count": 31,
   "sites": [
     "日経xTrend",
@@ -10,18 +10,156 @@
     "日本"
   ],
   "category_stats": {
+    "新产品": 48,
+    "其他": 109,
+    "营销创新": 17,
     "联名营销": 10,
-    "营销创新": 16,
-    "新产品": 45,
-    "其他": 107,
     "新包装": 10,
     "品牌故事": 17,
     "并购融资": 2,
     "渠道新物种": 3
   },
-  "last_updated": "2026-12-17 14:45",
-  "last_updated_iso": "2026-12-17T14:45:07.655196+08:00",
+  "last_updated": "2026-12-17 23:29",
+  "last_updated_iso": "2026-12-17T23:29:27.974801+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "キリンは“AI役員12人”、NECは“AIだけの200人部署”へ その効果は",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00007/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。AIを業務効率化の道具として使うだけでなく、組織の一員として働かせる企業が登場している。キリンホールディングスでは、12人の「AI役員」が経営会議に参加し、意思決定を支援。NECでは、部門長から一般社員まで全員がAIという異色の組織が誕生した。AI同士が議論し、協力して仕事を進めることで、従来のAI活用とは異なる価値を生み出そうとしている。AIが「社員」になることで、企業の組織や働き方はどう変わるのか。",
+      "published_at": "2026-12-18T00:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-17T23:29:14+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "Suicaのペンギン後継だけじゃない 2026年企業キャラクター新顔続々",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01521/00006/?n_cid=nbpnxr_rss",
+      "summary": "JR東日本の「Suicaのペンギン」の後継キャラクターを決めるユーザー投票には、166万票超が集まった。2026年は外食、小売り、食品、通信などでも新顔の企業キャラクターが続々と誕生した。企業はなぜ今、キャラクターに力を入れるのか？ かわいいだけのキャラクターでは選ばれない？ 社員を巻き込み、社名変更を伝え、店頭での購買を促す――。企業キャラクターに託された役割は、想像以上に幅広い。26年のニューフェースから、企業の思惑を探る。",
+      "published_at": "2026-12-18T00:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-17T23:29:14+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "湖池屋「金のポテト」計画⽐270％ じゃがりこなど研究で軽食化を狙う",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00383/?n_cid=nbpnxr_rss",
+      "summary": "湖池屋が約10年をかけて構想してきた成形ポテト菓子「金のポテト」が好調だ。おやつとして親しまれてきたスナック菓子に、軽食という新たな価値を加えたもの。2026年9月に満を持して関東地方で先行発売をすると、生産が追い付かないほどのヒットを記録した。菓子市場研究者の松林千宏氏の見解も交えながら、定番化の勝算と、サンドイッチなどが担ってきた軽食需要を取り込める可能性を検証する。",
+      "published_at": "2026-12-18T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-17T23:29:14+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "アスクルが「対人サービス市場」開拓 環境や配送考慮商品で差別化",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00947/00342/?n_cid=nbpnxr_rss",
+      "summary": "アスクルが飲食や小売り、サービス、医療や介護といった「対人サービス市場」を開拓中。オリジナル商品の開発も推進しており、2032年5月期には売上高の50％に引き上げる計画だ。新社長の成松岳志氏、執行役員で商品責任者の平舘孝浩氏と物流責任者の池田和幸氏に聞いた。",
+      "published_at": "2026-12-18T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-17T23:29:14+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "『ゼルダの伝説 時のオカリナ』復活と伝統工芸の技能伝承の精神",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01184/00101/?n_cid=nbpnxr_rss",
+      "summary": "1998年に発売された『ゼルダの伝説 時のオカリナ』がNintendo Switch 2でフルリメイクされた。2026年11月5日の発売後4日間の販売本数は全世界で520万本超えと販売面でも好調なスタートを切った。同作はすべての3Dアクションアドベンチャーの祖とも評される作品だが、なぜ同作のリメイクに世界が熱狂しているのか、その理由を分析した。",
+      "published_at": "2026-12-18T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-17T23:29:14+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "テレビCMのタレント起用止め売上2倍 ゼスプリが成果直結のキャラ戦略",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01521/00005/?n_cid=nbpnxr_rss",
+      "summary": "人気タレントの起用をやめて誕生した、ゼスプリ インターナショナル ジャパン発の公式キャラクター「キウイブラザーズ」は、同社の日本市場における売り上げを約2倍へと押し上げる原動力となった。日経クロストレンドの調査では、一度接触した生活者の心を深くつかみ、ブランドへの愛着へと変換する力が極めて強いことが見えてきた。キウイブラザーズに秘められたマーケティング戦略を読み解く。",
+      "published_at": "2026-12-18T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-17T23:29:14+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -133,6 +271,28 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
+      "title": "明治、産地と歩む 持続可能なカカオ生産",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92dmltdkM4cmhLT1hXc3hodFZtY1NoeS1HNGtYWi1Ddkh1ZHRkMy1taXdNa3A5WWZQVWkyUHAyeU1tazNlYTJISExzRWROMm42UERDWjlaNXdIVWJ2S1lzSjh0d0lEZzdLX29tdjdWdUs?oc=5",
+      "summary": "明治、産地と歩む 持続可能なカカオ生産&nbsp;&nbsp;日経BizGate",
+      "published_at": "2026-12-16T21:30:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-17T23:29:11+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
       "title": "米コカ・コーラの26年クリスマスCM 2年連続のAI生成から人間へ回帰",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SWGJKOVlJQjBGTkFXcFc5c25EbGxwTWd5Nkl5WlB3T1RtWWtyeDhqN2tfbXcyLTJ3bzdFZG9kZ3dmQ2FLREtXaXo3Y201QlhxYWN0dW5jSFY4YTN0Z3FRbWZHS0FjUQ?oc=5",
       "summary": "米コカ・コーラの26年クリスマスCM 2年連続のAI生成から人間へ回帰&nbsp;&nbsp;日経クロストレンド",
@@ -149,6 +309,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-17T14:44:52+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品・飲料（425ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9HN3E1bmJXNzFOQm9xR1lZcUlPVktTRkVBWDRfUTVIQ3IxVERZR3RCcTBfMkMyd24wLXZsdklINEstT0dRRHozNUVzTDlMX2VuSllMZHJ2WFFQMUVYbU8yRmNKUmRaYUU?oc=5",
+      "summary": "食品・飲料（425ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-16T04:44:30Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-17T23:29:11+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4797,50 +4979,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-26T17:00:18+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "【ヒット予測23～26位】未来のレモンサワーの次？ 本物の梅干しRTD",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE01UmxIMVBHMVRfanpOeGtSRWJpNWZQcUI4NDJWMXYtNVk1NmNHMnBLbXBJb3B6Z2JBdDZPQmFkMzJnUUN0NlVBTlJhUll0WGZrNnBwQUFoSXFrVXdNUjhzZktJdEtTZw?oc=5",
-      "summary": "【ヒット予測23～26位】未来のレモンサワーの次？ 本物の梅干しRTD&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-15T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-16T15:27:08+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "米国本社破綻もルンバ ミニはヒット 山田毅社長のChatGPT“妄想開発”",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10c0cxLWJaNjg3NGo4Vm5BbjQ3WkI0dDVTSmZybXdJeXJTSVFJUGl3T25WZWNRVnpUN3RTOW9Jc0ZCT1Axa0Z2NF9FdVJIcm95enRTTWNyXzRSeGlaVmR0SnhzbTJlQQ?oc=5",
-      "summary": "米国本社破綻もルンバ ミニはヒット 山田毅社長のChatGPT“妄想開発”&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-15T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-16T15:27:08+08:00"
     },
     {
       "site_name": "日経新聞",
