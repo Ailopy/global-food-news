@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-17T01:43:06",
+  "last_updated": "2026-12-17T14:44:51",
   "retention_days": 7,
-  "total": 891,
+  "total": 892,
   "s_count": 63,
   "a_count": 8,
-  "b_count": 820,
+  "b_count": 821,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -35,6 +35,17 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.17日清食品「カップヌードル・ポップコーン」「フタをして3分!? カップヌードル・ポップコーンバケツ」(1月28日発売)",
+      "url": "https://www.nissin.com/jp/news/14021/",
+      "published_at": "2026-12-17T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "Kirin",
       "brand_cn": "麒麟",
