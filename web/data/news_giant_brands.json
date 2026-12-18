@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-18T14:00:47",
+  "last_updated": "2026-12-18T18:27:36",
   "retention_days": 7,
-  "total": 893,
+  "total": 896,
   "s_count": 63,
   "a_count": 8,
-  "b_count": 822,
+  "b_count": 825,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,6 +36,17 @@
   ],
   "articles": [
     {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "2027年6月・9月「キリンチャレンジカップ2027」開催決定",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1218_01.html",
+      "published_at": "2026-12-18T08:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Asahi",
       "brand_cn": "朝日",
       "region": "日本",
@@ -43,6 +54,17 @@
       "url": "https://www.asahigroup-holdings.com/company/philosophy/",
       "published_at": "2026-12-18T00:00:00",
       "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.18日清食品ホールディングス会社人事について",
+      "url": "https://cdn.nissin.com/gr-documents/attachments/news_posts/14025/23a607fb469a2154/original/20261218-1.pdf",
+      "published_at": "2026-12-18T00:00:00",
+      "summary": "",
       "level": "B",
       "level_reason": "企业动态"
     },
@@ -9853,6 +9875,17 @@
       "region": "欧洲",
       "title": "All Ferrero Brands",
       "url": "https://www.ferrero.com/int/en/our-brands/all-ferrero-brands",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ferrero",
+      "brand_cn": "费列罗",
+      "region": "欧洲",
+      "title": "OUR STORIES",
+      "url": "https://www.ferrero.com/int/en/news-stories/stories",
       "published_at": "",
       "summary": "",
       "level": "B",
