@@ -1,26 +1,26 @@
 {
-  "total": 216,
-  "s_plus_count": 31,
+  "total": 202,
+  "s_plus_count": 27,
   "sites": [
     "日経xTrend",
-    "朝日グループYouTube",
-    "日経新聞"
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "新产品": 48,
-    "其他": 109,
+    "新产品": 44,
+    "其他": 104,
     "营销创新": 17,
-    "联名营销": 10,
-    "新包装": 10,
-    "品牌故事": 17,
+    "联名营销": 8,
+    "新包装": 9,
+    "品牌故事": 15,
     "并购融资": 2,
     "渠道新物种": 3
   },
-  "last_updated": "2026-12-17 23:29",
-  "last_updated_iso": "2026-12-17T23:29:27.974801+08:00",
+  "last_updated": "2026-12-18 14:01",
+  "last_updated_iso": "2026-12-18T14:01:02.738586+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -287,6 +287,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-17T23:29:11+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品・飲料（66ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83dENHUzA5NHRoMTNwOUJIaHhEeGV6U1FzbHJpaVN2UXJNYjRPOERVZzdxLUdzRU5RaVhmYUNTRzRERE1yVGQxWXhGNFd5MkFxTERiRmcwaVEtWjlFWHdUS0VaMWxRZw?oc=5",
+      "summary": "食品・飲料（66ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-16T17:16:52Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-18T14:00:47+08:00"
     },
     {
       "site_name": "日経新聞",
@@ -4499,354 +4521,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-18T16:01:36+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ライオン元営業社員がヒット連発 家事嫌い×小売店に好かれる商品開発",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01313/00014/?n_cid=nbpnxr_rss",
-      "summary": "洗剤という成熟市場で、さまざまなヒット商品を生み出してきたのが、ライオンの片山美智子氏だ。2026年に発売された2商品は、「日経トレンディ2026年12月号」の「業界別ヒット」と「2027年ヒット予測100」に選出。2児の母でもある片山氏は、子育てで培った生活者視点と、営業経験で身に付けた販売現場視点という“2つの武器”を商品開発に生かしてきた。身近な困りごとをヒットにつなげる「二刀流の開発術」に迫る。",
-      "published_at": "2026-11-17T00:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【ヒット商品29～30位】スター・ウォーズのグローグーは誰に好かれたか",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00014/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。29位はパン入りカップスープ「クノール サクサクdeコパン」。「サクサクのパン」を主役に据え、腹持ちのよいオフィスランチや軽食を求める需要を捉えた。30位は『スター・ウォーズ／マンダロリアン・アンド・グローグー』に登場する「グローグー」。関連書籍も好調で、親子向けシールブックの累計発行部数は12万5000部に達した。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "780万個ヒットの裏にチョコの弱点 明治「生のとき」開発者の視点",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01313/00019/?n_cid=nbpnxr_rss",
-      "summary": "まさにチョコのいいとこ取りをした商品が、大ヒットだ。生チョコのような食感とコクがありながら、一般的なチョコレートと同じように手軽に食べられる明治の菓子「生のときしっとりミルク」が、発売から僅か1年半で累計販売数780万個を記録。「日経トレンディ2026年12月号」の「2026年ヒット商品ベスト30」で16位に選出された。原料のカカオが高騰する中、このヒットはいかにして生まれたのか。開発を主導した明治の黒須充春氏に聞いた。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "大ヒット",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "【ヒット予測27～30位】パウチのまま1分50秒 究極の“手抜き麺”登場",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00015/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。宿泊費高騰を背景にした築古ビル再生ホテル、ロンジェビティ研究から生まれる細胞テックコスメ、調理も片付けも極限まで省いた“洗い物キャンセル”対応のパウチ麺、そしてSNS映えと食品ロス削減を両立する半分サイズのパフェ。2027年のヒット予測には、節約や効率化だけでなく、体験価値や自己実現ニーズを巧みに捉えた商品・サービスが並ぶ。その共通点と市場拡大の背景を探る。なお、本文の最後には「日経トレンディ」該当ページの誌面をそのままPDFで表示するリンクを用意している。ぜひ活用してほしい。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "体験価値",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "米中間選挙、テック業界最大の衝撃は州司法長官選での民主党勝利か",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00079/00375/?n_cid=nbpnxr_rss",
-      "summary": "米国中間選挙と同時に実施された州司法長官選挙におけるテキサス州、アリゾナ州、ウィスコンシン州、ミシガン州、ネバダ州での勝利により、民主党は米テック業界の将来を決める法廷闘争の構図を塗り替える可能性がある。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "過去最多10万人超が来場、SCAJ2026で見えたコーヒー業界の新潮流",
-      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03003/?n_cid=nbpnxr_rss",
-      "summary": "SCAJ2026には過去最多の10万114人が来場した。会場で目立ったのは、1杯の体験価値を追求する製品やサービス、そしてサステナビリティーを意識した取り組みだ。コーヒー2050年問題の影響も含めて、コーヒー大手から全国のロースターまで個性化が進む市場の現在と、産業の持続可能性を探る取り組みをリポートする。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "体験価値",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "情報漏洩時代に問われるCDPの意義 不要なデータは持たない決断も選択に",
-      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00008/00193/?n_cid=nbpnxr_rss",
-      "summary": "生成AIの進化によって、高度なデータ分析が誰でもできるようになった。一方で、企業を狙うサイバー攻撃と情報漏洩事件は後を絶たず「むやみに顧客データを持つべきではないのでは」という議論も広がり始めた。CDPのような顧客データ基盤は、AI時代にどう変化していくのか。CDP市場をけん引してきた米トレジャーデータの創業者3人に聞いた。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "紅葉の名所に平時の30倍の人出 大洗あんこう祭はガルパンコラボで盛況",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01501/00005/?n_cid=nbpnxr_rss",
-      "summary": "秋の味覚を堪能するイベントが各地で行われ、茨城県の大洗あんこう祭や北海道のあっけし牡蠣まつりは多くの人でにぎわった。また、紅葉の名所として知られる愛知県の香嵐渓と新潟県の弥彦公園では、若い世代を含む多くの人の姿が見られた。静岡県の富士スピードウェイでは「スーパー耐久シリーズ2026」の最終戦が開催され、レースの展開とともに人流にも大きな変化が見られた。2026年11月9日から15日までの人々の動きを読み解く。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "コラボ",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01508/00002/?n_cid=nbpnxr_rss",
-      "summary": "贅沢な気分を味わうと言えば、どのビールブランドが想起されるのか。5000人調査で見えたのはプレモル・ヱビスの独走だ。チョコレートでは明治の強さが明らかになるなど、食品カテゴリーの想起ランキングを解説。想起と購買の相関をデータで解明し、消費者の頭の中を制するブランド戦略に迫る。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "森永乳業のアイス「MOW」が「もう...」と嘆く、バニラ市場の強敵とは",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00921/00072/?n_cid=nbpnxr_rss",
-      "summary": "スーパーやコンビニエンスストアのアイスケースでよく目にする森永乳業「MOW」のロゴが、なぜか「もう…」に。ひらがなのかわいらしさに目を奪われるが、そこには人気ブランドが胸に秘めてきた、切実な想いがあった。MOWがこれまで伝えられなかったこととは何か。大胆なパッケージ変更のプロモーションから、バニラアイス市場の競争と、消費者の心を動かす戦略が見えてくる。",
-      "published_at": "2026-11-17T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新包装",
-          "icon": "📦",
-          "color": "#7c3aed",
-          "score": 1
-        },
-        {
-          "name": "渠道新物种",
-          "icon": "🏪",
-          "color": "#0f766e",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "新包装",
-      "scraped_at": "2026-11-17T03:01:50+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "ライオン元営業社員がヒット連発 家事嫌い×小売店に好かれる商品開発",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXQmxRVXRySDBRWWFkSDg2TUxKbk00Ri1fbUh0UlRUd0FjcmYwUzBMUm8wY1BFVEVNOFg1d2lpZDZpVElhaUJJTmdKVExNWGl1T1RfNlNFMjdUWExodzRFR2JBSGhEUQ?oc=5",
-      "summary": "ライオン元営業社員がヒット連発 家事嫌い×小売店に好かれる商品開発&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:01:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-11-17T03:01:48+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "780万個ヒットの裏にチョコの弱点 明治「生のとき」開発者の視点",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObHdIeVNURHJlZXY5UVRTS2x5WUMycmFtd2VIMzdjTTd1RXh3aUdRT2tFY1RSbExJNkt3cDNMM0JZVDc0ZWdhVEdBR2VxT01TQmtKdURlNk1ST01QNHBJb0FFVUJreVVkb3RKajVxdUpUWFpOelhPMXljTDZNWVdfVGNXOFpzUXRpOFhV?oc=5",
-      "summary": "780万個ヒットの裏にチョコの弱点 明治「生のとき」開発者の視点&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T03:01:48+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQeG5VbnY5bTF0SEx2OUtTUkJEc0dVWFFOTkJuYVU1cWxkZEswSlJ1NFpmem5pbHBRZ28wdjIxNHNKTEhVcF9JYUtKOFQ2RDFCY0NJSnBNYXRNbmRIZzViY25MQVpYZjNWYVQtY0FOUGk4aUhmSUVqXzNmUHQ2Y2RPeTZhcHBIemtPbUhv?oc=5",
-      "summary": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T03:01:48+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "【ヒット予測27～30位】パウチのまま1分50秒 究極の“手抜き麺”登場",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMkJkdkVtRGN0eGd5WGoxSWVuUHdIX3JldWZWNTJtZ3kycU9wVWhlMERjU0Z3anlSWklzYkdQQTFQTnAwcUFUcG1xRGtycnpXUk9NeEZSd0lNek1nY25ZSnN2RS1lM0N1aWtkd0J4N0xya0NmVDMzTU5hejJrVGpzblFwSXhIbjJTWFdJ?oc=5",
-      "summary": "【ヒット予測27～30位】パウチのまま1分50秒 究極の“手抜き麺”登場&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T03:01:48+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "森永乳業のアイス「MOW」が「もう...」と嘆く、バニラ市場の強敵とは",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPOEwxSXM2TnpiaGxtQ2FoLW1pWWlKZDk5SnI1MGdFQ3NMdzVvamhFM3dUX0tFVm9raF9Oblo1OWxfMDJ3VlhRUm54ZHJTTXdINlhzaDBRSy1Vc1AxSnU5NmMxdFpuLTZfSGZnOEhTaUZqdkp2X0tVUVFERW9vSWlfeXFNWUNqemI5bzJ0b2UxU1prMmVuRnc?oc=5",
-      "summary": "森永乳業のアイス「MOW」が「もう...」と嘆く、バニラ市場の強敵とは&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T03:01:48+08:00"
     },
     {
       "site_name": "日経新聞",
