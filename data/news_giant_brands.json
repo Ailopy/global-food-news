@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T21:55:41",
+  "last_updated": "2026-12-18T14:00:47",
   "retention_days": 7,
   "total": 893,
   "s_count": 63,
@@ -35,6 +35,17 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "Asahi Group Philosophy（グループ理念）",
+      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
+      "published_at": "2026-12-18T00:00:00",
+      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "Nissin",
       "brand_cn": "日清食品",
@@ -109,17 +120,6 @@
       "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/139",
       "published_at": "2026-12-16T00:00:00",
       "summary": "다양한 CJ제일제당의 소식과 업계 트렌드를 만나볼 수 있습니다",
-      "level": "B",
-      "level_reason": "企业动态"
-    },
-    {
-      "brand": "Asahi",
-      "brand_cn": "朝日",
-      "region": "日本",
-      "title": "Asahi Group Philosophy（グループ理念）",
-      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-12-16T00:00:00",
-      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
       "level": "B",
       "level_reason": "企业动态"
     },
