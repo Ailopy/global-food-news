@@ -1,17 +1,17 @@
 {
-  "total": 202,
+  "total": 198,
   "s_plus_count": 27,
   "sites": [
-    "日経xTrend",
+    "朝日グループYouTube",
     "日経新聞",
-    "朝日グループYouTube"
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
     "新产品": 44,
-    "其他": 104,
+    "其他": 100,
     "营销创新": 17,
     "联名营销": 8,
     "新包装": 9,
@@ -19,8 +19,8 @@
     "并购融资": 2,
     "渠道新物种": 3
   },
-  "last_updated": "2026-12-18 14:01",
-  "last_updated_iso": "2026-12-18T14:01:02.738586+08:00",
+  "last_updated": "2026-12-18 23:29",
+  "last_updated_iso": "2026-12-18T23:29:50.293586+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4069,6 +4069,28 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
+      "title": "ヒット商品【酒類・飲料】アサヒ飲料の「罪悪感なく」飲めるコーラ",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvNVV2LWI2aDlYMUhoZ1FPejh3Y2FPb1pEOVc4dm1ONFFZUExJY0phNjhmdjVCQ2tWYkhCeWt5Nk5uRDV0ZGR2WkZ4OVdlVnFQUTZZOXIyRDU1aEQ2cGV3UXUwbFhLZw?oc=5",
+      "summary": "ヒット商品【酒類・飲料】アサヒ飲料の「罪悪感なく」飲めるコーラ&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-11-18T08:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-18T23:29:35+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
       "title": "日清食品",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lXy1vUzVNX1BQSGd1OWNuT0Z4OVlreFdDYnViV20zZzdCci1fdlgtNkRJNzJMT0wyQnAwYlM5RzBOM1dHdE1IQlVVbmF3dExGV1N5dFhvMXE5T29hZjYwQ09iNVJhZw?oc=5",
       "summary": "日清食品&nbsp;&nbsp;日経クロストレンド",
@@ -4527,94 +4549,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "780万個ヒットの裏にチョコの弱点 明治「生のとき」開発者の視点",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tcy1zWjZUcHJCNGwwREpKUlQyVkJzZnJrM0d6d2pTVl8xOXViV2RmNmtKQkhTc0tfWFdSc01mLW1tYTdaM0FVRGQ2MzFSZ0oxbUZEenlZWGMzZEdqUzZ4OF80dkpQUQ?oc=5",
-      "summary": "780万個ヒットの裏にチョコの弱点 明治「生のとき」開発者の視点&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T16:38:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE13WXNNaHRLc2JWWkI0SHhsOG5PWXc2bDNKc2kwMW5GOGlRUEVXS2Y4NXlPZE5fYi02U2VET0EzMkR1NEEwUzFQWUl3dFhRVlVXQ3A1dU5OZ2d1YkxhTGF2XzEwOHVBdw?oc=5",
-      "summary": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T16:38:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "森永乳業のアイス「MOW」が「もう...」と嘆く、バニラ市場の強敵とは",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBEZW9mdXN2U18tVUpHNzNDQ01STk5NbWhCTnlxS0FVclVJUFp3cGU5TzFXNE1BczI5b0V5elctNjc1SmZGR21Nd2NkUzJxY0ZxakJfU2t2XzJKOHdZOFVJaFJscGlzZw?oc=5",
-      "summary": "森永乳業のアイス「MOW」が「もう...」と嘆く、バニラ市場の強敵とは&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T16:38:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "米中間選挙、テック業界最大の衝撃は州司法長官選での民主党勝利か",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Ucnd1UFgwSklzQmU1NGVpUmd2OWdwYWtzMXRoeV9BQ0dBS01hZ1phdTh2WWswXzgzei1xVlBlQVlTWHpHX05iT3VQaGFDQmpWTjlFeXVJU2JPY0t1bDBVVmlLX0dpUQ?oc=5",
-      "summary": "米中間選挙、テック業界最大の衝撃は州司法長官選での民主党勝利か&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T16:38:57+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "【ヒット予測27～30位】パウチのまま1分50秒 究極の“手抜き麺”登場",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBkTWRDN29oUVhVNWlNMXZHX3dPYlN5S3p4a3N5RUM3Qm5LQnByRnA3TmhoRUd0S19LZnl1NmhJZDBVSFQ3MGE1N2NuM3c0MDN1amx2eE5VQ2N3N1BYcjFSUndWdHduZw?oc=5",
       "summary": "【ヒット予測27～30位】パウチのまま1分50秒 究極の“手抜き麺”登場&nbsp;&nbsp;日経クロストレンド",
@@ -4675,28 +4609,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-18T16:01:36+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "米国で急拡大ピックルボール商談 ゴルフ接待に代わる新定番浮上",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4tdzV5eFJHUDdfQUZlVmlhMURnNThZMllWOFBzSWYzVENSRU9ja2lNM19IQ3JUTGlnNm5Bc1lLT05uMUJ2UXRnR2sxLVlqWHQya2Nudll4SUxnRWY5ZGVpNHNTUGEtZw?oc=5",
-      "summary": "米国で急拡大ピックルボール商談 ゴルフ接待に代わる新定番浮上&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-11T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-17T16:38:57+08:00"
     },
     {
       "site_name": "日経新聞",
