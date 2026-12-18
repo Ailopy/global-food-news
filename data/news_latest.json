@@ -1,18 +1,199 @@
 {
-  "last_updated": "2026-12-17T20:38:16.338379+08:00",
+  "last_updated": "2026-12-18T09:05:45.154216+08:00",
   "retention_hours": 24,
-  "total": 47,
+  "total": 60,
   "sources": [
+    "Fab News",
     "Food Dive",
     "Food Safety News",
     "Mognavi",
     "Nutraceutical Business Review",
-    "Sweets & Snacks World",
     "The Food Institute",
+    "The Spoon",
     "食品新聞",
     "食品産業新聞社"
   ],
   "articles": [
+    {
+      "id": "73efe8a72f8c9cdc",
+      "title": "【2026年12月第3週】コンビニスイーツランキング1位はゴディバ ショコラロールケーキ！新商品・クリスマススイーツまとめ",
+      "summary": "12月第3週のコンビニスイーツランキングは、ローソンのUchi Cafe'勢が上位を席巻する華やかな顔ぶれになりました。クリスマス前のこの時期らしい、心ときめ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32188/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "76eafa12f098380c",
+      "title": "菓子流通ウォッチング",
+      "summary": "・扇雀飴本舗、キャンデーで高知県を応援 幻の柑橘「直七（なおしち）」認知拡大に注力 ・「チップスター」発売50周年に新展開 暮らしのそばにある安心感と小さな楽しさに「星に願い」の世界観 7月7日を記念日登録 ・天乃屋「歌 […] ソース",
+      "url": "https://shokuhin.net/161848/2026/12/18/toku-info/",
+      "published_at": "2026-12-18T08:02:16+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "4096657ec9644895",
+      "title": "Krispy Kreme™ presents: The Original Glazed Ham",
+      "summary": "It’s the ‘most wonderful time of the year’ aka Christmas. A time where households across the UK deck their tables with the richest, finest, and most tastiest of dishes. As well as the traditional…",
+      "url": "https://fabnews.live/krispy-kreme-presents-the-original-glazed-ham/",
+      "published_at": "2026-12-18T08:01:00+08:00",
+      "source": "Fab News",
+      "region": "欧洲",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "050fa9c3cd326a8f",
+      "title": "こうや豆腐特集",
+      "summary": "健康価値を追い風に市場拡大へ テレビ放映で品薄、こうや豆腐に脚光 ◇ ◇ ・旭松食品 1枚タイプ中心に需要拡大 高オレイン酸大豆への切り替え推進 ・みすずコーポレーション 放送契機に全形タイプも伸長 若年層への認知 […] ソース",
+      "url": "https://shokuhin.net/161845/2026/12/18/toku-info/",
+      "published_at": "2026-12-18T07:57:28+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "22c1ffbcfcb52c88",
+      "title": "乾物版",
+      "summary": "・削り節 利益も削る戦い 深刻化するカツオ高騰 国際相場が業界翻弄 ・乾物は「煮る・出汁をとる」から「入れる」へ ハードル下げる新提案 日本アクセス ・減税前の買い控え 保存きく食品で意向多く デリッシュキッチン調査 ・ […] ソース",
+      "url": "https://shokuhin.net/161842/2026/12/18/toku-info/",
+      "published_at": "2026-12-18T07:54:58+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "1fdf8c72ae23bc03",
+      "title": "飲料TODAY",
+      "summary": "・「ギルティ炭酸 NOPE」発売から1年足らずで認知率62％ 令和発売のサントリー商品では異例の早さ 一度見ただけで覚えてもらう工夫など奏功 ・「伊右衛門」に新たな選択肢 社員の介護経験をきっかけに開発 特集記事タイトル […] ソース",
+      "url": "https://shokuhin.net/161839/2026/12/18/toku-info/",
+      "published_at": "2026-12-18T07:52:31+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "9b7fabbdc7f746c7",
+      "title": "今週新発売のコンビニホットスナックまとめ！『からあげクン　バジル＆ガーリック味』、『２６　ムーチーまん　紅芋』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックローソン からあげクン バジル＆ガーリック…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121801/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-18T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "abeb3ea1a1d92ffb",
+      "title": "Doughp Is No More. Why Its Founder Still Considers It a Success",
+      "summary": "My first impression after meeting Kelsey Moreira in Las Vegas at CES in 2019 and tasting her cookie dough was that she was about as close to a guaranteed success […]",
+      "url": "https://thespoon.tech/doughp-is-no-more-why-its-founder-still-considers-it-a-success/",
+      "published_at": "2026-12-18T04:43:09+08:00",
+      "source": "The Spoon",
+      "region": "欧美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "d1c58fcecbb443f5",
+      "title": "Darling abandons collagen business spinout",
+      "summary": "The company scrapped a joint venture with Tessenderlo Group after regulatory conditions “made it impossible to execute on terms that made financial sense.”",
+      "url": "https://www.fooddive.com/news/Darling-ends-tessenderlo-collagen-spinout-ingredients/886187/",
+      "published_at": "2026-12-18T01:23:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "d374207cbe12eda1",
+      "title": "Cultivated Meat Faces Regulatory Crackdowns",
+      "summary": "As federal and state opposition to cultivated meat intensifies, an industry already grappling with dwindling investment and scalability challenges faces an increasingly uncertain future. The post…",
+      "url": "https://foodinstitute.com/focus/cultivated-meat-faces-regulatory-crackdowns/?utm_source=rss&utm_medium=rss&utm_campaign=cultivated-meat-faces-regulatory-crackdowns",
+      "published_at": "2026-12-18T00:00:32+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "2c26e5ab6958a878",
+      "title": "Coca-Cola’s Simply debuts immune-boosting juices",
+      "summary": "Simply Immune aims to help position the brand as more “benefit-led,” according to an executive, as consumers increasingly seek out functional beverages.",
+      "url": "https://www.fooddive.com/news/simply-coca-cola-immune-support-functional-juice/886147/",
+      "published_at": "2026-12-17T22:31:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "26cd1fdf63fa8e5e",
+      "title": "Suja Life majority shareholder weighs takeover bid",
+      "summary": "Paine Schwartz Partners is encouraging the board to consider strategic transactions months after the Slice Soda maker went public.",
+      "url": "https://www.fooddive.com/news/suja-life-paine-schwartz-partners-weigh-go-private-deal/886144/",
+      "published_at": "2026-12-17T22:17:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
+    {
+      "id": "7b73822dd83d01ed",
+      "title": "From Experimentation to Mainstream AI: What’s Next for CPG and Grocery Retail in 2027",
+      "summary": "Nearly half of leading CPG brands struggle with visibility in AI-powered searches. Acosta Group’s Rohan Ganeson joins The Food Institute to discuss the competitive implications of AI adoption and the…",
+      "url": "https://foodinstitute.com/video/from-experimentation-to-mainstream-ai-whats-next-for-cpg-and-grocery-retail-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=from-experimentation-to-mainstream-ai-whats-next-for-cpg-and-grocery-retail-in-2027",
+      "published_at": "2026-12-17T21:30:52+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "752b03303c28609a",
+      "title": "ロッテ、推し色ケーキなどを簡単に手作りできるキット発売　体験の提供に重き　専用道具付き・少ない工程・電子レンジ対応が特徴",
+      "summary": "ロッテは、推し色ケーキなどを簡単に手作りできる3種類の手作りケーキキット「MADEBYME」を11月26日からロッテオンラインショップで発売している。 推しの誕生日をイメージカラーで祝いたくても理想の商品がないといっ […] ソース",
+      "url": "https://shokuhin.net/161833/2026/12/17/kakou/kashi/",
+      "published_at": "2026-12-17T21:14:19+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "7e4ac8a0166c4a16",
+      "title": "Kraft Heinz accelerates hiring as Jell-O maker ramps up innovation goals",
+      "summary": "The food giant will have filled more than 400 positions as it looks to return to “the right level of investment behind the organization,” according to its North American president.",
+      "url": "https://www.fooddive.com/news/Kraft-heinz-innovation-snacking-workers-hiring-jell-o-frozen/877241/",
+      "published_at": "2026-12-17T20:45:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
     {
       "id": "bfef3d3b6f9b136d",
       "title": "大学入試や実社会で求められる非認知能力をコーヒーで磨く　キーコーヒーが佼成学園女子中学高等学校でハンドドリップを指南",
@@ -122,6 +303,30 @@
       "language": "en"
     },
     {
+      "id": "273c61c6caea1b9b",
+      "title": "スゴイ美味しさ！カップラーメンのトレンド人気ランキング！",
+      "summary": "もぐナビ編集部です！今回ご紹介するのは「カップラーメン」の最新・注目度ランキングです♪（2026年12月11日更新）食品クチコミサイト「もぐナビ」に投稿された…",
+      "url": "https://mognavi.jp/news/matome/gen-tabetaiCategoryRanking-32155/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "ad7c0c7081973ad9",
+      "title": "今週新発売の菓子パン🍫まとめ！『スナックサンド　ミルクキャラメル＆ホイップ』、『黒糖スナックサンド　クッキー＆クリーム』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンフジパン スナックサンド ミルクキャラメル＆ホイップ 袋2個クリーミーなミ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121708/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "ad33dceb8c1bd02a",
       "title": "ジャンクガレッジ×松屋コラボ「シュクメルリラーメン」発売、濃厚ニンニククリームソースを使用",
       "summary": "ラーメンチェーンのジャンクガレッジは12月16日、松屋との公式コラボレーション商品「シュクメルリラーメン」を全店で販売する。 松屋の人気メニュー「シュクメルリ」のソースを使用した商品。ニンニクの力強い風味とホワイトソース...",
@@ -140,6 +345,18 @@
       "url": "https://shokuhin.net/161780/2026/12/17/ryutu/kouri/%ef%bd%83%ef%bd%96%ef%bd%93/",
       "published_at": "2026-12-17T17:01:51+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "87ac14c94b614f6a",
+      "title": "ファミマのコラボはピエール・エルメ！　コーヒーエクレア召し上がれ：今週のコンビニスイーツランキング",
+      "summary": "週間コンビニスイーツランキングTOP3：2026年12月第3週今週もやってまいりました。2026年12月第3週、コンビニスイーツランキングのコーナーです。それ…",
+      "url": "https://mognavi.jp/news/ranking-konbini-dessert/182871/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T17:00:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -206,6 +423,18 @@
       "language": "ja"
     },
     {
+      "id": "f4f7e5dfd5252bdb",
+      "title": "今週新発売の菓子パン🍫まとめ！『ロングスティック　キャラメルアーモンド』、『チョコチップちょっとちょこっとチョコ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンフジパン ロングスティック キャラメルアーモンド 袋1個ソフトフランスパン…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121707/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "5b2806929538a90f",
       "title": "【ミスド福袋2027】今年は店頭販売のみ、予約券配布は18日から【明日から】",
       "summary": "ミスタードーナツは毎年恒例の福袋、「ミスド福袋2027」について、ミスドネットオーダーでの先行予約を中止している。 ミスドネットオーダーは、11月15日に発生した不正アクセスへの対応として、現在サービスの利用を停止してい...",
@@ -239,6 +468,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "ba199de03735fe00",
+      "title": "今週新発売の菓子パン🍫まとめ！『スナックサンド　シュガーマーガリン』、『ラムレーズンショコラ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンフジパン スナックサンド シュガーマーガリン 袋2個シャリッとしたシュガー…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121706/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -314,6 +555,18 @@
       "language": "en"
     },
     {
+      "id": "fd4d8a39e01c0aa1",
+      "title": "今週新発売の菓子パン🍫まとめ！『あまおういちごの蒸しケーキ』、『生どーなつ　ごろごろリンゴカスタード』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンPasco あまおういちごの蒸しケーキ 袋1個「あまおういちご」企画♪ あ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121705/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "62c209f5ed9ef881",
       "title": "【大豆加工の研究開発・製造メーカーに聞く】エヌ・ディ・シー市川吉徳社長　たん白質を手軽に補給できる国産大豆由来のプロテインふりかけ「ソイヤー」発売",
       "summary": "「大豆食品を毎日食べてもらいたい」。そんな思いを込め、エヌ･ディ･シー(岐阜県各務原市)は11月24日、たん白質を補給できるふりかけ「ソイヤー」を発売した。 同社は昨年、大阪･関西万博にキッチンカーを出店し、プラントベー...",
@@ -335,6 +588,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "ddba2d92072cdd81",
+      "title": "今週新発売の菓子パン🍫まとめ！『クイニーアマン』、『白雪りんご』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンフジパン クイニーアマン 袋1個ブルターニュ産発酵バター香るシュガーマーガ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121704/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -371,6 +636,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "4a3b3d1b363b602e",
+      "title": "今週新発売の菓子パン🍫まとめ！『紅茶が捗るジャムパン』、『ジャンボむしケーキ　いちごミルク』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パン木村屋 紅茶が捗るジャムパン 袋2個全粒粉の香ばしい生地は、配合を調整しパ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121703/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -422,6 +699,18 @@
       "language": "ja"
     },
     {
+      "id": "02e095cfc1d82e37",
+      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『地域限定　３種の肉おかず弁当』、『まぐろたたき巻』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。今週新発売のコンビニ寿司・コンビニ弁当ファミリーマート 地域限定 3種の…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121702/?utm_source=rss&utm_medium=mognavinews_20261218",
+      "published_at": "2026-12-17T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "035b9b816b392e5b",
       "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『地域限定　３種の肉おかず弁当』、『まぐろたたき巻』など♪",
       "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。今週新発売のコンビニ寿司・コンビニ弁当ファミリーマート 地域限定 3種の…",
@@ -444,138 +733,6 @@
       "category": "综合",
       "level": "B",
       "language": "ja"
-    },
-    {
-      "id": "45b0a821e51f4cd0",
-      "title": "今週新発売の菓子パン🍫まとめ！『うるおいブレッド　バター』、『きなこと黒蜜あんぱん』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンフジパン うるおいブレッド バター 袋1個みずみずしいパン生地にバターケー…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121701/?utm_source=rss&utm_medium=mognavinews_20261217",
-      "published_at": "2026-12-17T06:01:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "4cac176efd5b0b65",
-      "title": "ROELMI HPC strengthens innovation strategy with Isuschem investment and EMotion developments",
-      "summary": "This path includes Isuschem's entry into the company's capital and the evolution of the EMotion emollients line, combining formulation performance, sensory quality and environmental responsibility to…",
-      "url": "https://nutraceuticalbusinessreview.com/roelmi-hpc-looks-to-the-future-with-the",
-      "published_at": "2026-12-16T23:59:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "c0043c24d3dc8ecc",
-      "title": "Charlotte’s Web warns US hemp restrictions will cut off access to full-spectrum CBD",
-      "summary": "The firm has halted US sales of affected full-spectrum CBD products following new federal hemp restrictions, urging President Trump and Congress to restore access as the legislation threatens to…",
-      "url": "https://nutraceuticalbusinessreview.com/charlotte-web-warns-us-hemp-restrictions-full-spectrum-cbd",
-      "published_at": "2026-12-16T23:33:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "60a5a161c2fb4460",
-      "title": "Baileys Chocolate aims to capture the spirit of Christmas",
-      "summary": "Having made its mark in recent years, Baileys Chocolate is set to expand its Christmas collection with special festive offerings. Notably, the company has enjoyed over 94% brand awareness in the UK…",
-      "url": "https://www.sweetsandsnacksworld.com/news/31143/baileys-chocolate-aims-to-capture-the-spirit-of-christmas/",
-      "published_at": "2026-12-16T23:25:17+08:00",
-      "source": "Sweets & Snacks World",
-      "region": "欧洲",
-      "category": "糕点糖巧",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "29eeea891b6fbc70",
-      "title": "Hames Chocolates releases largest-ever Christmas confectionery range",
-      "summary": "Sustainably sourced cocoa forms the heart of Hames Chocolates fresh Christmas collection for the festive season, as it delivers its largest-ever seasonal range. As the Lincolnshire-based private…",
-      "url": "https://www.sweetsandsnacksworld.com/news/31140/hames-chocolates-releases-largest-ever-christmas-confectionery-range/",
-      "published_at": "2026-12-16T23:19:37+08:00",
-      "source": "Sweets & Snacks World",
-      "region": "欧洲",
-      "category": "糕点糖巧",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "7ee04e7d5ac794e2",
-      "title": "Acosta Group Predicts 4 Consumer Trends Will Shape Food and Beverage in 2027",
-      "summary": "Acosta Group’s 2027 consumer forecast identifies four key trends: calculated spending, demand for greater transparency, AI-powered shopping, and outcome-driven nutrition. Consumers are increasingly…",
-      "url": "https://foodinstitute.com/focus/acosta-group-predicts-4-consumer-trends-will-shape-food-and-beverage-in-2027/?utm_source=rss&utm_medium=rss&utm_campaign=acosta-group-predicts-4-consumer-trends-will-shape-food-and-beverage-in-2027",
-      "published_at": "2026-12-16T23:00:09+08:00",
-      "source": "The Food Institute",
-      "region": "北美",
-      "category": "综合",
-      "level": "A",
-      "language": "en"
-    },
-    {
-      "id": "b95a60dbca8b8c60",
-      "title": "Doughlicious rolls out milk chocolate chip ready to bake cookie dough",
-      "summary": "After global success with its Chocolate Chip Ready to Bake cookie dough, the award-winning London brand turns up the chocolate with gooey, golden, gluten-free milk chocolate chip cookie dough, made…",
-      "url": "https://www.sweetsandsnacksworld.com/news/31137/doughlicious-rolls-out-milk-chocolate-chip-ready-to-bake-cookie-dough/",
-      "published_at": "2026-12-16T22:58:50+08:00",
-      "source": "Sweets & Snacks World",
-      "region": "欧洲",
-      "category": "糕点糖巧",
-      "level": "B",
-      "language": "en"
-    },
-    {
-      "id": "68710ee574f88f11",
-      "title": "General Mills names new CMO as lines between culture, commerce blur",
-      "summary": "Ben Irby, previously head of snacking, will take on the marketing role after the Cheerios and Pillsbury maker unveiled a new operating model that seeks to bolster growth.",
-      "url": "https://www.fooddive.com/news/general-mills-names-new-cmo-as-lines-between-culture-commerce-blur/877374/",
-      "published_at": "2026-12-16T22:44:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "66782041e1c1ddcd",
-      "title": "Why PepsiCo sees power in hydration powders",
-      "summary": "Offerings from Gatorade Zero and Propel are seeing sales pop as consumers demand more convenience, portability and functional benefits from their drinks.",
-      "url": "https://www.fooddive.com/news/pepsico-hydration-powder-propel-gatorade/885944/",
-      "published_at": "2026-12-16T22:37:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "3a02ddbc93f7a409",
-      "title": "Del Monte to cut 3,000 jobs as it consolidates its banana footprint",
-      "summary": "The fresh produce company is closing 11 farms in Costa Rica, as production expenses far exceed grocery store prices for the fruit.",
-      "url": "https://www.fooddive.com/news/Del-monte-closures-jobs-input-costs-bananas-costa-rica/886015/",
-      "published_at": "2026-12-16T22:26:22+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "85856d89cc7cf7db",
-      "title": "The Quality Group to acquire Kourtney Kardashian’s Lemme in global supplements expansion",
-      "summary": "The German nutrition group has agreed to acquire the US women's wellness brand, which is projected to generate more than $250m in 2026 revenue, strengthening its position in the global nutraceutical…",
-      "url": "https://nutraceuticalbusinessreview.com/quality-group-acquire-kourtney-kardashian-lemme-supplements",
-      "published_at": "2026-12-16T20:55:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
     }
   ]
 }
