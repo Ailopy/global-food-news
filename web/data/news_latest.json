@@ -1,17 +1,86 @@
 {
-  "last_updated": "2026-12-19T19:40:15.791209+08:00",
+  "last_updated": "2026-12-20T08:16:27.924973+08:00",
   "retention_hours": 24,
-  "total": 25,
+  "total": 36,
   "sources": [
-    "Food Dive",
     "Food Safety News",
     "Mognavi",
-    "Nutraceutical Business Review",
-    "The Food Institute",
     "食品新聞",
     "食品産業新聞社"
   ],
   "articles": [
+    {
+      "id": "bdd3f8133da74d17",
+      "title": "今週新発売のコンビニホットスナックまとめ！『コク濃！ビーフシチューコロッケ』、『スペシャルななチキ　骨付き』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。発売中のコンビニホットスナックセブン-イレブン コク濃！ビーフシチューコロッ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122001/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-20T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "e50d0b22c2a5a6f6",
+      "title": "Publisher’s Platform: The 2026 Food Safety Naughty and Nice List. Santa Checks It Twice and Publishes the Names. FDA, Take Notes.",
+      "summary": "Merry Christmas, happy holidays, and cook your turkey to 165 degrees. Santa publishes his list. Imagine if the people who regulate our food did.",
+      "url": "https://www.foodsafetynews.com/2026/12/publishers-platform-the-2026-food-safety-naughty-and-nice-list-santa-checks-it-twice-and-publishes-the-names-fda-take-notes/",
+      "published_at": "2026-12-20T00:24:39+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "46e16eecc3e8d1c6",
+      "title": "博水社「ハイサワー」濃縮シリーズ強化　家庭用は炭酸水の普及が背景　保存性や節約志向にも対応",
+      "summary": "博水社は「ハイサワー」濃縮シリーズ「濃縮ハイサワーぎゅうっと」の紙パック500mlタイプを家庭用･業務用の両市場に向けて提案を強化している。 従来の「ハイサワー」は、焼酎割飲料を訴求する果汁入りフレーバー炭酸飲料。し […] ソース",
+      "url": "https://shokuhin.net/161991/2026/12/19/inryou/inryou-inryou/",
+      "published_at": "2026-12-19T20:49:57+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "4c37ed0e8d3010ef",
+      "title": "ロッテ「プレミアムガーナ」大幅伸長　4－9月出荷実績20％増　木村拓哉さんを起用したプロモーションで贅沢な世界観醸成が寄与",
+      "summary": "ロッテのチョコレート専門店品質を志向する「プレミアムガーナ」ブランドの上期（4－9月）出荷実績が前年比20％増と大幅伸長した。 春季新商品の発売時に木村拓哉さんを起用したプロモーション施策を展開して贅沢な世界観を醸成 […] ソース",
+      "url": "https://shokuhin.net/161987/2026/12/19/kakou/kashi/",
+      "published_at": "2026-12-19T20:23:01+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "960757d4f629d7ff",
+      "title": "明治、板チョコを直接包む紙包材　約5年の共創で開発　「明治ミルクチョコレート」記念商品に初採用して社会実装開始",
+      "summary": "明治は、板チョコを直接包む紙包材を三井化学らとの約5年かけた共創により開発し、その実証品として「明治ミルクチョコレート」の記念商品に初採用して紙包材の社会実装を開始する。 おいしさと品質を守りながら、包材の新たな選択 […] ソース",
+      "url": "https://shokuhin.net/161981/2026/12/19/kakou/kashi/",
+      "published_at": "2026-12-19T20:14:15+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "d50b0165bc9308e6",
+      "title": "明治、チョコレート市場でシェア拡大しトップの地位強固に　牽引役は「チョコレート効果」と「明治ミルクチョコレート」",
+      "summary": "明治は上期（4－9月）、チョコレート市場でシェアを拡大しトップの地位を強固にした。 インテージSRI＋によると、チョコレート市場は4－9月、販売金額が前年同期比5.3％増、販売個数が1％減。 明治は、金額・数量とも […] ソース",
+      "url": "https://shokuhin.net/161976/2026/12/19/others-news/",
+      "published_at": "2026-12-19T20:05:34+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
     {
       "id": "9d4aca2beea10549",
       "title": "エヌエス、菓子の新たな価値を多彩に提案　新ブランド「そっとエール」立ち上げ値頃感と満足感の両立にも対応",
@@ -25,11 +94,35 @@
       "language": "ja"
     },
     {
+      "id": "fbec5bc111a43cc3",
+      "title": "今週新発売のチョコレート味🍫まとめ！『クランキーホワイトやみつきポテト』、『アベンジャーズマンチョコ　ドゥームズデイ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！チョコレート味の新商品情報をお届けします。今週新発売の#チョコレート味ロッテ クランキーホワイトやみつきポテトサクサク食感のク…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121908/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "4b88c56a2258323c",
       "title": "今週新発売のチョコレート味🍫まとめ！『クランキーホワイトやみつきポテト』、『アベンジャーズマンチョコ　ドゥームズデイ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！チョコレート味の新商品情報をお届けします。今週新発売の#チョコレート味ロッテ クランキーホワイトやみつきポテトサクサク食感のク…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121908/?utm_source=rss&utm_medium=mognavinews_20261219",
       "published_at": "2026-12-19T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "53952bf960ca7d65",
+      "title": "今週新発売の菓子パン🍫まとめ！『パクっとスティック　カスタード』、『メタモンのミニ蒸しケーキ　バニラ　乳酸菌入り』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ パクっとスティック カスタード 袋1個カスタードクリームをサンド…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121907/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T15:01:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -49,11 +142,35 @@
       "language": "ja"
     },
     {
+      "id": "03393db4bc5076fa",
+      "title": "【2026年12月第3週】和菓子・その他ランキング1位はmorimoto どら焼きヌーボー！新商品の雪どらや急上昇まとめ",
+      "summary": "年の瀬が近づき、和菓子の恋しくなる季節がやってきました。今週の和菓子・その他カテゴリーのランキングには、定番のどら焼きから甘納豆、冬らしいおやつまで、ほっこり…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32226/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T15:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "5a6689f2ee833e6a",
       "title": "【2026年12月第3週】和菓子・その他ランキング1位はmorimoto どら焼きヌーボー！新商品の雪どらや急上昇まとめ",
       "summary": "年の瀬が近づき、和菓子の恋しくなる季節がやってきました。今週の和菓子・その他カテゴリーのランキングには、定番のどら焼きから甘納豆、冬らしいおやつまで、ほっこり…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32226/?utm_source=rss&utm_medium=mognavinews_20261219",
       "published_at": "2026-12-19T15:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "26727c3904478526",
+      "title": "【2026年12月第3週】アイス・コンビニアイスランキング1位は明治 Dear Milk 特濃！新商品が上位を席巻した冬アイスまとめ",
+      "summary": "12月の声を聞くと、クリスマスやお正月に向けて街がそわそわしてきますね。そんな時期でもアイスへの愛は止まらない！今週のコンビニアイスランキングは、注目の顔ぶれ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32225/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T14:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -73,11 +190,35 @@
       "language": "ja"
     },
     {
+      "id": "04e2f1dccebeff8f",
+      "title": "今週新発売の菓子パン🍫まとめ！『あまおういちごあんぱん』、『生ぱん・お・しょこら』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンYKベーキング あまおういちごあんぱん福岡県産のあまおういちごのピューレを…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121906/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "c77b0e052674c0b8",
       "title": "今週新発売の菓子パン🍫まとめ！『あまおういちごあんぱん』、『生ぱん・お・しょこら』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンYKベーキング あまおういちごあんぱん福岡県産のあまおういちごのピューレを…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121906/?utm_source=rss&utm_medium=mognavinews_20261219",
       "published_at": "2026-12-19T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "01086b3fa5167fe2",
+      "title": "【2026年12月第3週】プリン・ゼリー・カップデザートランキング1位は苺ショート！冬の新商品・急上昇まとめ",
+      "summary": "12月も第3週、街がイルミネーションに彩られるこの季節は、ちょっと贅沢なカップデザートが恋しくなりますよね。今週のプリン・ゼリー・カップデザートのランキングに…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32224/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T13:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -109,11 +250,35 @@
       "language": "ja"
     },
     {
+      "id": "c07b3712fdd23848",
+      "title": "今週新発売の菓子パン🍫まとめ！『やわらかチョコのシフォンケーキ』、『薄皮　あまおう苺ジャム＆練乳クリームパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ やわらかチョコのシフォンケーキ 袋1個しっとりソフトなスポンジ生…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121905/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "74e04d3bfeaff724",
       "title": "今週新発売の菓子パン🍫まとめ！『やわらかチョコのシフォンケーキ』、『薄皮　あまおう苺ジャム＆練乳クリームパン』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ やわらかチョコのシフォンケーキ 袋1個しっとりソフトなスポンジ生…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121905/?utm_source=rss&utm_medium=mognavinews_20261219",
       "published_at": "2026-12-19T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "dabdf718422d74e3",
+      "title": "【2026年12月第3週】ケーキ・洋菓子ランキング1位はヤマザキ 厚切りロールケーキ！新商品＆急上昇まとめ",
+      "summary": "師走のスイーツ売り場がいちだんとにぎやかになる12月第3週。ケーキ・洋菓子ランキングには、定番の人気者から冬ならではのお菓子まで、思わず手に取りたくなる顔ぶれ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32223/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T12:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -133,11 +298,35 @@
       "language": "ja"
     },
     {
+      "id": "83dcbed028dee6cb",
+      "title": "今週新発売の菓子パン🍫まとめ！『りんごぱん』、『ちょこコッペ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ りんごぱん 袋1個りんごを練り込んだパンにシュガーマーガリンを絞…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121904/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "4da343ec95e85900",
       "title": "今週新発売の菓子パン🍫まとめ！『りんごぱん』、『ちょこコッペ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ りんごぱん 袋1個りんごを練り込んだパンにシュガーマーガリンを絞…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121904/?utm_source=rss&utm_medium=mognavinews_20261219",
       "published_at": "2026-12-19T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "4e2da907b4dd8f63",
+      "title": "【2026年12月第3週】惣菜パンランキング1位は炙りチャーシューてりマヨ！久々ランクインのボロネーゼマフィンまとめ",
+      "summary": "12月も第3週、寒さが深まるこの季節は、ボリューム満点の惣菜パンが恋しくなりますよね。今週も個性豊かな惣菜パンが勢ぞろいし、コロッケサンドからツナマヨ系まで魅…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32222/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T11:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -157,11 +346,35 @@
       "language": "ja"
     },
     {
+      "id": "6cb353020bf230dc",
+      "title": "今週新発売の菓子パン🍫まとめ！『クッキーサンド　チーズクリーム入りこしあん』、『ふわもふ　北海道産チーズ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ クッキーサンド チーズクリーム入りこしあん 袋1個チーズクリーム…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121903/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "b3a16f94c8b7ecf9",
       "title": "今週新発売の菓子パン🍫まとめ！『クッキーサンド　チーズクリーム入りこしあん』、『ふわもふ　北海道産チーズ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ クッキーサンド チーズクリーム入りこしあん 袋1個チーズクリーム…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121903/?utm_source=rss&utm_medium=mognavinews_20261219",
       "published_at": "2026-12-19T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "121044a27da71a8a",
+      "title": "今週新発売の菓子パン🍫まとめ！『クッキーチュロッキー　ホワイトチョコ』、『クッキーチュロッキー　チョコ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ クッキーチュロッキー ホワイトチョコ 袋1個うずまき状に巻いたク…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121902/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T09:46:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -193,18 +406,6 @@
       "language": "en"
     },
     {
-      "id": "60cc499ffd1fd338",
-      "title": "【2026年12月第3週】菓子パンランキング1位は生ドーナツ芋あん＆芋ホイップ！新商品・急上昇パンまとめ",
-      "summary": "12月も第3週、街がクリスマスムードに包まれるなか、菓子パンコーナーにも心躍るラインナップが並んでいます。今週は定番のあんぱんから冬の新商品まで、ほっこり甘い…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32221/?utm_source=rss&utm_medium=mognavinews_20261219",
-      "published_at": "2026-12-19T09:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
       "id": "55f66af79b876064",
       "title": "フェーブの代わりに大きな栗を丸ごと入れた「BOUL’ANGE」のガレット･デ･ロワ2種登場、2027年の福袋は元日発売",
       "summary": "ベイクルーズが運営するオリジナルブーランジェリー「BOUL’ANGE(ブール アンジュ)」は、2026年12月26日から、新年の訪れを祝う「ガレット･デ･ロワ」2種を全店で販売する。 また、2027年1月1日...",
@@ -217,35 +418,11 @@
       "language": "ja"
     },
     {
-      "id": "03c8c353c7e5257b",
-      "title": "【上高地あずさ珈琲】ドリンクチケットだけで元が取れる!総額13,000円相当が詰まった2027年の福袋を数量限定で発売",
-      "summary": "「上高地あずさ珈琲」は、2026年12月25日から2027年1月11日までの間、『2027年あずさ珈琲福袋』を全店で販売する。価格は税込5,500円(総額約13,000円相当)で、全店合計1,500セットの数量限定(予約...",
-      "url": "https://www.ssnp.co.jp/foodservice/716194/",
-      "published_at": "2026-12-19T07:50:00+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "9b32b380e22f3182",
-      "title": "ジ アレイ、福袋「2027 HAPPY BAG」発売　2500円分のドリンクチケットやトートバッグ、ティーバッグ入りで3200円",
-      "summary": "ティーストア「THE ALLEY（ジ アレイ）」は12月26日、福袋「2027 HAPPY BAG」（税込3,200円）を発売する。THE ALLEY全店舗で取り扱う（サナギフードトラック店を除く）。 福袋には、2,50...",
-      "url": "https://www.ssnp.co.jp/foodservice/717394/",
-      "published_at": "2026-12-19T07:13:00+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "2f488ba9fa5dc0bd",
-      "title": "今週新発売の菓子パン🍫まとめ！『高級バターキャラメルクリームパン』、『もっち　バターデニッシュ　ミルククリーム』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。発売中の菓子パンヤマザキ 高級バターキャラメルクリームパン 袋1個しっとり歯切れの良い生地…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026121901/?utm_source=rss&utm_medium=mognavinews_20261219",
-      "published_at": "2026-12-19T06:01:00+08:00",
+      "id": "587f4ad9cc839949",
+      "title": "【2026年12月第3週】菓子パンランキング1位は生ドーナツ芋あん＆芋ホイップ！新商品・急上昇パンまとめ",
+      "summary": "12月も第3週、街がクリスマスムードに包まれるなか、菓子パンコーナーにも心躍るラインナップが並んでいます。今週は定番のあんぱんから冬の新商品まで、ほっこり甘い…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32221/?utm_source=rss&utm_medium=mognavinews_20261220",
+      "published_at": "2026-12-19T09:00:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -253,64 +430,16 @@
       "language": "ja"
     },
     {
-      "id": "db5c31ae557391c4",
-      "title": "Beyond Meat ousts CEO and cuts 7% of workforce",
-      "summary": "The plant-based company's board said new leadership is needed as financial performance has \"not met expectations.\"",
-      "url": "https://www.fooddive.com/news/beyond-meat-ceo-founder-exit-corporate-layoffs/886358/",
-      "published_at": "2026-12-19T04:42:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "9c8951aed241633b",
-      "title": "Leftovers: General Mills goes big with Shaq | International Delight gets real",
-      "summary": "The food giant is collaborating with the basketball star on products spanning cereal and snacks, while Mars-owned Trü Frü launches a new indulgence line.",
-      "url": "https://www.fooddive.com/news/leftovers-shaquille-oneal-general-mills-real-international-delight-danone-tru-fru-cherry-truffles/886287/",
-      "published_at": "2026-12-18T23:06:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "d29a256178a6a0f6",
-      "title": "Micah Parsons Bets Big on Better-for-You Candy",
-      "summary": "NFL star Micah Parsons and a pair of fellow co-founders are taking a bite out of the candy market with Good Candy, a sour gummy brand boasting 70% less sugar, zero artificial dyes, and growing retail…",
-      "url": "https://foodinstitute.com/focus/micah-parsons-bets-big-on-better-for-you-candy/?utm_source=rss&utm_medium=rss&utm_campaign=micah-parsons-bets-big-on-better-for-you-candy",
-      "published_at": "2026-12-18T23:00:50+08:00",
-      "source": "The Food Institute",
-      "region": "北美",
+      "id": "60cc499ffd1fd338",
+      "title": "【2026年12月第3週】菓子パンランキング1位は生ドーナツ芋あん＆芋ホイップ！新商品・急上昇パンまとめ",
+      "summary": "12月も第3週、街がクリスマスムードに包まれるなか、菓子パンコーナーにも心躍るラインナップが並んでいます。今週は定番のあんぱんから冬の新商品まで、ほっこり甘い…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32221/?utm_source=rss&utm_medium=mognavinews_20261219",
+      "published_at": "2026-12-19T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
       "category": "综合",
       "level": "A",
-      "language": "en"
-    },
-    {
-      "id": "3d3ef12f427405be",
-      "title": "Grocery store sales trends reveal changing tides in packaging",
-      "summary": "McKinsey says packaging suppliers may need “bolder portfolio choices” to capture growing segments.",
-      "url": "https://www.fooddive.com/news/grocery-store-sales-trends-reveal-changing-tides-in-packaging/877280/",
-      "published_at": "2026-12-18T22:57:00+08:00",
-      "source": "Food Dive",
-      "region": "北美",
-      "category": "综合",
-      "level": "A+",
-      "language": "en"
-    },
-    {
-      "id": "f0b2612d0833b5a5",
-      "title": "Top five nutraceutical trends for 2027: what brands need to know",
-      "summary": "From GLP-1 companion products to targeted single ingredients and the push for proven efficacy, here are the top five nutraceutical trends industry players think will shape next year",
-      "url": "https://nutraceuticalbusinessreview.com/top-five-nutraceutical-trends-2027-supplements-ingredients",
-      "published_at": "2026-12-18T20:37:00+08:00",
-      "source": "Nutraceutical Business Review",
-      "region": "欧洲",
-      "category": "功能性食品",
-      "level": "B",
-      "language": "en"
+      "language": "ja"
     }
   ]
 }
