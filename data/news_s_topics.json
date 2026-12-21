@@ -1,27 +1,209 @@
 {
-  "total": 170,
-  "s_plus_count": 21,
+  "total": 173,
+  "s_plus_count": 20,
   "sites": [
     "日経xTrend",
-    "朝日グループYouTube",
-    "日経新聞"
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
+    "其他": 90,
     "新产品": 37,
-    "其他": 87,
+    "渠道新物种": 4,
     "营销创新": 16,
     "联名营销": 7,
     "新包装": 8,
-    "品牌故事": 10,
-    "并购融资": 2,
-    "渠道新物种": 3
+    "品牌故事": 9,
+    "并购融资": 2
   },
-  "last_updated": "2026-12-20 22:57",
-  "last_updated_iso": "2026-12-20T22:57:42.999767+08:00",
+  "last_updated": "2026-12-21 14:34",
+  "last_updated_iso": "2026-12-21T14:34:41.424532+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "令和“ニュー”シニア消費の実態",
+      "url": "https://xtrend.nikkei.com/info/podcast/19/00436/?n_cid=nbpnxr_rss",
+      "summary": "編集部のトレンド・キーワード解説を音声で聴けるポッドキャスト。前半の最新トレンドをチェックする「WEEKLY TREND KEYWORDS」は、江崎グリコが2026年9月に立ち上げた「腸活」事業をピックアップ。後半は「令和“ニュー”シニア消費の実態」をお送りします。今回は、60代以降の就労率が7割を超えるなど、仕事にプライベートに、アクティブに人生を楽しんでいる令和のシニアに注目。現在のシニア層の消費実態や意識を、調査データ、シニアの「N＝1インタビュー」を基に紹介します。解説は日経クロストレンドの中村勇介編集長。",
+      "published_at": "2026-12-21T05:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-21T14:34:28+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ローソンで動き出した「未来のコンビニ」 品出しロボに“AI店長”も",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01526/00008/?n_cid=nbpnxr_rss",
+      "summary": "2026年12月4日発売の「日経トレンディ2027年1月号」では、「AI大予測2027-2050」を特集。慢性的な人手不足に直面するコンビニ業界。ロボットでの品出しや清掃、AIエージェントによる店舗運営支援など、オペレーションの効率化に向け動き出している。その先に見据える「未来のコンビニ」の姿とは──。なお、本文の最後には「日経トレンディ」該当ページの誌面をそのままPDFで表示するリンクを用意している。ぜひ活用してほしい。",
+      "published_at": "2026-12-21T00:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        },
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-21T14:34:28+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "TOTO「携帯ウォシュレット」約30年ぶり全面刷新 未来消費カレンダー",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00480/00260/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンド「未来消費カレンダー」は、将来話題となりそうな新製品、新施設、商戦・イベントなどの予定を一覧できるサービスだ。新着情報を毎週更新している。2027年2月1日「TOTO、『携帯ウォシュレット』全面刷新発売」ほか19件の情報を追加した。",
+      "published_at": "2026-12-21T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 3
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-21T14:34:28+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "組織改革を「清掃活動」から始めた石井食品 チェキで成果を可視化",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01376/00016/?n_cid=nbpnxr_rss",
+      "summary": "1974年発売のロングセラー商品「イシイのおべんとクン ミートボール」で知られる石井食品では、工場の清掃活動を活性化する「イシイの日」や朝礼の刷新など、社員の主体性を育むリチュアル（儀式）を導入している。本連載の著者であるHAKUHODO DESIGNの永井一史氏と、米SYPartnersの福田卓郎氏が、石井食品の石井智康社長に、具体的な取り組みや組織の変化、経営に対する考え方を聞いた。",
+      "published_at": "2026-12-21T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-21T14:34:28+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "1位は「タイパの次は『メンパ』 選択しない、居心地優先、新消費トレンド」 ちょうど1年前振り返りランキング",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00144/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年12月21日～26年1月17日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
+      "published_at": "2026-12-21T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-21T14:34:28+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "ローソンで動き出した「未来のコンビニ」 品出しロボに“AI店長”も",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DT19CMnBKOTdZZ05jeWQyN3NNSTVSaGpVOEpyMFJXcnRXYkpRVEhmc3BMNGJyYXQtZEMtZlFZc2lsRWZUREFFY1JteW1ZcHZXcHRjQ1h3Z1dnLUtNNUh5MDZoaDdVdw?oc=5",
+      "summary": "ローソンで動き出した「未来のコンビニ」 品出しロボに“AI店長”も&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T15:01:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "渠道新物种",
+      "scraped_at": "2026-12-21T14:34:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "組織改革を「清掃活動」から始めた石井食品 チェキで成果を可視化",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96aDByeUQzQ0ZXRWJqV3poRl83anJsT21Ialc4VWI1aGE2UDJfWmM4LS1KcVBvYTFYb1RCUlA1dm00UFZMb0x0QjdGb19ma1FCay1ELXJQYnkwaDhmWUlneHlNT1Zhdw?oc=5",
+      "summary": "組織改革を「清掃活動」から始めた石井食品 チェキで成果を可視化&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-21T14:34:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "角ハイボール〈夕どき〉",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWxpcWtHdk1OUUlZSzdwRUlNdGRkU05iT05IaWRyU3FJcHNKZUdwNXNNYTFsOUhnNHVIS3pXVTgzYXhvTi1xVzlWRDJWMVpSLVNWS0htZnkwb0ZReGtNZWN0NUhtYjBIRklHNzAtdi1tQWxUOEhwM1BEd2dUc0NUSmdQdjVkRklzSlE?oc=5",
+      "summary": "角ハイボール〈夕どき〉&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T03:34:16Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-21T14:34:26+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -3631,140 +3813,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-21T15:48:58+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ヒット予測【日用品・雑貨他】貼るだけで落とし物が見つかるシール",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01507/00019/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2027年ヒット予測ベスト30」を特集。今回は日用品、雑貨、文房具部門で、ランキングには入らなかったが、2027年に期待できる商品を紹介する。貼るだけで紛失防止に役立つシールや、ダイヤルを回すことで芯径や硬度を表示できるシャープ芯ケース、人気ヘアケアブランド初のアロマ柔軟剤などだ。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。ぜひ活用してほしい。",
-      "published_at": "2026-11-20T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-20T01:49:25+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ヒット商品【ファッション他】約10日で店頭から消えたファミマ腕時計",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01506/00020/?n_cid=nbpnxr_rss",
-      "summary": "2026年11月4日発売の「日経トレンディ2026年12月号」では、「2026年ヒット商品ベスト30」を特集。今回は美容、ファッション部門で、ランキングには入らなかったが、26年に話題になった商品を紹介する。スキンケアブランド「Yunth」から登場した「生美容液シートマスク」や海外でしか手に入らないと話題の「ヴァセリン グルタヒア ボディローション」が注目を集めた。また、ファミリーマート発のアパレルブランド「コンビニエンスウェア」の腕時計は発売から約10日で完売。なお記事の最後には、本誌の該当ページの図版などをそのまま確認できるPDFへのリンクを用意している。",
-      "published_at": "2026-11-20T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "完売",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "渠道新物种",
-          "icon": "🏪",
-          "color": "#0f766e",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-20T01:49:25+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ボーコンセプトの新作家具 イタリアの風景や古都から着想",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00947/00335/?n_cid=nbpnxr_rss",
-      "summary": "デンマーク家具ブランド「BoConcept」を日本で販売するボーコンセプト・ジャパン（東京・港）は2026年9月、2026年秋冬コレクションとして「Paraggi（パラッジ）」や「Volterra（ヴォルテッラ）」を発表。デザインを手掛けたクラウディオ・ベッリーニ氏も来日し、発表会で新製品について語った。",
-      "published_at": "2026-11-20T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 2
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-20T01:49:25+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "福井の蔵元が本場仕様のフィンランドサウナ 偶然の出会いが契機",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00947/00329/?n_cid=nbpnxr_rss",
-      "summary": "1804年に創業し、福井の銘酒「黒龍」で知られる黒龍酒造が福井県永平寺町に展開する複合施設「ESHIKOTO」に、本場フィンランド仕込みのサウナを備えた新宿泊棟をオープン。デザインを手掛けたのは、フィンランドの建築設計事務所「スタジオ・プイスト（Studio Puisto）」だ。",
-      "published_at": "2026-11-20T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "仕様",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-20T01:49:25+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVDBQZTFhV2lwLVllUTFGTDllYlBSMHRrWGl6UUpWQ3hfTmkwMUtDUzZ4ak5sRVNGbkg4UkVXdHNyX19uUUlsaE1EZnBlZkxOcTg5NHJQbXFrYkJLcVViTDRaU0RBRDZEVnJMVnA3TkdxY0JkTEhCQ1p0ekpaeEx3OEdxOENDblhPT1Qw?oc=5",
-      "summary": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-20T01:49:23+08:00"
     },
     {
       "site_name": "日経新聞",
