@@ -1,27 +1,171 @@
 {
-  "total": 173,
-  "s_plus_count": 20,
+  "total": 177,
+  "s_plus_count": 21,
   "sites": [
     "日経xTrend",
-    "日経新聞",
-    "朝日グループYouTube"
+    "朝日グループYouTube",
+    "日経新聞"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 90,
+    "其他": 92,
+    "营销创新": 17,
+    "新包装": 9,
     "新产品": 37,
     "渠道新物种": 4,
-    "营销创新": 16,
     "联名营销": 7,
-    "新包装": 8,
     "品牌故事": 9,
     "并购融资": 2
   },
-  "last_updated": "2026-12-21 14:34",
-  "last_updated_iso": "2026-12-21T14:34:41.424532+08:00",
+  "last_updated": "2026-12-22 02:22",
+  "last_updated_iso": "2026-12-22T02:22:55.455742+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "オーケーより安さ徹底？ 全米がほれるスーパー「アルディ」の秘密",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00381/?n_cid=nbpnxr_rss",
+      "summary": "日本以上に物価高が続く米国。低価格店の代表格で、かつては1ドル均一を特徴としていた「ダラーストア」の基本的な価格が1.25ドル、1.5ドル、1.75ドルと“インフレ”を起こしている。一方で、低価格路線を堅持するドイツ発のスーパー「アルディ」が人気を集める。全米に約2800店を展開し、直近は年間180～200店ほどを新規出店する勢いだ。米国人を引き付ける「安さ」の源泉はどこにあるのか。",
+      "published_at": "2026-12-22T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T02:22:42+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "日経クロストレンドの初割キャンペーン開始 トレンディ、エンタ！も読める「プレミアムプラン」が断然お得",
+      "url": "https://xtrend.nikkei.com/info/18/00006/00478/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンドは2026年12月22日から「初割」キャンペーンを開始しました。今回の初割では、日経トレンディ電子版、日経エンタテインメント！電子版も読める「プレミアム有料会員プラン」が断然お得です。中でも「プレミアム有料会員年額プラン」は7500円分もお得に購読いただけます。月額プランも2カ月分無料です。これまで登録を悩んでいた方は、この機会にぜひお申し込みください。",
+      "published_at": "2026-12-22T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-22T02:22:42+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "26年のブランド戦略総まとめ カルビー白黒化、コラボ乱発は得策か？",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01541/00007/?n_cid=nbpnxr_rss",
+      "summary": "ブランド戦略の領域で起きた2026年の重要トレンドを、日経クロストレンドの人気記事を基に総括します。AIが普及し、情報や商品が均質化するなか、企業にとって「自社のブランドをどう守り、どう伸ばすか」はこれまで以上に重要なテーマとなっています。こうした変化のなか、カルビーの白黒パッケージは売り上げに意外な影響を及ぼしました。また、大衆化路線を進めるゴディバジャパンの戦略や、業界のタブーを破って「冷え」という価値を打ち出したアサヒビールの動きからも、これからのブランド戦略のヒントが見えてきます。",
+      "published_at": "2026-12-22T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "コラボ",
+      "categories": [
+        {
+          "name": "新包装",
+          "icon": "📦",
+          "color": "#7c3aed",
+          "score": 1
+        },
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "新包装",
+      "scraped_at": "2026-12-22T02:22:42+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "米ビジネスインサイダーが記者に収益分配 SNSでの自己PRが報酬に直結",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00079/00380/?n_cid=nbpnxr_rss",
+      "summary": "米Insiderが運営するニュースサイト大手「Business Insider」が一部の記者を対象に、記者自身が立ち上げた編集企画から生じる収益を記者自身に分配する計画を進めている。これは、企業が従業員にこれまで支払ってきた給与以上のアクションを求め始めたことの象徴かもしれない。同様の動きは、記者にとどまらず他業種にも広がっている。",
+      "published_at": "2026-12-22T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T02:22:42+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "最強たこ焼き器、刈り上げトリマー アピックス社長のヒット商品開発論",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00151/00079/?n_cid=nbpnxr_rss",
+      "summary": "加湿器「SHIZUKU」で知られ、男性用美容家電「BEAUM」も好調なアピックスインターナショナル。最強のたこ焼きを目指した「感動！たこ焼きマイスター」やレトルト専用調理家電「レトルト亭」など、個性的な家電製品で存在感を高めている。ヒット商品をどう生み出しているのか。田中智浩社長に小口氏が直撃した。",
+      "published_at": "2026-12-22T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T02:22:42+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "オーケーより安さ徹底？ 全米がほれるスーパー「アルディ」の秘密",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOMTdCelBUZ19tY3oxTVRGMmdyN2VXc05XOFNqdzZPT0kwbTZQRl85WDRDamJNdWs4bzJOc21wQ0p3VXFCR2VOZnNLN0hhdHpXUWo0aXpaU0xSY0sxSVAzcG1qZEx5Zm1nSFQ0MTJ5enMtWUdDN3VFZDV0Ujl3SXpNUXJSX3dNSlpKdFJUdVFSWQ?oc=5",
+      "summary": "オーケーより安さ徹底？ 全米がほれるスーパー「アルディ」の秘密&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-21T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T02:22:39+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -188,6 +332,28 @@
       "region": "日本",
       "positioning": "新品&产业",
       "title": "角ハイボール〈夕どき〉",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1WNDlhZFdPYnczcmtYTWVRQVNCbkNZZnR3QXQxbFZocUxkRjR2TnVjeU9TZ3R2OFlBa1ppSTdydVpZNFRUREVVS3JLV0gtenFzSGhRSUJjNnJWal9aWmxsbVZjNXk?oc=5",
+      "summary": "角ハイボール〈夕どき〉&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T02:22:39+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "角ハイボール〈夕どき〉",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWxpcWtHdk1OUUlZSzdwRUlNdGRkU05iT05IaWRyU3FJcHNKZUdwNXNNYTFsOUhnNHVIS3pXVTgzYXhvTi1xVzlWRDJWMVpSLVNWS0htZnkwb0ZReGtNZWN0NUhtYjBIRklHNzAtdi1tQWxUOEhwM1BEd2dUc0NUSmdQdjVkRklzSlE?oc=5",
       "summary": "角ハイボール〈夕どき〉&nbsp;&nbsp;日経クロストレンド",
       "published_at": "2026-12-20T03:34:16Z",
@@ -203,6 +369,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-21T14:34:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "日清食品",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lXy1vUzVNX1BQSGd1OWNuT0Z4OVlreFdDYnViV20zZzdCci1fdlgtNkRJNzJMT0wyQnAwYlM5RzBOM1dHdE1IQlVVbmF3dExGV1N5dFhvMXE5T29hZjYwQ09iNVJhZw?oc=5",
+      "summary": "日清食品&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-19T22:56:21Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T02:22:39+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -3819,72 +4007,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "テレビ朝日が世界市場を見据えて挑む新時代劇、初回が世界中でTOP10入り",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE94UWNENzNiZTNEQnlwVEE4elhNRHlBUkcyblNNMUpfYVBxQnZmN1o5NFdrZkZxNnEycGJEdTl2LUpKVGtaWEgzUmtrOTU0NEZfTUVISE5tenFWeUVEdkd2VC03NzZyTmpZa1JwZ3NZVzVYTDZrRFZVaHpYdkhzQQ?oc=5",
-      "summary": "テレビ朝日が世界市場を見据えて挑む新時代劇、初回が世界中でTOP10入り&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-20T15:52:40+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "サカナクション、ミセス、米津玄師のファンダムに見る「伸びの正体」とは",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbHJIMFJfa2lDckZvYkphQlVlcDM2M25pMS1mNmg4TGplZ2FvaERrRlIxc2hQVXl2MktMcU9hWUxyT08yQWZhMVNIeXRiQVdLTTRxeEZzVGxNNUdSR2d3SUpjWEo3VVcyY0RyT1lQa2R4Tm8telp3VGk2NEZvUDFFdDAybkxmYTBRbFI4?oc=5",
-      "summary": "サカナクション、ミセス、米津玄師のファンダムに見る「伸びの正体」とは&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-20T15:52:40+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vQzMwVmRFc1dUQ1lLdnljNVJRZDNwX0JqNFlEcVl0NnNJa1pSM0lFTFJFbXlpeDE5Tlk5cGROaXVzMWJOZGh0NFFRVld6dlZhYjE5YzlpWExCTFA0RW9nUTU1YW83NVhJam5OTFdrRUozZDBRb2haWTQ2bXpqdw?oc=5",
-      "summary": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-21T01:24:52+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96bUpNcl9PMTlnemhWVk9FakhlNWc3VWFRdXRvTXJYc2VubU9nRzVYTlpCM01mM2hNUEJoLXNtWE5TOFQ0eVNaQ3VMOGxMdGNULXJlUTdVa3VqcG1EaUVWTmZ4MjRDZw?oc=5",
       "summary": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演&nbsp;&nbsp;日経クロストレンド",
@@ -3989,28 +4111,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-18T23:29:35+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "日清食品",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lXy1vUzVNX1BQSGd1OWNuT0Z4OVlreFdDYnViV20zZzdCci1fdlgtNkRJNzJMT0wyQnAwYlM5RzBOM1dHdE1IQlVVbmF3dExGV1N5dFhvMXE5T29hZjYwQ09iNVJhZw?oc=5",
-      "summary": "日清食品&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-18T00:05:08Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-20T15:52:40+08:00"
     },
     {
       "site_name": "日経新聞",
