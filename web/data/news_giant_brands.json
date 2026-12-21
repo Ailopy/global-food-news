@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-20T20:59:23",
+  "last_updated": "2026-12-21T14:34:25",
   "retention_days": 7,
-  "total": 896,
+  "total": 900,
   "s_count": 63,
   "a_count": 8,
-  "b_count": 825,
+  "b_count": 829,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,6 +36,61 @@
   ],
   "articles": [
     {
+      "brand": "Asahi",
+      "brand_cn": "朝日",
+      "region": "日本",
+      "title": "Asahi Group Philosophy（グループ理念）",
+      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
+      "published_at": "2026-12-21T00:00:00",
+      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.21日清食品「日清焼そばU.F.O.大盛 ぶっ濃い 汁なし豚ニンニク醤油」(1月4日発売)",
+      "url": "https://www.nissin.com/jp/news/14026/",
+      "published_at": "2026-12-21T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.21日清食品「完全メシ 豚汁メシ」(1月4日発売)",
+      "url": "https://www.nissin.com/jp/news/14024/",
+      "published_at": "2026-12-21T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.21湖池屋「湖池屋の福箱2027」(12月16日発売)、「湖池屋揚げたて直送便 (10％増量)」(1月4日発売)",
+      "url": "https://www.nissin.com/jp/news/14022/",
+      "published_at": "2026-12-21T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.21湖池屋「ニッチリッチ トリュフと黒毛和牛 岩塩を添えて」「ニッチリッチ 燻製香る 牡蠣と帆立」(12月21日発売)",
+      "url": "https://www.nissin.com/jp/news/14019/",
+      "published_at": "2026-12-21T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -43,17 +98,6 @@
       "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1218_01.html",
       "published_at": "2026-12-18T08:00:05",
       "summary": "",
-      "level": "B",
-      "level_reason": "企业动态"
-    },
-    {
-      "brand": "Asahi",
-      "brand_cn": "朝日",
-      "region": "日本",
-      "title": "Asahi Group Philosophy（グループ理念）",
-      "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-12-18T00:00:00",
-      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
       "level": "B",
       "level_reason": "企业动态"
     },
