@@ -1,27 +1,143 @@
 {
-  "total": 181,
+  "total": 182,
   "s_plus_count": 22,
   "sites": [
+    "日経xTrend",
     "日経新聞",
-    "朝日グループYouTube",
-    "日経xTrend"
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 94,
-    "营销创新": 18,
+    "渠道新物种": 5,
+    "品牌故事": 11,
+    "营销创新": 19,
+    "新产品": 38,
+    "其他": 90,
     "新包装": 9,
     "联名营销": 8,
-    "新产品": 37,
-    "渠道新物种": 4,
-    "品牌故事": 9,
     "并购融资": 2
   },
-  "last_updated": "2026-12-22 15:08",
-  "last_updated_iso": "2026-12-22T15:08:55.830209+08:00",
+  "last_updated": "2026-12-23 00:18",
+  "last_updated_iso": "2026-12-23T00:18:43.932910+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "地方発“上京組”やミニスーパーの新顔続々 小売り注目トレンド",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01541/00003/?n_cid=nbpnxr_rss",
+      "summary": "小売業界で起きた2026年の重要トレンドを、日経クロストレンドの人気記事を基に総括する。26年は地方の有力スーパーが続々と都市部に進出した。人口減少が本格化する中、その影響を受けない首都圏へと“上京”する流れは今後ますます強まる。都心攻略を進める中で重要なのが「生鮮強化」と「小型化」。鮮魚専門店のノウハウを取り込む動きや、コンビニエンスストアと食品スーパーの中間を狙う動きに注目だ。人気記事から見えてくるトレンドを解説する。",
+      "published_at": "2026-12-23T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "渠道新物种",
+      "scraped_at": "2026-12-23T00:18:31+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "課題特化型フィジカルAI、ポスト推し活…27年注目の新興企業5社",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01538/00001/?n_cid=nbpnxr_rss",
+      "summary": "フィジカルAIが注目を集める中、日本のスタートアップが特定の課題解決に役立つ特化型ロボットを開発し、世界に打って出ようとしている。実用的かつ現実的な“非ヒューマノイド型”フィジカルAIで商機を見いだしている。さらに、音声対話AIやインディゲーム制作プロデュース、ライブコマース、小型プリントシール機など、新たな動きがある企業にも注目。創業初期のスタートアップを支援するサイバーエージェント・キャピタルの社長、近藤裕文氏が注目の動きと成長の可能性を解説する。",
+      "published_at": "2026-12-23T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-23T00:18:31+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "インサイトを探るリサーチ新潮流 アサヒ、ロッテに学ぶ顧客理解の神髄",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01541/00005/?n_cid=nbpnxr_rss",
+      "summary": "AIで分析は速くなる。だが、顧客の本音は数字だけでは見えない。アサヒグループ食品は生活者調査から５日分のグミサプリを開発。ロッテは視線を分析し、売り場を変える。サントリーウエルネスは全社員で顧客の人生を聞く。マーケティング部門以外へも広がりを見せるリサーチの新潮流に迫る。",
+      "published_at": "2026-12-23T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-23T00:18:31+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "信頼されるブランドづくりの条件 5つの「やらない」を明確化せよ",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01525/00001/?n_cid=nbpnxr_rss",
+      "summary": "米ニューヨーク、東京、シンガポールを拠点に世界のブランド戦略を手掛けるI＆CO。その共同創業者のレイ・イナモト氏が、Podcast「SIGNALS」で語る未来の兆しを起点に、世界で起きている変化を読み解き、I＆COのディレクター陣が日本企業への示唆を考察する連載。第1回のテーマは「AI vs クリエイター。両方から信頼されるブランドの条件」。AIとクリエイターが生活者の情報接点になる時代、ブランドに求められる「信頼」のつくり方を探る。",
+      "published_at": "2026-12-23T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 2
+        },
+        {
+          "name": "新技术",
+          "icon": "⚡",
+          "color": "#0891b2",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-23T00:18:31+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ゲームビジネスイベント「GLGa」主催者企画を発表！ チケット発売中",
+      "url": "https://xtrend.nikkei.com/info/18/00017/00004/?n_cid=nbpnxr_rss",
+      "summary": "日経Gamingが2027年3月に札幌で開催するゲームビジネスイベント「GLGa2027 NORTH」の主催者企画がすべて出そろいました。チケットは現在発売中！ ぜひ会場までお越しください。",
+      "published_at": "2026-12-22T17:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 2
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-23T00:18:31+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -4079,72 +4195,6 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
-      "title": "食品・飲料（215ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14WWpjcnBIUUdTckZBbGIyWW55ckpmMk1ySzUwZmx2RFlGb2dhZUZ5bk80djQ4OVJRTWF2dkpyd1g0OFVKLWtramRCTkdOYk9vY0ROUm1CTllnX1d0aUIzRUY3aGdPY1E?oc=5",
-      "summary": "食品・飲料（215ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-20T11:53:18Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-21T15:48:58+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE96bUpNcl9PMTlnemhWVk9FakhlNWc3VWFRdXRvTXJYc2VubU9nRzVYTlpCM01mM2hNUEJoLXNtWE5TOFQ0eVNaQ3VMOGxMdGNULXJlUTdVa3VqcG1EaUVWTmZ4MjRDZw?oc=5",
-      "summary": "『盛れミ』が連れてきた人を13年分の曲が迎えた、 Juice=Juice日本武道館公演&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-21T15:48:58+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "サカナクション、ミセス、米津玄師のファンダムに見る「伸びの正体」とは",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAzcmhrcTI1dEY2d0pNUDVNbjI4cHhfbXliSzZ2V3JwZFFaUlYwUkNQYmkyb1UxQnEzakxONmJ2dW1EVFFjSDhWeDJySU82bXhuYVpzX2gwWG1xWmoyYWwwVWtZWjFCZw?oc=5",
-      "summary": "サカナクション、ミセス、米津玄師のファンダムに見る「伸びの正体」とは&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-21T15:48:58+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
       "title": "飲料に学ぶ商品企画の“新髄”",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TVHpZWjRUSUpsOFRKajNvUWpURUdWbGkwTEx0V040WUZpX2ZxQUg1d1NZdElGWUdwa0tfa3N3ZXV1ZkJjcDRXcXQ4a0VXWkdyNURfd05BbGtrUkRfeGc?oc=5",
       "summary": "飲料に学ぶ商品企画の“新髄”&nbsp;&nbsp;日経クロストレンド",
@@ -4227,28 +4277,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-26T17:00:18+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "食品・飲料（315ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1DdzVxY0pvdThvc2NRVzVTbTZZTVZ4N1JwSXVlSzFEeGNwM3YyclhjaFRibk5idzZ2R1BoUEYtR3V5N0hsWm9pdlRtTmRIX1BsTHUtV3RtWHFsbGV1THdDQ0puQV92SWM?oc=5",
-      "summary": "食品・飲料（315ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-10T17:12:57Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-21T15:48:58+08:00"
     }
   ]
 }
