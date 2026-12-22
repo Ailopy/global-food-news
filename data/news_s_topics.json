@@ -1,26 +1,26 @@
 {
-  "total": 177,
-  "s_plus_count": 21,
+  "total": 181,
+  "s_plus_count": 22,
   "sites": [
-    "日経xTrend",
+    "日経新聞",
     "朝日グループYouTube",
-    "日経新聞"
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "其他": 92,
-    "营销创新": 17,
+    "其他": 94,
+    "营销创新": 18,
     "新包装": 9,
+    "联名营销": 8,
     "新产品": 37,
     "渠道新物种": 4,
-    "联名营销": 7,
     "品牌故事": 9,
     "并购融资": 2
   },
-  "last_updated": "2026-12-22 02:22",
-  "last_updated_iso": "2026-12-22T02:22:55.455742+08:00",
+  "last_updated": "2026-12-22 15:08",
+  "last_updated_iso": "2026-12-22T15:08:55.830209+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -165,6 +165,100 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-22T02:22:39+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "日経クロストレンドの初割キャンペーン開始 トレンディ、エンタ！も読める「プレミアムプラン」が断然お得",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NUEVvTVhiTjU3QkFzUHl4ckpvRmViblVDdjdTTDJWRUQycnlhVE50VnVXRHc2bV84S2Vwa2lxbktkNzFWWWVPdHlscXE2UmdQRkl3WTdrbWhMZw?oc=5",
+      "summary": "日経クロストレンドの初割キャンペーン開始 トレンディ、エンタ！も読める「プレミアムプラン」が断然お得&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-21T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-22T15:08:39+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "オーケーより安さ徹底？ 全米がほれるスーパー「アルディ」の秘密",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9lUHZHM3lGalhOVnVNMGxOYjJqQllBV3ljYzktaWoxVHNpQXVzM1pBbVdOZUVuZDEtVTd5azlid0otZzZSc0tfZVNmNHhfNjNHNlptYnFKb0Q5RDBtM0ZndlRXRFFGQQ?oc=5",
+      "summary": "オーケーより安さ徹底？ 全米がほれるスーパー「アルディ」の秘密&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-21T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T15:08:39+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "26年のブランド戦略総まとめ カルビー白黒化、コラボ乱発は得策か？",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41b2RLUkpHQlVNWTNMV1JsZ2R4UFZVaFBqVDFtNzhfN0I1TmZ1TUgyVDJMWGJ0Wk5ZTjRRVGk4YU5sdVVfLU0zYjFLWWlBS3I4OE9fa0J6emZLdklSMkpNNGNZd3R3QQ?oc=5",
+      "summary": "26年のブランド戦略総まとめ カルビー白黒化、コラボ乱発は得策か？&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-21T15:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "コラボ",
+      "categories": [
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "联名营销",
+      "scraped_at": "2026-12-22T15:08:39+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "米ビジネスインサイダーが記者に収益分配 SNSでの自己PRが報酬に直結",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mQnFKQ2xKNTlPb3lhVjBKb2JPb3llSXNEY3pEdWVxeW5LZkVOOERfNUc4V0x6Y3B0NXpfMVhNbFY2SXFKQkF2UkJRc1o3ekJFa08zTmJ2SXFneTB4OFhCbm1yZHJPdw?oc=5",
+      "summary": "米ビジネスインサイダーが記者に収益分配 SNSでの自己PRが報酬に直結&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-21T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-22T15:08:39+08:00"
     },
     {
       "site_name": "日経xTrend",
