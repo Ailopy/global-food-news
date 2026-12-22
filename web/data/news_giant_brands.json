@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-22T00:29:40",
+  "last_updated": "2026-12-22T15:08:38",
   "retention_days": 7,
-  "total": 900,
-  "s_count": 63,
+  "total": 914,
+  "s_count": 64,
   "a_count": 8,
-  "b_count": 829,
+  "b_count": 842,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -36,13 +36,46 @@
   ],
   "articles": [
     {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "「人生を共に生きるウイスキー」が「TMIP Innovation Award 2026」で最優秀賞およびオーディエンス賞を受賞",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1222_01.pdf",
+      "published_at": "2026-12-22T00:00:05",
+      "summary": "",
+      "level": "S",
+      "level_reason": "新技术"
+    },
+    {
       "brand": "Asahi",
       "brand_cn": "朝日",
       "region": "日本",
       "title": "Asahi Group Philosophy（グループ理念）",
       "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-12-21T00:00:00",
+      "published_at": "2026-12-22T00:00:00",
       "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.22明星食品2027年1月発売商品のご案内",
+      "url": "https://www.nissin.com/jp/news/14028/",
+      "published_at": "2026-12-22T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nissin",
+      "brand_cn": "日清食品",
+      "region": "日本",
+      "title": "2026.12.22日清食品「B.LEAGUE DRAFT 2027」冠パートナーシップ契約締結",
+      "url": "https://www.nissin.com/jp/news/14029/",
+      "published_at": "2026-12-22T00:00:00",
+      "summary": "",
       "level": "B",
       "level_reason": "企业动态"
     },
@@ -91,6 +124,17 @@
       "level_reason": "企业动态"
     },
     {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "CJ제일제당, ‘프론티어랩스’ 6기 스타트업과 함께 성장의 발판 다져… 지속 가능한 혁신 생태계 확장 가속...2026.12.21",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1869",
+      "published_at": "2026-12-21T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -108,6 +152,17 @@
       "title": "2026.12.18日清食品ホールディングス会社人事について",
       "url": "https://cdn.nissin.com/gr-documents/attachments/news_posts/14025/23a607fb469a2154/original/20261218-1.pdf",
       "published_at": "2026-12-18T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "加熱殺菌した茶葉由来乳酸菌「LOC1株」の腸管バリア保護作用を確認",
+      "url": "https://www.itoen.co.jp/news/article/96610/",
+      "published_at": "2026-12-17T05:59:58",
       "summary": "",
       "level": "B",
       "level_reason": "企业动态"
@@ -344,6 +399,17 @@
       "level_reason": "企业动态"
     },
     {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "CDP2026において「気候変動」および「水セキュリティ」の2分野で2年連続となる最高評価の「Aリスト」に選定",
+      "url": "https://www.itoen.co.jp/news/article/96596/",
+      "published_at": "2026-12-08T01:59:49",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Nissin",
       "brand_cn": "日清食品",
       "region": "日本",
@@ -537,6 +603,28 @@
       "title": "PeopleESGCJ제일제당이 채우는 희망의 상자, 사랑의 희망박스 박싱데이2026.12.03",
       "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/136",
       "published_at": "2026-12-03T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "「Relax JASMINE PREMIUM」を、12月7日（月）に新発売",
+      "url": "https://www.itoen.co.jp/news/article/96581/",
+      "published_at": "2026-12-02T05:59:55",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "「お～いお茶 EARL GREY GREEN 」を、12月7日（月）に新発売",
+      "url": "https://www.itoen.co.jp/news/article/96278/",
+      "published_at": "2026-12-02T05:59:04",
       "summary": "",
       "level": "B",
       "level_reason": "企业动态"
@@ -1477,6 +1565,17 @@
       "level_reason": "企业动态"
     },
     {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "飲料の枠を超えた新たな挑戦。「MUFFIN STOCK」が新登場！応援購入サービス「Makuake」にて11月12日（木）よりプロジェクトスタート",
+      "url": "https://www.itoen.co.jp/news/article/96173/",
+      "published_at": "2026-11-05T05:59:11",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Nissin",
       "brand_cn": "日清食品",
       "region": "日本",
@@ -1604,6 +1703,17 @@
       "title": "CJ제일제당, 햇반 30주년 기념 소비자 참여형 ‘갓 지은 AI디어 공모전’ 개최2026.11.03",
       "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1845",
       "published_at": "2026-11-03T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "「第三十八回 伊藤園お～いお茶新俳句大賞」11月3日（火・祝）より作品募集開始",
+      "url": "https://www.itoen.co.jp/news/article/96049/",
+      "published_at": "2026-11-02T05:59:23",
       "summary": "",
       "level": "B",
       "level_reason": "企业动态"
@@ -1774,6 +1884,17 @@
       "level_reason": "常规新品/营销"
     },
     {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "「伊藤園統合レポート2026」を発刊",
+      "url": "https://www.itoen.co.jp/news/article/95120/",
+      "published_at": "2026-10-28T06:59:26",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -1939,6 +2060,17 @@
       "level_reason": "企业动态"
     },
     {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "「TEA DIARY Produced by 伊藤園」を、大丸神戸店に11月4日（水）オープン",
+      "url": "https://www.itoen.co.jp/news/article/95065/",
+      "published_at": "2026-10-23T05:59:44",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
@@ -1990,6 +2122,17 @@
       "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/126",
       "published_at": "2026-10-22T00:00:00",
       "summary": "다양한 CJ제일제당의 소식과 업계 트렌드를 만나볼 수 있습니다",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "JA全農共同開発「ニッポンエール 静岡みかん＆スルガエレガントMIX」を、11月2日（月）に新発売",
+      "url": "https://www.itoen.co.jp/news/article/94755/",
+      "published_at": "2026-10-21T05:59:40",
+      "summary": "",
       "level": "B",
       "level_reason": "企业动态"
     },
@@ -2198,6 +2341,17 @@
       "title": "12月30日（水）「キリンチャレンジカップ2026」を大阪で開催決定",
       "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1015_03.html",
       "published_at": "2026-10-15T08:00:05",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Ito En",
+      "brand_cn": "伊藤园",
+      "region": "日本",
+      "title": "「第三十七回 伊藤園お～いお茶新俳句大賞」入賞作品決定",
+      "url": "https://www.itoen.co.jp/news/article/94406/",
+      "published_at": "2026-10-15T03:59:35",
       "summary": "",
       "level": "B",
       "level_reason": "企业动态"
