@@ -1,27 +1,231 @@
 {
-  "total": 184,
-  "s_plus_count": 22,
+  "total": 192,
+  "s_plus_count": 27,
   "sites": [
-    "朝日グループYouTube",
     "日経xTrend",
-    "日経新聞"
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "渠道新物种": 5,
-    "品牌故事": 11,
-    "营销创新": 19,
-    "新产品": 38,
-    "其他": 92,
+    "品牌故事": 12,
+    "其他": 94,
+    "营销创新": 20,
+    "新产品": 40,
+    "渠道新物种": 6,
+    "联名营销": 9,
     "新包装": 9,
-    "联名营销": 8,
     "并购融资": 2
   },
-  "last_updated": "2026-12-23 14:42",
-  "last_updated_iso": "2026-12-23T14:42:32.736419+08:00",
+  "last_updated": "2026-12-24 00:06",
+  "last_updated_iso": "2026-12-24T00:06:23.424765+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "仕入れ不要で複数ブランドを販売 AI時代に生きる日本の小売りの強み",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01478/00004/?n_cid=nbpnxr_rss",
+      "summary": "AIコマースが広がれば、コーディネートに沿った幅広い品ぞろえをする必要があります。今回は、米国でブランドと小売りを商品データ、注文、決済でつなぐ「Carro」を取り上げます。前回紹介したFindMineが「何を買うべきか」という商品発見の部分を担うのに対し、Carroが取り組むのは、その商品を実際に購入できる状態にすることです。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "タリーズ、CoCo壱、飲食店福袋の裏にオンワード 来店を促す仕掛け開発",
+      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03019/?n_cid=nbpnxr_rss",
+      "summary": "コーヒーチケットにトートバッグ、食事券にオリジナルキャラクターのぬいぐるみ――。年末年始の福袋を巡り、外食チェーンや小売店が限定グッズの企画に力を入れている。かつては商品をお得に購入するためのものという印象が強かった福袋が、今や企業とファンをつなぐコミュニケーションツールになっているという。数多くの企業の福袋を手掛けるオンワードコーポレートデザインに、その変遷とIP活用の狙いを聞いた。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "仕掛け",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "AIOへの急転換 EC専売ブランド 2026年の集客トレンドまとめ",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01541/00006/?n_cid=nbpnxr_rss",
+      "summary": "2026年、企業の集客やブランドづくりに変化が見られた。生成AIの普及で従来のSEO対策が通用しにくくなる一方、顧客の悩みに沿った情報発信でEC売上高を伸ばす企業も登場。大手飲料メーカーはマス広告に頼らない商品育成に挑んだ。八代目儀兵衛、カインズ、サントリーの事例から、2026年のマーケティングの重要トレンドを振り返る。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 2
+        },
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "鳥貴族のクリスマス「1人プラン」に予約殺到 値上げ直後でも想定の13倍",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02016/?n_cid=nbpnxr_rss",
+      "summary": "クリスマスにわざわざ1人で居酒屋に足を運び、4100円を払って焼き鳥を好きなだけ食べる。そんな鳥貴族の期間限定プランがSNSで話題を集め、想定のおよそ13倍の予約が殺到している。値引きに踏み切ったわけでも、限定の特別メニューを投入したでもないのに、なぜこれほどの反響を呼んだのか。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ファミマ新CMOの課題「想起は競合の半分以下」 丸亀流で逆転の一手",
+      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02019/?n_cid=nbpnxr_rss",
+      "summary": "ファミリーマートは2026年12月14日、名物CMOとして知られる足立光氏が27年2月末で退任し、後任のCMOにエグゼクティブ・ディレクターCSCO補佐兼2030プロジェクト室長の南雲克明氏が就くと発表した。足立氏が築いた体験価値という土台の上に、元丸亀製麺CMOの南雲氏はどんな商品改革を掛け合わせるのか。南雲氏に現状、認識している課題と抱負を聞いた。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "体験価値",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "OpenAIが買い物を進化させる新機能 AI同伴型で変わる小売りの購買体験",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00109/00247/?n_cid=nbpnxr_rss",
+      "summary": "米OpenAIが、エージェンティックコマースの未来を占う上で、体験を激変させる技術を相次ぎ発表し、話題を呼んでいる。それが、2026年12月に投入した新しいパソコン操作機能と音声・映像認識AIだ。米国在住の筆者がECサイトと実店舗で、それぞれ商品選びに使ってみると、AIに買い物を任せるだけでなく、AIと一緒に買い物を楽しむという、エージェンティックコマースのもう一つの可能性が見えてきた。小売りの未来はどう変わるのか。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "点滴ルームやサウナが「社交場」に？ 米国で広がる新型健康施設の正体",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00693/00042/?n_cid=nbpnxr_rss",
+      "summary": "米国で今、心身の健康増進と他者との交流を同時に楽しめる「ソーシャルウェルネスクラブ」が注目を集めている。サウナやプール、ラウンジなどを備え、利用者同士が自然につながれる空間を提供する。背景にあるのは、若年層を中心に広がる孤独感やデジタル疲れ、飲酒離れだ。従来のジムやスパとは異なり、健康づくりを通じた交流を重視する新業態。米国の先進施設から、人々が求める新たな社交の形を探る。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "渠道新物种",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "声優の声でトレーニング オタク向けジムが継続率7割を保てる理由",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01399/00006/?n_cid=nbpnxr_rss",
+      "summary": "「推しに恥じない体をつくりたい」「地方イベント参加など、推し活をする体力が欲しい」……。“オタク”のトレーニング需要の高さに着目したオタク向けパーソナルジム「CLALABO」が盛況だ。トレーナーも全員オタクで、推しのグッズを使った運動や声優とのコラボなど、オタク心理を捉えた仕掛けが満載だ。1年以上継続する会員は約7割だという異色のジムが支持される理由を探った。",
+      "published_at": "2026-12-24T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "コラボ",
+      "categories": [
+        {
+          "name": "联名营销",
+          "icon": "🤝",
+          "color": "#c2410c",
+          "score": 1
+        }
+      ],
+      "primary_category": "联名营销",
+      "scraped_at": "2026-12-24T00:06:09+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "冷凍食品トレンド予測2027",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWEtpNEJGTWlZT09hWlpGdml3ZnVERTR3UFFSektZMHR5dDNvQ0JNMXdRM2I2T3lza0R6WTVjUGJfYUxOMldmS2QzVGpYOTBUZW5JUzVjOGRpeEhYQ20xbDR1UnRVLUwwZHV4WFJKTXdRYlNrekgxTEMtT0JVRS1KRG1WXzZ2cVk?oc=5",
+      "summary": "冷凍食品トレンド予測2027&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-23T02:29:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T00:06:07+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -513,6 +717,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-21T14:34:28+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "飲料に学ぶ商品企画の“新髄”",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TVHpZWjRUSUpsOFRKajNvUWpURUdWbGkwTEx0V040WUZpX2ZxQUg1d1NZdElGWUdwa0tfa3N3ZXV1ZkJjcDRXcXQ4a0VXWkdyNURfd05BbGtrUkRfeGc?oc=5",
+      "summary": "飲料に学ぶ商品企画の“新髄”&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T21:02:13Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T00:06:07+08:00"
     },
     {
       "site_name": "日経新聞",
@@ -4211,50 +4437,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-23T16:23:17+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "食品・飲料（427ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12NEd6dnAwbU03WWRZemtucjU2X2tEMVduZ2h4cGJ0NWoyTTR1RThKWFZJVEo4SU5BU2ZscTA0MTFDeHY1UENXc2RpVGNfQnVrWDRaMWVpNjlld2ZSYll5S19QVWNBYms?oc=5",
-      "summary": "食品・飲料（427ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-21T01:26:33Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-22T15:36:23+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "飲料に学ぶ商品企画の“新髄”",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TVHpZWjRUSUpsOFRKajNvUWpURUdWbGkwTEx0V040WUZpX2ZxQUg1d1NZdElGWUdwa0tfa3N3ZXV1ZkJjcDRXcXQ4a0VXWkdyNURfd05BbGtrUkRfeGc?oc=5",
-      "summary": "飲料に学ぶ商品企画の“新髄”&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-19T12:08:03Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-22T15:36:23+08:00"
     },
     {
       "site_name": "日経新聞",
