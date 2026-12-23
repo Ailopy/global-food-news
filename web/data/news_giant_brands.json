@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-22T22:44:57",
+  "last_updated": "2026-12-23T14:42:15",
   "retention_days": 7,
-  "total": 915,
+  "total": 917,
   "s_count": 64,
   "a_count": 8,
-  "b_count": 843,
+  "b_count": 845,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -39,12 +39,12 @@
       "brand": "Kirin",
       "brand_cn": "麒麟",
       "region": "日本",
-      "title": "「人生を共に生きるウイスキー」が「TMIP Innovation Award 2026」で最優秀賞およびオーディエンス賞を受賞",
-      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1222_01.pdf",
-      "published_at": "2026-12-22T00:00:05",
+      "title": "メルシャン売り上げNo.1「メルシャン 酸化防止剤無添加ワイン」2026年12月下旬より台湾へ、ブランド初の海外輸出",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1221_01.html",
+      "published_at": "2026-12-23T02:00:05",
       "summary": "",
-      "level": "S",
-      "level_reason": "新技术"
+      "level": "B",
+      "level_reason": "企业动态"
     },
     {
       "brand": "Asahi",
@@ -52,10 +52,32 @@
       "region": "日本",
       "title": "Asahi Group Philosophy（グループ理念）",
       "url": "https://www.asahigroup-holdings.com/company/philosophy/",
-      "published_at": "2026-12-22T00:00:00",
-      "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
+      "published_at": "2026-12-23T00:00:00",
+      "summary": "Diageo社の東アフリカ事業の株式取得日程に関するお知らせ",
       "level": "B",
       "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "CJ제일제당, ‘CJ더마켓’ AI 적극 확대해 플랫폼 본격 고도화… 더 편리하고 안정적인 장보기 환경 구현2026.12.23",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1870",
+      "published_at": "2026-12-23T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "「人生を共に生きるウイスキー」が「TMIP Innovation Award 2026」で最優秀賞およびオーディエンス賞を受賞",
+      "url": "https://www.kirinholdings.com/jp/newsroom/release/2026/1222_01.pdf",
+      "published_at": "2026-12-22T00:00:05",
+      "summary": "",
+      "level": "S",
+      "level_reason": "新技术"
     },
     {
       "brand": "Nissin",
