@@ -1,9 +1,9 @@
 {
-  "total": 192,
+  "total": 195,
   "s_plus_count": 27,
   "sites": [
-    "日経xTrend",
     "日経新聞",
+    "日経xTrend",
     "朝日グループYouTube"
   ],
   "regions": [
@@ -11,7 +11,7 @@
   ],
   "category_stats": {
     "品牌故事": 12,
-    "其他": 94,
+    "其他": 97,
     "营销创新": 20,
     "新产品": 40,
     "渠道新物种": 6,
@@ -19,8 +19,8 @@
     "新包装": 9,
     "并购融资": 2
   },
-  "last_updated": "2026-12-24 00:06",
-  "last_updated_iso": "2026-12-24T00:06:23.424765+08:00",
+  "last_updated": "2026-12-24 14:53",
+  "last_updated_iso": "2026-12-24T14:53:42.755831+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -811,6 +811,50 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
+      "title": "食品・飲料（249ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50SldVSXQtbkZIc2xGMV9IYks3NzdJZkJnLXBQY0hZaFBiYXQ3alpzLUJLelBtWXB0VjN2d0V2dFhEWjlBaURzOVh3SHJubVVNM1ZyYjM4NnR0MUs1U2FtOTdVY3luYk0?oc=5",
+      "summary": "食品・飲料（249ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T09:16:04Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T14:53:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品・飲料（70ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PdjhDTFQ4R18yS2xyaVVaZFdSWTQzd2FIRHg0aHh4dFU1SlY1YmpnSTV0Ry1aMS1VNDBlNTNhcHROSzlSS0tGTEo5clBMMlhVdFBNSE5FUDUyM1FRLUhZWkFxY1JwQQ?oc=5",
+      "summary": "食品・飲料（70ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-20T07:10:08Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T14:53:26+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
       "title": "角ハイボール〈夕どき〉",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZWxpcWtHdk1OUUlZSzdwRUlNdGRkU05iT05IaWRyU3FJcHNKZUdwNXNNYTFsOUhnNHVIS3pXVTgzYXhvTi1xVzlWRDJWMVpSLVNWS0htZnkwb0ZReGtNZWN0NUhtYjBIRklHNzAtdi1tQWxUOEhwM1BEd2dUc0NUSmdQdjVkRklzSlE?oc=5",
       "summary": "角ハイボール〈夕どき〉&nbsp;&nbsp;日経クロストレンド",
@@ -849,6 +893,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-22T02:22:39+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "食品・飲料（213ページ目）",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBxMWFSWXFsdk53TjZYMXN6QndOQmtSS2dxZ3Bma0xRYjdaZXNnTFY4ZW9pczdUNDNkQ1djaFhFWGRXeGhNOUxQV1FrTkpIT3B3QmZiVkktTHRGdVFzUGZjSGhwRG9Gb0k?oc=5",
+      "summary": "食品・飲料（213ページ目）&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-18T22:14:20Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-24T14:53:26+08:00"
     },
     {
       "site_name": "日経xTrend",
