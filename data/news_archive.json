@@ -1,7 +1,91 @@
 {
-  "last_updated": "2026-12-23T21:20:35.860700+08:00",
-  "total": 16937,
+  "last_updated": "2026-12-24T10:02:08.625868+08:00",
+  "total": 16944,
   "articles": [
+    {
+      "id": "a6b6f862b736a50b",
+      "title": "からやま、特選醤油からあげ×牛すきやきの定食発売　鉄板で提供、生卵にくぐらせて味わう",
+      "summary": "からあげ定食専門店「からやま」は12月28日から、期間限定メニュー「特選醤油からあげの牛すきやき定食」（税込1,199円）を販売する。甘辛い割り下が染み込んだ特選醤油からあげと牛肉を、生卵にくぐらせて味わう一品。食材がな...",
+      "url": "https://www.ssnp.co.jp/foodservice/718213/",
+      "published_at": "2026-12-24T09:53:45+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "ff073984b6223d48",
+      "title": "Dried fish recalled because of botulism risk",
+      "summary": "Z2K Inc. of Saint Albans, NY, is recalling its 11-pound packages of “FRESH DRY FISH CALBASU-CALBASU/FISH DRY GHOINNYA” because the product was found to be uneviscerated. The recalled fish was…",
+      "url": "https://www.foodsafetynews.com/2026/12/dried-fish-recalled-because-of-botulism-risk-2/",
+      "published_at": "2026-12-24T09:52:39+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "f811e81ee37063a3",
+      "title": "【1週間限定】松屋、肉や具材2倍の「MEGA」メニュー3種発売　チーズ牛めしや創業ビーフカレギュウも「年越しMEGA祭」",
+      "summary": "牛丼チェーン「松屋」は12月29日午前10時から2027年1月5日午前10時まで、期間限定企画「年越しMEGA祭」を開催する。人気メニュー3品をMEGAサイズに増量して販売する。 ラインアップは「MEGAチーズ牛めし」（...",
+      "url": "https://www.ssnp.co.jp/foodservice/718196/",
+      "published_at": "2026-12-24T09:27:42+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "dcd5c7f0658b2c67",
+      "title": "【かるなぁ余語専務に聞く】単なる代替品ではなく、新しい食の選択肢として提案",
+      "summary": "豆腐や湯葉を使用した「うなぎの蒲焼き風」発売、おせちセットに植物性かまぼこ創業36年目を迎えたかるなぁ(名古屋市天白区)は、ヴィーガン･ベジタリアン向け食材を展開している。オンラインショップのほか、名古屋市と石川県小松市...",
+      "url": "https://www.ssnp.co.jp/soy/718190/",
+      "published_at": "2026-12-24T08:59:49+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "cd24ebc7eb8a68a5",
+      "title": "【メリーチョコレート お年賀 2027】干支「未」スリーブの「ファンシーチョコレート(お年賀)」など2品を12月26日発売",
+      "summary": "メリーチョコレートカムパニーは、2026年12月26日から全国の百貨店･量販店(一部店舗除く)で、「ファンシーチョコレート(お年賀)」と「ニャンてハッピー」を販売する。公式オンラインショップでは先行販売中。 【メリーチョ...",
+      "url": "https://www.ssnp.co.jp/snack/718176/",
+      "published_at": "2026-12-24T07:21:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "3fb381540e9551cf",
+      "title": "How Home-Based Restaurants Are Lowering Barriers to Entry",
+      "summary": "Microenterprise home kitchen operations (MEHKOs) are giving aspiring food entrepreneurs a lower-cost path into foodservice. California’s growing home-based restaurant sector offers opportunities for…",
+      "url": "https://foodinstitute.com/focus/how-home-based-restaurants-are-lowering-barriers-to-entry/?utm_source=rss&utm_medium=rss&utm_campaign=how-home-based-restaurants-are-lowering-barriers-to-entry",
+      "published_at": "2026-12-23T23:00:37+08:00",
+      "source": "The Food Institute",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "e707e2afb96e7cfb",
+      "title": "How Nestlé built a consumer data hub by itself to fix fragmentation",
+      "summary": "The CPG giant created marketing data architecture that is in-house and privacy-safe, says Mathieu Ovaert, Nestlé’s chief digital officer in Europe.",
+      "url": "https://www.fooddive.com/news/how-nestle-built-a-consumer-data-hub-by-itself-to-fix-fragmentation/886555/",
+      "published_at": "2026-12-23T22:41:00+08:00",
+      "source": "Food Dive",
+      "region": "北美",
+      "category": "综合",
+      "level": "A+",
+      "language": "en"
+    },
     {
       "id": "17d598c825f93fc0",
       "title": "EU monacolin ban puts cholesterol supplements under scrutiny",
