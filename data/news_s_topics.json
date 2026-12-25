@@ -1,9 +1,9 @@
 {
-  "total": 201,
+  "total": 199,
   "s_plus_count": 28,
   "sites": [
-    "日経新聞",
     "朝日グループYouTube",
+    "日経新聞",
     "日経xTrend"
   ],
   "regions": [
@@ -11,16 +11,16 @@
   ],
   "category_stats": {
     "品牌故事": 13,
-    "其他": 102,
+    "其他": 101,
     "新产品": 40,
-    "营销创新": 20,
+    "营销创新": 19,
     "渠道新物种": 6,
     "联名营销": 9,
     "新包装": 9,
     "并购融资": 2
   },
-  "last_updated": "2026-12-25 15:10",
-  "last_updated_iso": "2026-12-25T15:10:51.529424+08:00",
+  "last_updated": "2026-12-26 00:05",
+  "last_updated_iso": "2026-12-26T00:05:37.689347+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4603,50 +4603,6 @@
       ],
       "primary_category": "营销创新",
       "scraped_at": "2026-11-25T03:47:52+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "1位は「日本上陸の『TikTok Shop』に厳しい現実 日清でも売り上げわずか103万円」 ちょうど1年前振り返りランキング",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1UVktWTBmZjBQTzM3TVVSTVdlZVJzX2NDRlhiR2FfclNnTDA3UWFuOEM0cGozYUZ4S2Q3Nmgtc1B3bl9Ma3JMMnlKdzlkcVhncjhZLUt1aFFfZGI1NjJQdnNwN3l5dw?oc=5",
-      "summary": "1位は「日本上陸の『TikTok Shop』に厳しい現実 日清でも売り上げわずか103万円」 ちょうど1年前振り返りランキング&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-23T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        }
-      ],
-      "primary_category": "营销创新",
-      "scraped_at": "2026-11-24T18:31:48+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "ニッカ フロンティア ハイボール",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBnZWQ3Z1VWaXUycXJrVGJlN21xWWduQzRjNTJyamNYcm1zUVMwdHVkTnFrWVBqSXJXMWNlaU5QOU5JYzdUQ0tEWnNHcmVFend6b0tkUHRkOXVTWU83TjY1cmdGZDI?oc=5",
-      "summary": "ニッカ フロンティア ハイボール&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-23T07:51:30Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-24T18:31:48+08:00"
     },
     {
       "site_name": "日経新聞",
