@@ -1,26 +1,26 @@
 {
-  "total": 202,
-  "s_plus_count": 30,
+  "total": 201,
+  "s_plus_count": 28,
   "sites": [
-    "日経xTrend",
+    "日経新聞",
     "朝日グループYouTube",
-    "日経新聞"
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
     "品牌故事": 13,
-    "其他": 101,
-    "新产品": 41,
-    "营销创新": 21,
+    "其他": 102,
+    "新产品": 40,
+    "营销创新": 20,
     "渠道新物种": 6,
     "联名营销": 9,
     "新包装": 9,
     "并购融资": 2
   },
-  "last_updated": "2026-12-25 00:00",
-  "last_updated_iso": "2026-12-25T00:00:18.214940+08:00",
+  "last_updated": "2026-12-25 15:10",
+  "last_updated_iso": "2026-12-25T15:10:51.529424+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -215,6 +215,50 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-25T00:00:02+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "カインズはクッション増産、アサヒは試験販売 商品開発新潮流",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3QkJycmVadkRpVEZmbkFqODg5ZVY5MjA4LVpYZ05KMWlUdTBGUVlRLXVBWXFzS29kNkM0bEhmbTBKN1NIWWU0MzhtYXhlVmlLRHA0SGdfN1M2bjJjZmtHRFd3YlBlQQ?oc=5",
+      "summary": "カインズはクッション増産、アサヒは試験販売 商品開発新潮流&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-24T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-25T15:10:35+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "1位は「『認知9割』サッポロ黒ラベルの限界 元日清マーケターが戦略を大改革」【EC】お薦め記事10選",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5IMHN3d2oxMkU2RlEydVdDWEd4T1hBRlYzVUhBakZpc2FpZ251VTdfZEw1OUVYYUtVUThJc2Z6eGhhSUFYU0NwdTBmSUNSNlFrbjZsMXB4Yy1XdVU2eHBCN291bVBTZw?oc=5",
+      "summary": "1位は「『認知9割』サッポロ黒ラベルの限界 元日清マーケターが戦略を大改革」【EC】お薦め記事10選&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-24T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-25T15:10:35+08:00"
     },
     {
       "site_name": "日経新聞",
@@ -425,6 +469,28 @@
       "site_name_en": "Nikkei News",
       "region": "日本",
       "positioning": "新品&产业",
+      "title": "日本経済新聞【26年12月24日】の広告掲載記事を厳選紹介 初割キャンペーン開始！プレミアムプランがお得",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qN2NINUJlU1cwM1FIWEx1SkpJazZRN2lpY2dQRHBPZmJYM1NLV2xyaXFOVmtPc1VmMVJFMlBRTU5wd3U2Y010WHFJNlp6NlRTOHMzRVBnZ1Nwdw?oc=5",
+      "summary": "日本経済新聞【26年12月24日】の広告掲載記事を厳選紹介 初割キャンペーン開始！プレミアムプランがお得&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-23T15:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "营销创新",
+          "icon": "🎯",
+          "color": "#9333ea",
+          "score": 2
+        }
+      ],
+      "primary_category": "营销创新",
+      "scraped_at": "2026-12-25T15:10:35+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
       "title": "冷凍食品トレンド予測2027",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWEtpNEJGTWlZT09hWlpGdml3ZnVERTR3UFFSektZMHR5dDNvQ0JNMXdRM2I2T3lza0R6WTVjUGJfYUxOMldmS2QzVGpYOTBUZW5JUzVjOGRpeEhYQ20xbDR1UnRVLUwwZHV4WFJKTXdRYlNrekgxTEMtT0JVRS1KRG1WXzZ2cVk?oc=5",
       "summary": "冷凍食品トレンド予測2027&nbsp;&nbsp;日経クロストレンド",
@@ -441,6 +507,28 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-24T00:06:07+08:00"
+    },
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "冷凍食品トレンド予測2027",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5pOXNBbDRBTmxucGwwN2VkdHNoVWdLaU9NTFNNYmpXN1dBcXB1QS1IT2RZYkJuNWREMGlsbkVJc2hhY013WFFnNmp3MWNFVnlvQTNJbGxGNFFfZ0pzX0E?oc=5",
+      "summary": "冷凍食品トレンド予測2027&nbsp;&nbsp;日経クロストレンド",
+      "published_at": "2026-12-23T02:29:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-25T15:10:35+08:00"
     },
     {
       "site_name": "日経xTrend",
@@ -4515,116 +4603,6 @@
       ],
       "primary_category": "营销创新",
       "scraped_at": "2026-11-25T03:47:52+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "通話・SMS・カメラなど特化「INFOBAR ZERO」発売 未来消費カレンダー",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00480/00256/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンド「未来消費カレンダー」は、将来話題となりそうな新製品、新施設、商戦・イベントなどの予定を一覧できるサービスだ。新着情報を毎週更新している。2026年12月25日「通話・SMS・カメラなどに特化した携帯電話『INFOBAR ZERO』発売」発売ほか19件の情報を追加した。",
-      "published_at": "2026-11-24T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "話題",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 2
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-24T04:42:09+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "AIを駆使したサイバー攻撃が急増 防御側が利点に変える対処法",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00079/00376/?n_cid=nbpnxr_rss",
-      "summary": "サイバーセキュリティー大手である米CrowdStrikeの対敵対者オペレーション責任者や他のサイバーセキュリティー専門家が、サイバー攻撃急増によるパニックが引き起こす企業の問題や、AIセキュリティー脅威論によって利益を得る人が誰なのか、さらに騒動に秘められた潜在的な利点について説明する。",
-      "published_at": "2026-11-24T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-24T04:42:09+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "三角チョコパイ5連覇、レディー・ガガのCMでファミマのバイト応募20％増",
-      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03004/?n_cid=nbpnxr_rss",
-      "summary": "2026年10月度のCM好感度ランキングは、日本マクドナルド「三角チョコパイ」が5年連続首位に。40代以上の女性を中心に支持を広げるのはP＆G「アリエール」。さらに木村拓哉出演の「ギャツビー」やレディー・ガガ起用のファミリーマート求人CMなど、話題性の高いCMも注目を集めた。",
-      "published_at": "2026-11-24T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "話題",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-24T04:42:09+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "1位は「日本上陸の『TikTok Shop』に厳しい現実 日清でも売り上げわずか103万円」 ちょうど1年前振り返りランキング",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00140/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年11月23日～12月20日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
-      "published_at": "2026-11-24T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        }
-      ],
-      "primary_category": "营销创新",
-      "scraped_at": "2026-11-24T04:42:09+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "TikTok Shop日本上陸の誤算 日清でも売上103万円の現実",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQ20xbjQ3WGZqUzAtMzNOek13MHNOQTNlYW1nVDd1N1pxeE9LWkQ5ekhGT1NKcUpmVFJoMzRVWWpYVWg1N0xoYk5NWWV1N0FZSG9RTzBhY2JjdkJtTmM1MVNyMlJaQ29IaE9ETHlBSktlTU95NVo5bDkzS3ZmM0pZZGduajRQcHRkZjd4bjVwNUs1d01GTUg4?oc=5",
-      "summary": "TikTok Shop日本上陸の誤算 日清でも売上103万円の現実&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-23T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        }
-      ],
-      "primary_category": "营销创新",
-      "scraped_at": "2026-11-24T04:42:06+08:00"
     },
     {
       "site_name": "日経新聞",
