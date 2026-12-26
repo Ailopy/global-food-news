@@ -1,5 +1,5 @@
 {
-  "total": 196,
+  "total": 195,
   "s_plus_count": 27,
   "sites": [
     "日経xTrend",
@@ -10,7 +10,7 @@
     "日本"
   ],
   "category_stats": {
-    "品牌故事": 12,
+    "品牌故事": 11,
     "其他": 101,
     "新产品": 40,
     "营销创新": 18,
@@ -19,8 +19,8 @@
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2026-12-26 14:51",
-  "last_updated_iso": "2026-12-26T14:51:38.588878+08:00",
+  "last_updated": "2026-12-26 23:24",
+  "last_updated_iso": "2026-12-26T23:24:51.178365+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4506,31 +4506,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-26T02:53:32+08:00"
-    },
-    {
-      "site_name": "朝日グループYouTube",
-      "site_name_en": "Asahi Group YouTube",
-      "region": "日本",
-      "positioning": "产品广告&视频",
-      "title": "1800テキーラ 「グアチモントン」篇",
-      "url": "https://www.youtube.com/watch?v=UH3cgnshdLU",
-      "summary": "「1800 グアチモントン」は、世界遺産「ロス・グアチモントネス」が立つ豊かな赤土の畑で育まれたブルーアガベを100％使用したプレミアムテキーラです。アメリカンオーク樽で12カ月以上熟成した後、さらにオレンジテキーラリキュールの樽で熟成させています。 ▼「1800テキーラ」ブランドサイト https://www.asahibeer.co.jp/brand/1800tequila/",
-      "published_at": "2026-11-25T01:00:05Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "品牌故事",
-      "scraped_at": "2026-11-25T17:21:10+08:00",
-      "is_video": true,
-      "video_thumbnail": "https://i2.ytimg.com/vi/UH3cgnshdLU/hqdefault.jpg",
-      "channel_name": "朝日グループYouTube"
     },
     {
       "site_name": "日経新聞",
