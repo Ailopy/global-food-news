@@ -1,15 +1,266 @@
 {
-  "last_updated": "2026-12-25T21:19:00.879299+08:00",
+  "last_updated": "2026-12-26T09:54:42.094657+08:00",
   "retention_hours": 24,
-  "total": 51,
+  "total": 71,
   "sources": [
     "Food Safety News",
     "Mognavi",
-    "The Food Institute",
     "食品新聞",
     "食品産業新聞社"
   ],
   "articles": [
+    {
+      "id": "88ceed5551f81862",
+      "title": "今週新発売のシンプルな食べものまとめ！『チョコオールドファッションドーナツ』、『かけさぬきうどん』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！シンプルの新商品情報をお届けします。今週新発売の#シンプルセブン-イレブン チョコオールドファッションドーナツケーキドーナツ生…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122602/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-26T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "3510a4e01a70a8f1",
+      "title": "【2026年12月第4週】菓子パンランキング1位はヤマザキ 生ドーナツ 芋あん＆芋ホイップ！冬の新商品・急上昇まとめ",
+      "summary": "年の瀬が近づく12月第4週の菓子パンランキングは、ふんわりクリームもしっとりあんも勢ぞろいの顔ぶれになりました。寒い季節にぴったりの甘いパンたちが、今週もずら…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32485/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-26T09:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "c2d3d045f31de972",
+      "title": "クラブハリエ「バレンタインコレクション 2027」新作ホワイトチョコのショコラバームやコラボ商品も登場",
+      "summary": "クラブハリエは、2027年1月4日から2月14日までの間、「クラブハリエ バレンタインコレクション 2027」を開催する。 【画像一覧はこちら】 〈「クラブハリエ バレンタインコレクション 2027」ラインアップ〉 ◆「...",
+      "url": "https://www.ssnp.co.jp/snack/715177/",
+      "published_at": "2026-12-26T08:21:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "4ee376ee2617fefd",
+      "title": "もち吉「2027年福袋」12月28日予約開始　約4.73kgの米菓入り1万円福袋や保冷バッグ付きも",
+      "summary": "米菓メーカーのもち吉は12月28日午後9時から、「2027年福袋」2種類のオンライン予約受付を開始する。もち吉ネット本店で販売し、「三千五百円福袋」は2027年1月3日から全国の直営店舗でも取り扱う（一部店舗を除く）。 ...",
+      "url": "https://www.ssnp.co.jp/snack/718039/",
+      "published_at": "2026-12-26T08:13:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "b62658e8cebf95cc",
+      "title": "芹香斗亜さん命名の「ホッピー」オリジナルカクテルなどに出会える　セルフプロデュースの「EN」にホッピービバレッジが協賛",
+      "summary": "元宝塚歌劇団宙組トップスターの芹香斗亜さんが「I am Berry Hoppy!」と命名した「ホッピー」オリジナルカクテルや芹香斗亜さんオリジナルラベルの「HPY ホップウォーター」（以下、ホップウォーター）が12月2 […] ソース",
+      "url": "https://shokuhin.net/162514/2026/12/26/inryou/inryou-inryou/",
+      "published_at": "2026-12-26T07:36:28+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "4b25d73c54b33a15",
+      "title": "カルビー、熱狂的なファンづくりを推進　新たに開発した独自指標でファンの愛着度を可視化してコンテンツに磨き",
+      "summary": "カルビーは、新たに開発した独自指標「カルビーエンゲージメントスコア（CES）」でファンのカルビーへの愛着度を可視化してコンテンツに磨きをかけ熱狂的なファンづくりを推進していく。 企業価値向上と中長期的な売上拡大が目的 […] ソース",
+      "url": "https://shokuhin.net/162510/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T07:09:49+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "7ce74713c8f92fba",
+      "title": "味の素AGFが地域密着活動を拡大　群馬クレインサンダーズ鶴巻啓太選手とバスケ・チア体験",
+      "summary": "味の素AGFとプロバスケットボールBリーグBプレミアの群馬クレインサンダーズは、群馬県での地域密着活動を両者の拠点である太田市にとどまらず高崎市へと拡大した。 味の素AGF生産関係会社であるAGF関東と、群馬クレイン […] ソース",
+      "url": "https://shokuhin.net/162499/2026/12/26/inryou/inryou-inryou/%e5%97%9c%e5%a5%bd%e9%a3%b2%e6%96%99/",
+      "published_at": "2026-12-26T07:04:59+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "f719bdf98c945619",
+      "title": "店頭をひなまつりから春の新生活まで彩る桜の和菓子や珍味売場に向けた菓子アプローチの惣菜など　JCCが新提案",
+      "summary": "菓子専業の開発企業で菓子の全国卸販売を手掛けるジェーシーシー（JCC）は、菓子売場の盛り上げを図るべく、多彩な新商品を取りそろえる。 ひなまつりから入学式や入社式といった春の新生活まで店頭を彩る新提案としては桜の和菓 […] ソース",
+      "url": "https://shokuhin.net/162493/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T06:51:44+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "b0bfbe69d5214fc9",
+      "title": "博水社「ハイサワー」史上最も糖度高く甘酸っぱい新商品がヒット　デザートカクテルに着目し固定観念取り払い食中飲料として提案",
+      "summary": "「ハイサワー」発売40周年を記念して2020年に発売開始されたピンクの液色の「スンチー杏仁檸檬（あんにんれもん）」（以下、スンチー）がヒットし好調に推移している。 9月14日、取材に応じた博水社の田中秀子社長は「『ス […] ソース",
+      "url": "https://shokuhin.net/162489/2026/12/26/inryou/inryou-inryou/",
+      "published_at": "2026-12-26T06:44:43+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "47842fbcb38b0c93",
+      "title": "味名はあえて非公開の「キットカット 謎味」 ツルハ・ウエルシア経営統合1年目を祝福　「何味だと思う？」と会話が弾む",
+      "summary": "ネスレ日本は10月1日から「キットカット 謎味」を一部販路で期間限定発売している。 同商品は、チョコレートカテゴリーの需要活性化に向け、ツルハグループ・ウエルシアグループ限定フレーバーとして開発された。加えて、12月 […] ソース",
+      "url": "https://shokuhin.net/162486/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T06:36:50+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "8e8688dde58837cf",
+      "title": "キーコーヒー、大型プロモーションで山田涼介さん起用　「JET BREW」のCMに手応え",
+      "summary": "キーコーヒーは、「KEY DOORS＋（キードアーズプラス） JET BREW」（以下、JET BREW）のプロモーションを強化している。 同商品は、コーヒーバッグをお湯に浸して上下に振るだけで抽出可能な簡易抽出型の […] ソース",
+      "url": "https://shokuhin.net/162480/2026/12/26/inryou/inryou-inryou/%e5%97%9c%e5%a5%bd%e9%a3%b2%e6%96%99/",
+      "published_at": "2026-12-26T06:31:53+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "567a8ec37d7b353a",
+      "title": "ネスレ日本、会社員から経営層になる上で物凄く重要というスイス本社での経験　島川基社長CEOが語る",
+      "summary": "岩手県一関市出身のネスレ日本・島川基社長CEO（47）は2020年2月、ネスレS.A. ゾーンAOA アシスタントリージョナルマネジャーに就きスイスへ渡る。ネスレS.A.スイス本社での約2年間にわたる経験が今の島川社長 […] ソース",
+      "url": "https://shokuhin.net/162476/2026/12/26/inryou/inryou-inryou/%e5%97%9c%e5%a5%bd%e9%a3%b2%e6%96%99/",
+      "published_at": "2026-12-26T06:20:38+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "faca42d740b5ddbd",
+      "title": "栗山米菓 、「瀬戸しお」から麻辣味　通常品の約2倍のえびを使用",
+      "summary": "栗山米菓は11月30日、米菓ブランド「瀬戸しお」から麻辣味の「瀬戸しお 麻辣味」を全国のコンビニで先行発売する。 同商品は、通常品の約2倍のえびを生地に練り込んだ贅沢仕立ての「瀬戸しお」に麻辣ならではのピリッとした辛 […] ソース",
+      "url": "https://shokuhin.net/162472/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T06:16:37+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "81418a9fb1f2cded",
+      "title": "「明治ミルクチョコレート100周年展」に100年の歩みやこだわりなどの情報満載　エンタメ･レア商品･人気漫画家の表現も用意",
+      "summary": "明治は「明治ミルクチョコレート100周年展」を12月23日から30日までの8日間、東京国際フォーラム（東京都千代田区）で開催して、9月13日に発売100周年を迎えた「明治ミルクチョコレート」の魅力を力強く発信する。 […] ソース",
+      "url": "https://shokuhin.net/162461/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T06:10:38+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "fe46034f3a40616a",
+      "title": "今週新発売のローソンパンまとめ！『欧風カレーパン』、『香ばしいミルクフランス』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！ローソンパンの新商品情報をお届けします。今週新発売の#ローソンパンローソン 欧風カレーパン玉ねぎとフォンドボーのコクを味わえる…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122601/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-26T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "33a76d8c78405f2a",
+      "title": "キリンビバレッジ、単に数量を追うのではなく事業構造の変革を推進　2026年の成果と課題を井上一弘社長が語る",
+      "summary": "キリンビバレッジは、飲料ビジネスにおいて単に販売数量を追うのではなく事業構造の変革を推進している。 年初に、価格競争と決別し強みとする商品開発力に磨きをかけて付加価値と健康に特化した総合飲料メーカーへの転換を加速させ […] ソース",
+      "url": "https://shokuhin.net/162457/2026/12/26/inryou/inryou-inryou/",
+      "published_at": "2026-12-26T05:58:22+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "77b690673c39ce51",
+      "title": "ギンビスの祖業はカステラ　今も受け継がれる職人気質　「品質こそ販売の生命線」",
+      "summary": "ギンビス・宮本周治社長の座右の銘は「いつも心に太陽を」。7月21日、取材に応じた宮本社長は「変化する状況下において、あらゆる経営課題を常に前向きに考える」と述べ、前向きに挑み続けるギンビスの今とこれからの夢を明らかにし […] ソース",
+      "url": "https://shokuhin.net/162452/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T05:52:05+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "62d2ddca5fedad8f",
+      "title": "でん六、3種のナッツをチョコレートでコーティングした「ロカボナッツチョコ」拡充　7袋入りと14袋入りを展開",
+      "summary": "でん六は、「ロカボナッツシリーズ」のチョコレート菓子「ロカボナッツチョコ」を拡充した。従来の11袋入り(145g)を改め、現在、7袋入り（105g）と14袋入り(195g)の2品を展開している。 カカオ豆高騰によりチ […] ソース",
+      "url": "https://shokuhin.net/162448/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T05:45:45+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "51d4eb950f787634",
+      "title": "アサヒ飲料に再成長の兆し　サイバー攻撃によるシステム障害から一年　「本当に社員一人一人が頑張った」近藤社長が手応え語る",
+      "summary": "アサヒ飲料に再成長の兆しがみられる。 同社は、昨年9月29日に発生したサイバー攻撃によるシステム障害で5か月間ほどその復旧対応に追われた。今年2月、物流は正常化したものの、秋冬から春夏への棚替えの提案には間に合わず量 […] ソース",
+      "url": "https://shokuhin.net/162444/2026/12/26/inryou/inryou-inryou/",
+      "published_at": "2026-12-26T05:42:18+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "bada5f95460f9670",
+      "title": "カバヤ食品、23日に出荷を再開　不正アクセスによるシステム障害発生から7日目で",
+      "summary": "カバヤ食品は、不正アクセスによるシステム障害が発生した12月17日から7日目の23日、オンラインでの受注と24日納品分の製品出荷を再開した。 対象エリアは、中部（愛知県・岐阜県・三重県）と北陸（富山県・石川県・福井県 […] ソース",
+      "url": "https://shokuhin.net/162440/2026/12/26/kakou/kashi/",
+      "published_at": "2026-12-26T05:31:53+08:00",
+      "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "1e6848d28f8b24c3",
+      "title": "今週新発売のそぼろまとめ！『だしおにぎり　鶏玉そぼろ』、『鶏そぼろおむすび』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！そぼろの新商品情報をお届けします。今週新発売の#そぼろニューデイズ ニュータス だしおにぎり 鶏玉そぼろ地鶏昆布の白だしで炊い…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122508/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
     {
       "id": "1aa66c17a40bd575",
       "title": "今週新発売のそぼろまとめ！『だしおにぎり　鶏玉そぼろ』、『鶏そぼろおむすび』など♪",
@@ -41,6 +292,18 @@
       "url": "https://shokuhin.net/162381/2026/12/25/kakou/kawaki/",
       "published_at": "2026-12-25T15:04:51+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "33eedeecd63ba7ff",
+      "title": "今週新発売のもち麦まとめ！『もちもちもち麦！しそ香るたらこおにぎり』、『銀鮭焼ほぐしごはん　もち麦』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！もち麦の新商品情報をお届けします。今週新発売の#もち麦ニューデイズ ニュータス もちもちもち麦！しそ香るたらこおにぎり白米とも…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122507/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T15:01:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -128,6 +391,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "5a44c1c135b3a711",
+      "title": "今週新発売のサーモンまとめ！『具だくさん！明太子と漬けサーモン』、『サーモントラウトのバジルポテトサラダ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！サーモンの新商品情報をお届けします。今週新発売の#サーモンファミリーマート 具だくさん！明太子と漬けサーモン醤油タレや鮭だしで…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122506/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -239,11 +514,35 @@
       "language": "ja"
     },
     {
+      "id": "23e8d71fae99d638",
+      "title": "【2026年12月第4週】コンビニドーナツランキング1位はセブンのきなこ！新商品＆急上昇まとめ",
+      "summary": "年の瀬もいよいよ押し迫る2026年12月第4週、コンビニドーナツのランキングをお届けします。定番のオールドファッションからもちもち系まで、今週もおいしそうな顔…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32456/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T13:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "e58bbe4f70f3393e",
       "title": "【2026年12月第4週】コンビニドーナツランキング1位はセブンのきなこ！新商品＆急上昇まとめ",
       "summary": "年の瀬もいよいよ押し迫る2026年12月第4週、コンビニドーナツのランキングをお届けします。定番のオールドファッションからもちもち系まで、今週もおいしそうな顔…",
       "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32456/?utm_source=rss&utm_medium=mognavinews_20261225",
       "published_at": "2026-12-25T13:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "54b8d27f01bc429e",
+      "title": "今週新発売の醤油味まとめ！『おおきなおむすび　たらこバター醤油』、『かつお香る　和風醤油焼そば』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！醤油味の新商品情報をお届けします。発売中の#醤油味セブン-イレブン おおきなおむすび たらこバター醤油食べ応えのあるおおきな直…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122505/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T12:46:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -335,6 +634,18 @@
       "language": "ja"
     },
     {
+      "id": "b5ed76ed304d7d71",
+      "title": "【2026年12月第4週】コンビニコーヒーランキング1位はセブンカフェ ホットコーヒー R！ホットティー急上昇まとめ",
+      "summary": "年の瀬もぐっと冷え込む12月第4週、コンビニコーヒーのランキングをお届けします。あったかいホットドリンクから、季節を問わず愛されるアイスまで、今週もさまざまな…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32455/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T12:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "c8461a9861c347a2",
       "title": "【2026年12月第4週】コンビニコーヒーランキング1位はセブンカフェ ホットコーヒー R！ホットティー急上昇まとめ",
       "summary": "年の瀬もぐっと冷え込む12月第4週、コンビニコーヒーのランキングをお届けします。あったかいホットドリンクから、季節を問わず愛されるアイスまで、今週もさまざまな…",
@@ -356,6 +667,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "5686c4b1a797fec6",
+      "title": "今週新発売の甘辛まとめ！『直巻おむすび　梅かつお』、『牛すき焼き鍋うどん入り』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！甘辛の新商品情報をお届けします。今週新発売の#甘辛セブン-イレブン 直巻おむすび 梅かつお甘辛く煮た鰹節と梅を中具にした食べ進…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122504/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -383,6 +706,18 @@
       "language": "ja"
     },
     {
+      "id": "de02643ed0b6f958",
+      "title": "【2026年12月第4週】コンビニドリンク・コンビニカップ飲料ランキング1位はファミマの牛乳！新作チョコドリンクも注目まとめ",
+      "summary": "年の瀬のコンビニドリンクコーナーは、ホッと温まる一杯から気分が上がる甘い一本まで、魅力的なラインナップがずらり。2026年12月第4週のランキングも、毎日の暮…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32454/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "9e49df52c845bcc0",
       "title": "【2026年12月第4週】コンビニドリンク・コンビニカップ飲料ランキング1位はファミマの牛乳！新作チョコドリンクも注目まとめ",
       "summary": "年の瀬のコンビニドリンクコーナーは、ホッと温まる一杯から気分が上がる甘い一本まで、魅力的なラインナップがずらり。2026年12月第4週のランキングも、毎日の暮…",
@@ -404,6 +739,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "88243bd318c33cd3",
+      "title": "今週新発売の麺料理🍜まとめ！『ジャージャー麺』、『東北マジ麺　仙台辛味噌ラーメン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！麺料理の新商品情報をお届けします。今週新発売の#麺料理ファミリーマート ジャージャー麺中華麺に甜面醤のきいた甘めのジャージャー…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122503/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
@@ -491,6 +838,18 @@
       "language": "ja"
     },
     {
+      "id": "29468548c0e6ac00",
+      "title": "【2026年12月第4週】コンビニホットスナックランキング1位は極旨黒豚まん！セブンのキャラ新作中華まんまとめ",
+      "summary": "12月も第4週、クリスマス前後のコンビニホットスナックは見逃せない季節ですね。今週もファミリーマートの人気商品がずらりと並び、寒い日にぴったりの中華まんやチキ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32453/?utm_source=rss&utm_medium=mognavinews_20261226",
+      "published_at": "2026-12-25T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "c235a794dae7979a",
       "title": "【2026年12月第4週】コンビニホットスナックランキング1位は極旨黒豚まん！セブンのキャラ新作中華まんまとめ",
       "summary": "12月も第4週、クリスマス前後のコンビニホットスナックは見逃せない季節ですね。今週もファミリーマートの人気商品がずらりと並び、寒い日にぴったりの中華まんやチキ…",
@@ -501,126 +860,6 @@
       "category": "综合",
       "level": "A",
       "language": "ja"
-    },
-    {
-      "id": "c834a28dea71f9ff",
-      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『トマトの旨みがつまったケチャップオムライス』、『豚焼肉唐辛子マヨネーズ巻』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。今週新発売のコンビニ寿司・コンビニ弁当セブン-イレブン トマトの旨みがつ…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122502/?utm_source=rss&utm_medium=mognavinews_20261225",
-      "published_at": "2026-12-25T09:46:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "3177b6f757ec4efb",
-      "title": "【ミスド福袋2027】今年は店頭販売のみ、12月26日から販売開始",
-      "summary": "ミスタードーナツは毎年恒例の福袋、「ミスド福袋2027」の販売を12月26日から開始する。 11月15日に発生した不正アクセスへの対応として、ミスドネットオーダーは現在サービスの利用を停止しているため、店頭販売のみとなる...",
-      "url": "https://www.ssnp.co.jp/snack/718411/",
-      "published_at": "2026-12-25T09:40:11+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "11e36f8f51b7a667",
-      "title": "【ミスド福袋2027】今年は店頭販売のみ、12月26日から販売開始【明日から】",
-      "summary": "ミスタードーナツは毎年恒例の福袋、「ミスド福袋2027」の販売を12月26日から開始する。 11月15日に発生した不正アクセスへの対応として、ミスドネットオーダーは現在サービスの利用を停止しているため、店頭販売のみとなる...",
-      "url": "https://www.ssnp.co.jp/snack/718411/",
-      "published_at": "2026-12-25T09:40:11+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "e9061f46f3908334",
-      "title": "ペンギンベーカリー「2027年福袋」発売　1500円分クーポンやタンブラー、食パンなど4点入りで2800円",
-      "summary": "約60店舗を展開する北海道発のベーカリーチェーン「ペンギンベーカリー」は、2027年1月2日・3日の2日間、全国の店舗で「ペンギンベーカリー2027福袋」（税込2,800円）を販売する。 福袋には、総額1,500円分のク...",
-      "url": "https://www.ssnp.co.jp/etc/718403/",
-      "published_at": "2026-12-25T09:33:30+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "0131abe625e95c31",
-      "title": "【2026年12月第4週】コンビニスイーツランキング1位はゴディバのロールケーキ！クリスマス新商品まとめ",
-      "summary": "2026年12月第4週のコンビニスイーツランキングは、クリスマス直前らしい華やかな顔ぶれになりました。ゴディバのチョコ系やミルクティー、バスク風チーズケーキま…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32452/?utm_source=rss&utm_medium=mognavinews_20261225",
-      "published_at": "2026-12-25T09:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "dccaccc8aeb10caa",
-      "title": "飲料TODAY",
-      "summary": "・キリン、香りを楽しむフランス流の紅茶文化に注目した「午後の紅茶」の新商品 老舗紅茶ブランド「DAMMANN FRÈRES」とコラボ ・くる病や骨軟化などのリスク要因となるビタミンD欠乏 魚を週2回以上食べて買い物程度の […] ソース",
-      "url": "https://shokuhin.net/162302/2026/12/25/toku-info/",
-      "published_at": "2026-12-25T08:48:33+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "08da0511c7a53089",
-      "title": "飲料・嗜好品回顧特集",
-      "summary": "清涼飲料 夏の天候不順で生産量減 幅広い商品展開で盛り上げ図る ・炭酸飲料が話題化 ・茶系飲料の多様化進む ・過渡期にある自販機ビジネス ◇ ◇ ・紅茶業界十大ニュース 第三次紅茶ブームが深化 夏の長期化でアイステ […] ソース",
-      "url": "https://shokuhin.net/162299/2026/12/25/toku-info/",
-      "published_at": "2026-12-25T08:45:30+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "96267bd4b0dcb412",
-      "title": "今週新発売の塩味まとめ！『たんぱく質が摂れる　鶏むね肉サラダ』、『手巻おにぎり　焼鮭塩すじこ』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！塩味の新商品情報をお届けします。今週新発売の#塩味セブン-イレブン たんぱく質が摂れる 鶏むね肉サラダシャキシャキとした根菜を…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026122501/?utm_source=rss&utm_medium=mognavinews_20261225",
-      "published_at": "2026-12-25T06:01:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "5ba74bb532197f22",
-      "title": "マクドナルド×「鬼滅の刃」　限定バーガー4種など発売、リワード限定フィギュア・ピンズも",
-      "summary": "マクドナルドは2027年1月6日、「鬼滅の刃」とのコラボレーション第2弾として、キャラクターをイメージしたバーガーやドリンクなど全6商品を発売する。販売期間は2月上旬までを予定。一部店舗を除く全国のマクドナルドで取り扱う...",
-      "url": "https://www.ssnp.co.jp/foodservice/718345/",
-      "published_at": "2026-12-25T03:00:00+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "1018764599942a5f",
-      "title": "STORIES OF THE YEAR: New Food Pyramid Sends Shockwaves Through F&B, Pressures Processors",
-      "summary": "Robert F. Kennedy Jr.’s flipped food pyramid champions whole foods and fuller fat proteins, but nutrition experts warn the shift could spike chronic disease risks. The shake-up also raises big…",
-      "url": "https://foodinstitute.com/focus/new-food-pyramid-sends-shockwaves-through-fb-pressures-processors/?utm_source=rss&utm_medium=rss&utm_campaign=new-food-pyramid-sends-shockwaves-through-fb-pressures-processors",
-      "published_at": "2026-12-24T21:37:20+08:00",
-      "source": "The Food Institute",
-      "region": "北美",
-      "category": "综合",
-      "level": "A",
-      "language": "en"
     }
   ]
 }
