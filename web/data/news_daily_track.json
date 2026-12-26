@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26 14:54",
-  "total": 673,
+  "last_updated": "2026-12-26 21:56",
+  "total": 675,
   "s_count": 23,
   "retention_days": 7,
   "markets": {
@@ -21,7 +21,7 @@
       "key": "prtimes",
       "name": "PRTIMES",
       "market": "日本",
-      "count": 50,
+      "count": 48,
       "status": "ok"
     },
     {
@@ -42,8 +42,8 @@
       "key": "foodtoday",
       "name": "food today",
       "market": "韩国",
-      "count": 37,
-      "status": "ok"
+      "count": 0,
+      "status": "empty"
     },
     {
       "key": "justfood",
@@ -69,7 +69,7 @@
   ],
   "articles": [
     {
-      "title": "日本面包行业首创！获得JAS认证的咀嚼友好型食品“奶奶面包”。品川区的福祉S……",
+      "title": "日本面包界首创！ “奶奶面包”作为咀嚼食品已获得JAS认证。品川区的健康与安全",
       "title_original": "パン業界で日本初！そしゃく配慮食品のJAS認証を取得した「おばあちゃんぱん」。品川区のウェルビーイング・S...",
       "url": "https://prtimes.jp/main/html/rd/p/000000011.000175756.html",
       "source": "PRTIMES",
@@ -82,7 +82,20 @@
       "abstract": ""
     },
     {
-      "title": "“皮约林”来到东京啦！“小鸡铃铛外出套装”将在京王百货新宿店限时 3 天发售！",
+      "title": "来自全国各地清酒酿酒厂的约 40 个品牌的清酒，1 杯起。 “Ichigo Can®”将于 12 月 26 日在 Staff BAR 新宿/滨松町发售。",
+      "title_original": "全国の酒蔵の日本酒 約40銘柄を1合から。参謀BAR新宿・浜松町で「一合缶®」の提供を12月26日に開始",
+      "url": "https://prtimes.jp/main/html/rd/p/000000285.000016218.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "新包装",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社 経営参謀のプレスリリース（2026年12月26日 10時00分）全国の酒蔵の日本酒 約40銘柄を1合から。参謀BAR新宿・浜松町で「一合缶®」の提供を12月26日に開始"
+    },
+    {
+      "title": "“Piyorin”出征东京！ “Piyorin郊游套装”将在京王百货新宿店仅售3天！",
       "title_original": "「ぴよりん」が東京におでかけ！京王百貨店新宿店にて『ぴよりんおでかけセット』を3日間限定で販売！",
       "url": "https://prtimes.jp/main/html/rd/p/000000274.000124425.html",
       "source": "PRTIMES",
@@ -95,9 +108,22 @@
       "abstract": "ジェイアール東海フードサービス株式会社のプレスリリース（2026年12月26日 10時00分）「ぴよりん」が東京におでかけ！京王百貨店新宿店にて『ぴよりんおでかけセット』を3日間限定で販売！"
     },
     {
-      "title": "≪2月22日是猫咪日！献给猫咪爱好者的可爱新品≫1月2日（周六）全新上市！【猫咪大厨】以猫咪造型的盒子为标志的“猫咪大厨 Happy”全新登场。",
-      "title_original": "≪2月22日はネコの日！ネコ好きに贈る、かわいい新商品≫1月2日(土)新発売！【ネコシェフ】 よりネコ型の箱が目印の『ネコシェフ Happy』が新登場。",
-      "url": "https://prtimes.jp/main/html/rd/p/000001879.000016051.html",
+      "title": "【S-PAL仙台】9大品牌齐聚！情人节活动“Love My Valentine POP UP STORE”正在举办！",
+      "title_original": "【エスパル仙台】9ブランドが集合！バレンタイン催事「Love My Valentine POP UP STORE」開催！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000284.000149926.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "仙台ターミナルビル株式会社のプレスリリース（2026年12月26日 10時00分）【エスパル仙台】9ブランドが集合！バレンタイン催事「Love My Valentine POP UP STORE」開催！"
+    },
+    {
+      "title": "【滨松万豪酒店】推出“巧克力下午茶套餐”，充满可可香味的奢华时光，最适合情人节",
+      "title_original": "【浜松マリオットホテル】濃厚なカカオの香りに包まれる、バレンタインシーズンにもぴったりの贅沢なひととき「ショコラアフタヌーンティーセット」を発売",
+      "url": "https://prtimes.jp/main/html/rd/p/000000404.000031330.html",
       "source": "PRTIMES",
       "market": "日本",
       "lang": "ja",
@@ -105,10 +131,49 @@
       "category": "企业动态",
       "s_level": false,
       "s_reason": "",
-      "abstract": "株式会社シュクレイのプレスリリース（2026年12月26日 12時10分）≪2月22日はネコの日！ネコ好きに贈る、かわいい新商品≫1月2日(土)新発売！【ネコシェフ】 よりネコ型の箱が目印の『ネコシェフ Happy』が新登場。"
+      "abstract": "ホテルマネージメントインターナショナル株式会社のプレスリリース（2026年12月26日 13時00分）【浜松マリオットホテル】濃厚なカカオの香りに包まれる、バレンタインシーズンにもぴったりの贅沢なひととき「ショコラアフタヌーンティーセット」を発売"
     },
     {
-      "title": "【烧肉URARA】在家中享用精选名品和牛“太田牛”“千日和牛”！在“烧肉URARA官方网上商店”……",
+      "title": "【登陆日本史上最大折扣！ ！ 】 16天送“好运”！隆重推出Grand Castella超值福袋，以表达我们对五周年的感谢！",
+      "title_original": "【日本上陸史上最大値引き！！】16日間も“福”をお届け！グランドカステラから5周年の感謝を込めたお得すぎる福袋が登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000029.000147679.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "企业动态",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社グランドカステラジャパンのプレスリリース（2026年12月26日 16時58分）【日本上陸史上最大値引き！！】16日間も“福”をお届け！グランドカステラから5周年の感謝を込めたお得すぎる福袋が登場！"
+    },
+    {
+      "title": "[坂角]鱿鱼章鱼炸肉饼节即将举办！",
+      "title_original": "【坂角】いか＆たこコロッケ祭りを開催！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000117.000078605.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "企业动态",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社坂角総本舖のプレスリリース（2026年12月26日 08時00分）【坂角】いか＆たこコロッケ祭りを開催！"
+    },
+    {
+      "title": "买卖公司的人说出了他们的真实感受。第八届并购诚信之夜，一场仅限管理者的闭门社交活动，将于2月18日（周四）举行...",
+      "title_original": "会社を売った人・買った人が本音で語る。経営者限定のクローズド交流会「第八回 M&A本音ナイト」を2月18日(木...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000281.000016218.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社 経営参謀のプレスリリース（2026年12月26日 19時00分）会社を売った人・買った人が本音で語る。経営者限定のクローズド交流会「第八回 M&A本音ナイト」を2月18日(木)に参謀BAR新宿で開催"
+    },
+    {
+      "title": "【烤肉Urara】在家就能享用严选的和牛“太田牛”和“千一和牛”！在“烤肉Urara官方网上商店”...",
       "title_original": "【焼肉うらら】厳選銘柄和牛「太田牛」「千日和牛」をご家庭で！『焼肉うらら 公式オンラインショップ』にて...",
       "url": "https://prtimes.jp/main/html/rd/p/000000031.000150846.html",
       "source": "PRTIMES",
@@ -121,7 +186,7 @@
       "abstract": "株式会社CLASSICALのプレスリリース（2026年12月26日 14時50分）【焼肉うらら】厳選銘柄和牛「太田牛」「千日和牛」をご家庭で！『焼肉うらら 公式オンラインショップ』にて全国へお届け"
     },
     {
-      "title": "【冲绳海景酒店】在冬季邂逅鲜为人知的法国美食。14种地方美食与世界葡萄酒展“À ta...",
+      "title": "【冲绳港景酒店】一个可以邂逅不为人知的法国美食的冬天。 14种当地美食暨世界葡萄酒博览会“Àta...",
       "title_original": "【沖縄ハーバービューホテル】知られざるフランスの美食に出逢う冬。郷土料理14種と世界ワインのフェア「À ta...",
       "url": "https://prtimes.jp/main/html/rd/p/000002248.000016207.html",
       "source": "PRTIMES",
@@ -134,9 +199,9 @@
       "abstract": "株式会社ホテルマネージメントジャパンのプレスリリース（2026年12月26日 14時10分）【沖縄ハーバービューホテル】知られざるフランスの美食に出逢う冬。郷土料理14種と世界ワインのフェア「À table! Voyage en France」"
     },
     {
-      "title": "【滨松万豪酒店】沉浸在浓郁的可可香气中，度过一段奢华时光，非常适合情人节季……",
-      "title_original": "【浜松マリオットホテル】濃厚なカカオの香りに包まれる、バレンタインシーズンにもぴったりの贅沢なひととき...",
-      "url": "https://prtimes.jp/main/html/rd/p/000000404.000031330.html",
+      "title": "≪2月22日是猫日！爱猫人士的可爱新商品≫1月2日星期六新发售！ 【Neko Chef】猫形盒子更引人注目……",
+      "title_original": "≪2月22日はネコの日！ネコ好きに贈る、かわいい新商品≫1月2日(土)新発売！【ネコシェフ】 よりネコ型の箱が目...",
+      "url": "https://prtimes.jp/main/html/rd/p/000001879.000016051.html",
       "source": "PRTIMES",
       "market": "日本",
       "lang": "ja",
@@ -144,36 +209,36 @@
       "category": "企业动态",
       "s_level": false,
       "s_reason": "",
-      "abstract": "ホテルマネージメントインターナショナル株式会社のプレスリリース（2026年12月26日 13時00分）【浜松マリオットホテル】濃厚なカカオの香りに包まれる、バレンタインシーズンにもぴったりの贅沢なひととき「ショコラアフタヌーンティーセット」を発売"
+      "abstract": "株式会社シュクレイのプレスリリース（2026年12月26日 12時10分）≪2月22日はネコの日！ネコ好きに贈る、かわいい新商品≫1月2日(土)新発売！【ネコシェフ】 よりネコ型の箱が目印の『ネコシェフ Happy』が新登場。"
     },
     {
-      "title": "【也接受乐天“故乡纳税”】通过“故乡纳税”享受最佳威士忌体验！“绽放”香气的创新酒杯 × ……",
+      "title": "【乐天故乡纳税受理中】用故乡纳税享受最好的威士忌体验！创新玻璃，让香气绽放 ×...",
       "title_original": "【楽天ふるさと納税でも受付中】ふるさと納税で最高のウイスキー体験を！香りを「咲かせる」革新的グラス × ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000208.000145570.html",
       "source": "PRTIMES",
       "market": "日本",
       "lang": "ja",
       "published_at": "2026-12-26",
-      "category": "企业动态",
+      "category": "其他",
       "s_level": false,
       "s_reason": "",
-      "abstract": "株式会社ロイヤルマイルのプレスリリース（2026年12月26日 11時06分）【楽天ふるさと納税でも受付中】ふるさと納税で最高のウイスキー体験を！香りを「咲かせる」革新的グラス × 「輪島の蒔絵」がさらに充実！"
+      "abstract": ""
     },
     {
-      "title": "出前馆，让您在家中享受丰盛的年终大餐！“披萨半价节”将于12月26日（周六）起至……，指定披萨可享五折优惠。",
+      "title": "出前馆，在家也能吃上一顿丰盛的年夜饭！ 12月26日（星期六）起，凡符合条件的披萨可享受50%折扣的“半价披萨节”将于6月26日（周六）起举办。",
       "title_original": "出前館、年末の食卓はおうちで豪華に！対象ピザが 50％オフになる「ピザ半額祭」を 12 月 26 日（土）より 6 ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000564.000029254.html",
       "source": "PRTIMES",
       "market": "日本",
       "lang": "ja",
       "published_at": "2026-12-26",
-      "category": "新营销",
+      "category": "其他",
       "s_level": false,
       "s_reason": "",
-      "abstract": "株式会社出前館のプレスリリース（2026年12月26日 11時00分）出前館、年末の食卓はおうちで豪華に！対象ピザが 50％オフになる「ピザ半額祭」を 12 月 26 日（土）より 6 日間限定で開催"
+      "abstract": ""
     },
     {
-      "title": "【爱媛县松山市】从今年的生肖“马”到明年的生肖“羊”！卡特尔塞松菓子梦的可爱生肖蛋糕将于12月28日……",
+      "title": "[爱媛/松山]从今年的生肖“马”到明年的生肖“弥”！ Quatre Saison糖果梦想可爱生肖蛋糕将于12月28日发售...",
       "title_original": "【愛媛・松山】今年の干支「午」から来年の干支「未」へ！カトルセゾン菓子夢のかわいい干支ケーキが12月28日...",
       "url": "https://prtimes.jp/main/html/rd/p/000000684.000004256.html",
       "source": "PRTIMES",
@@ -186,7 +251,7 @@
       "abstract": ""
     },
     {
-      "title": "在新宿水族馆享用雪景下午茶！用全新推出的蓬松云朵芝士蛋糕犒劳自己，享受片刻……",
+      "title": "在新宿水族馆享用冰雪下午茶！犒赏自己一个新的蓬松云朵芝士蛋糕......",
       "title_original": "新宿のアクアリウムで楽しむ雪景色アフタヌーンティー！新作のふわふわ雲のチーズケーキでご褒美気分のひとと...",
       "url": "https://prtimes.jp/main/html/rd/p/000000867.000026745.html",
       "source": "PRTIMES",
@@ -199,7 +264,7 @@
       "abstract": ""
     },
     {
-      "title": "【style table／Ethical&SEA限定】迎接新年的“内在护理套装”限量发售！",
+      "title": "【款式表/Ethical&SEA限定】年末年初“内心护理套装”限量发售！",
       "title_original": "【style table／Ethical&SEA限定】年末年始が整う『インナーケアキット』を数量限定で発売！",
       "url": "https://prtimes.jp/main/html/rd/p/000000180.000060883.html",
       "source": "PRTIMES",
@@ -212,46 +277,7 @@
       "abstract": ""
     },
     {
-      "title": "【西武福井店】超值福袋一应俱全！福袋大市",
-      "title_original": "【西武福井店】お買得な福袋が勢ぞろい！ 福袋大市",
-      "url": "https://prtimes.jp/main/html/rd/p/000002576.000031382.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "年末年初，马霍罗瓦·迈因兹三浦的商店里“好玩的事情”应有尽有！ 〜广受欢迎的“骰子挑战”……",
-      "title_original": "年末年始のマホロバ・マインズ三浦 売店は「楽しいコト」盛りだくさん！ 〜大好評の「サイコロチャレンジ」...",
-      "url": "https://prtimes.jp/main/html/rd/p/000000035.000018681.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "【仙台埃斯帕尔购物中心】9大品牌齐聚一堂！情人节活动“Love My Valentine POP UP STORE”即将开幕！",
-      "title_original": "【エスパル仙台】9ブランドが集合！バレンタイン催事「Love My Valentine POP UP STORE」開催！",
-      "url": "https://prtimes.jp/main/html/rd/p/000000284.000149926.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-26",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "【新春！滨松东警察署×Yataro地产地消工厂店合作企划！】 在Yataro地产地消工厂店举办“社区安全……",
+      "title": "[新年！滨松东警察署×弥太郎当地生产当地消费工厂店合作项目！ ] 在弥太郎当地生产当地消费工厂商店，“为社区提供救济和安心......”",
       "title_original": "【新春！浜松東警察署×ヤタロー地産地消工場店 コラボ企画！】 ヤタロー地産地消工場店にて「地域の安心・...",
       "url": "https://prtimes.jp/main/html/rd/p/000000031.000111513.html",
       "source": "PRTIMES",
@@ -264,7 +290,33 @@
       "abstract": ""
     },
     {
-      "title": "【埼玉县加须市】在市内外30家企业的赞助下，在年末年初期间，加须站的检票口前进行了海报覆盖。“加须区”将于12月26日启动",
+      "title": "[西武福井店]超值福袋登场！福袋市场",
+      "title_original": "【西武福井店】お買得な福袋が勢ぞろい！ 福袋大市",
+      "url": "https://prtimes.jp/main/html/rd/p/000002576.000031382.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "年末年初的Mahoroba Mines Miura店里充满了“好玩的东西”！ 〜非常受欢迎的“骰子挑战”...",
+      "title_original": "年末年始のマホロバ・マインズ三浦 売店は「楽しいコト」盛りだくさん！ 〜大好評の「サイコロチャレンジ」...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000035.000018681.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "[埼玉县加须市] 年末年初，在市内外30个团体的支持下，在加须站检票口前进行了海报粘贴活动。 《Kazo Ward》12月26日开播",
       "title_original": "【埼玉県加須市】年末年始の加須駅の改札前を、市内外30組の協賛でポスタージャック。「加須区」が12月26日始動",
       "url": "https://prtimes.jp/main/html/rd/p/000000003.000186980.html",
       "source": "PRTIMES",
@@ -277,20 +329,7 @@
       "abstract": ""
     },
     {
-      "title": "来自日本全国各地的酿酒厂的约40种日本清酒，每种均从1合起售。参谋BAR新宿店和浜松町店将于12月26日开始供应“一合缶®”",
-      "title_original": "全国の酒蔵の日本酒 約40銘柄を1合から。参謀BAR新宿・浜松町で「一合缶®」の提供を12月26日に開始",
-      "url": "https://prtimes.jp/main/html/rd/p/000000285.000016218.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-26",
-      "category": "新包装",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "冬天的美食，当然是螃蟹！WHATAWON“北海道市场”的33款商品已在乐天市场上线。开业纪念九折优惠活动……",
+      "title": "冬天的美食当然是螃蟹啦！ WHATAWON“北海道市场”的 33 种商品现已在乐天市场上架。开业纪念10％OFF活动...",
       "title_original": "冬のごちそうは、やっぱり蟹！WHATAWON「北海道市場」の33品が楽天市場に登場。オープン記念10％OFFキャンペ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000987.000096544.html",
       "source": "PRTIMES",
@@ -303,7 +342,7 @@
       "abstract": ""
     },
     {
-      "title": "出售公司的人和收购公司的人坦诚相告。仅限企业主参加的闭门交流会“第七届M&A真心话之夜”将于1月21日（星期四）……",
+      "title": "买卖公司的人说出了他们的真实感受。第七届并购诚信之夜，一场仅限管理者的闭门社交活动，将于1月21日（周四）举行...",
       "title_original": "会社を売った人・買った人が本音で語る。経営者限定のクローズド交流会「第七回 M&A本音ナイト」を1月21日(木...",
       "url": "https://prtimes.jp/main/html/rd/p/000000280.000016218.html",
       "source": "PRTIMES",
@@ -316,7 +355,7 @@
       "abstract": ""
     },
     {
-      "title": "年末大促活动通知",
+      "title": "年终促销公告",
       "title_original": "歳末大売出し のお知らせ",
       "url": "https://prtimes.jp/main/html/rd/p/000000278.000030735.html",
       "source": "PRTIMES",
@@ -329,20 +368,7 @@
       "abstract": ""
     },
     {
-      "title": "【坂角】举办鱿鱼&章鱼可乐饼节！",
-      "title_original": "【坂角】いか＆たこコロッケ祭りを開催！",
-      "url": "https://prtimes.jp/main/html/rd/p/000000117.000078605.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "【大丸梅田店首次亮相】享受特别的焦糖体验！源自涩谷的焦糖甜品专卖店〈Mels CARAMEL WORKS...",
+      "title": "【首次亮相大丸梅田店】享受特别的焦糖体验！涩谷的焦糖甜点专卖店〈Mels ​​CARAMEL WORKS...",
       "title_original": "【大丸梅田店 初登場】とっておきのキャラメル体験を！渋谷発キャラメルスイーツ専門店〈Mels CARAMEL WORKS...",
       "url": "https://prtimes.jp/main/html/rd/p/000004110.000025003.html",
       "source": "PRTIMES",
@@ -355,7 +381,7 @@
       "abstract": ""
     },
     {
-      "title": "愿意投资公司，却把自己的饮食放在次要位置？ 专为企业家打造的含3,000毫克肌酸的蛋白质棒“RE:PEAK……",
+      "title": "您是否正在投资自己的公司却推迟自己吃饭？为企业主提供的含有 3,000 毫克肌酸的蛋白棒“RE:PEAK...",
       "title_original": "会社には投資するのに、自分の食事は後回し？ 経営者のためのクレアチン3,000mg配合プロテインバー「RE:PEAK ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000004.000195282.html",
       "source": "PRTIMES",
@@ -368,7 +394,20 @@
       "abstract": ""
     },
     {
-      "title": "【奥克拉雅各都城市酒店滨松】将继续举办“中餐厅桃花林点单式自助餐”",
+      "title": "【不能代替香槟】搭配特制茶来一杯不含酒精的“干杯”。超级用来自静冈县本山的煎茶制成...",
+      "title_original": "【シャンパンの代わりではない】ノンアルコールの「乾杯」を特別なお茶で。静岡・本山の煎茶でつくったスパー...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000006.000185013.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "【滨松大仓Act City酒店】即日起举办“中华料理Toukarin点餐自助餐”",
       "title_original": "【オークラアクトシティホテル浜松】『中国料理 桃花林 オーダーブッフェ』をより開催",
       "url": "https://prtimes.jp/main/html/rd/p/000002369.000005118.html",
       "source": "PRTIMES",
@@ -381,7 +420,7 @@
       "abstract": ""
     },
     {
-      "title": "女高中生CEO采访栃木县“栃爱香”的产地。在JA全农栃木的合作下，向Z世代推广当地产品的采访系列正式启动",
+      "title": "女高中生首席执行官负责栃木县的“栃合香”生产地。 JA Zen-Noh Tochigi 合作推出采访系列，向 Z 世代传递本地产品",
       "title_original": "女子高生CEOが栃木「とちあいか」の産地を取材。JA全農とちぎ協力、地域産品をZ世代に届ける取材シリーズが始動",
       "url": "https://prtimes.jp/main/html/rd/p/000000009.000190866.html",
       "source": "PRTIMES",
@@ -394,7 +433,7 @@
       "abstract": ""
     },
     {
-      "title": "为迎接1月15日的“草莓日”，推出多款新产品！从12月29日（星期二）起，将推出果肉含量增加的冰沙和浓郁冰淇淋等……",
+      "title": "我们正在为1月15日“草莓日”推出新产品！ 12月29日（周二）起，增加果肉的冰沙和浓郁的冰淇淋将上市......",
       "title_original": "1月15日『いちごの日』に向けて新商品を展開！12月29日（火）から、果肉増量したスムージーや濃厚アイスなど...",
       "url": "https://prtimes.jp/main/html/rd/p/000001460.000155396.html",
       "source": "PRTIMES",
@@ -407,7 +446,7 @@
       "abstract": ""
     },
     {
-      "title": "【调查报告】距离2027年4月“食品消费税1%、堂食10%”的实施还有约3个月时间。42%的餐饮店“应对措施未定”，收银机……",
+      "title": "【调查报告】距离2027年4月实行“1%食品消费税和10%店内消费税”大约还有3个月的时间。 42%餐厅“拿不定主意”，收银员……",
       "title_original": "【調査レポート】2027年4月「食品消費税1％・店内10％」導入まで約3か月。飲食店の42％が「対応未定」、レジ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000035.000146269.html",
       "source": "PRTIMES",
@@ -420,7 +459,7 @@
       "abstract": ""
     },
     {
-      "title": "【新登场】千叶老字号车站便当品牌“万叶轩”，自昭和时代起备受喜爱的“炸猪排便当”采用羊年设计……",
+      "title": "【新品上市】千叶县的老字号车站便当品牌“Manyoken”，设计了自昭和时代以来深受人们喜爱的“炸猪排便当”...",
       "title_original": "【新登場】千葉の老舗駅弁ブランド“マンヨーケン（万葉軒）”、昭和から愛される「トンかつ弁当」を未年デザイ...",
       "url": "https://prtimes.jp/main/html/rd/p/000000078.000162292.html",
       "source": "PRTIMES",
@@ -433,7 +472,7 @@
       "abstract": ""
     },
     {
-      "title": "“大家的国王饼博览会～2027年神户国王饼～”",
+      "title": "“大家的国王饼博览会～2027神户国王饼～”",
       "title_original": "「みんなのガレット博覧会～2027神戸ガレット・デ・ロワ～」",
       "url": "https://prtimes.jp/main/html/rd/p/000000229.000034027.html",
       "source": "PRTIMES",
@@ -446,7 +485,7 @@
       "abstract": ""
     },
     {
-      "title": "九州14家企业的工艺品和食品将在宫崎总部常年展出，也可在网上咨询购买事宜。",
+      "title": "宫崎总部永久展示九州14家企业的工艺品和食品，可在线咨询购买",
       "title_original": "宮崎本社に常設展示する九州14事業者の工芸品・食品、Webでも購入相談が可能に",
       "url": "https://prtimes.jp/main/html/rd/p/000000027.000044709.html",
       "source": "PRTIMES",
@@ -459,7 +498,7 @@
       "abstract": ""
     },
     {
-      "title": "AI将开辟日本食品产业的未来——从粮食生产到流通、再到海外拓展，站在食品科技最前沿的“AI代理……",
+      "title": "日本食品行业的未来正在由人工智能引领——从食品生产到分销和海外扩张，人工智能代理商走在食品技术的最前沿......",
       "title_original": "AIが切り拓く日本の食産業の未来 ー 食料生産から流通・海外展開まで、フードテックの最前線「AIエージェント...",
       "url": "https://prtimes.jp/main/html/rd/p/000000861.000040956.html",
       "source": "PRTIMES",
@@ -472,7 +511,7 @@
       "abstract": ""
     },
     {
-      "title": "电视动画《锅里中弹》×“大阪烧道顿堀”联动确定！！",
+      "title": "电视动画《锅中子弹》×《御好烧道顿堀》合作确定！！",
       "title_original": "TVアニメ「鍋に弾丸を受けながら」×「お好み焼き 道とん堀」コラボが決定!!",
       "url": "https://prtimes.jp/main/html/rd/p/000000106.000012064.html",
       "source": "PRTIMES",
@@ -485,7 +524,7 @@
       "abstract": ""
     },
     {
-      "title": "【STPR】由于TULIPU的甜品赠送会大受欢迎，决定加场举办！池袋外卖甜品店“Puffy & Sw...",
+      "title": "[STPR]应广大群众的要求，决定为Tourlip糖果举办追加活动！池袋外卖甜点店“Puffy & Sw...",
       "title_original": "【STPR】とぅるりぷのスイーツお渡し会、好評につき追加開催決定！池袋・テイクアウトスイーツ店『Puffy & Sw...",
       "url": "https://prtimes.jp/main/html/rd/p/000000876.000059399.html",
       "source": "PRTIMES",
@@ -498,7 +537,7 @@
       "abstract": ""
     },
     {
-      "title": "水产加工制造商通过音乐开启全新挑战！Edono Foods 发布原创歌曲《鯖鱼达巴 BLUE》的 MV",
+      "title": "海鲜加工厂商用音乐迎接新挑战！ Edno Foods 发布原创歌曲“Sabadaba BLUE”的音乐视频",
       "title_original": "水産加工メーカーが音楽で新たな挑戦！エドノフーズ、オリジナル楽曲「サバダバ BLUE」のMVを公開",
       "url": "https://prtimes.jp/main/html/rd/p/000000003.000195525.html",
       "source": "PRTIMES",
@@ -511,7 +550,20 @@
       "abstract": ""
     },
     {
-      "title": "【信浓屋】数量有限、限时供应！每年备受欢迎的福袋登场。买手精心挑选的“2027年葡萄酒福袋”共13款，以及匠心独具的“……”",
+      "title": "利用零食时间作为回顾您的饮食习惯的机会。 “Dear me Protein Cube®”将于阪急梅田总店“Machiken EXPO...",
+      "title_original": "おやつの時間を、食生活を見直すきっかけに。「Dear me たんぱくキューブ®」が、阪急うめだ本店「まち健EXPO ...",
+      "url": "https://prtimes.jp/main/html/rd/p/000000014.000175838.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-26",
+      "category": "新原料",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "[信之屋]数量有限/时间有限！每年都流行的福袋现已上市。买家精心挑选的《2027年葡萄酒福袋》，13种&特别``...",
       "title_original": "【信濃屋】数量限定・期間限定！毎年好評の福袋が登場。バイヤー厳選『2027年ワイン福袋』全13種＆こだわり「...",
       "url": "https://prtimes.jp/main/html/rd/p/000000033.000124825.html",
       "source": "PRTIMES",
@@ -524,14 +576,183 @@
       "abstract": ""
     },
     {
-      "title": "将零食时间作为重新审视饮食习惯的契机。“Dear me 蛋白质立方®”亮相阪急梅田总店“まち健EXPO……",
-      "title_original": "おやつの時間を、食生活を見直すきっかけに。「Dear me たんぱくキューブ®」が、阪急うめだ本店「まち健EXPO ...",
-      "url": "https://prtimes.jp/main/html/rd/p/000000014.000175838.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
+      "title": "雀巢将马来西亚冰淇淋资产出售给 Froneri Satarupa Bhowmik",
+      "title_original": "News Nestlé sells Malaysia ice-cream assets to Froneri Satarupa Bhowmik",
+      "url": "https://www.just-food.com/news/nestle-sells-malaysia-ice-cream/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
       "published_at": "2026-12-26",
-      "category": "新原料",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 Lantmännen 批准新建 Scan Sverige 屠宰场 Aninda Chakraborty 的计划",
+      "title_original": "News Lantmännen approves plans for new Scan Sverige slaughterhouse Aninda Chakraborty",
+      "url": "https://www.just-food.com/news/lantmannen-approves-plans-for-new-scan-sverige-slaughterhouse/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 德尔蒙特农场关闭威胁数千个工作岗位 Aninda Chakraborty",
+      "title_original": "News Del Monte farm closures threaten thousands of jobs Aninda Chakraborty",
+      "url": "https://www.just-food.com/news/del-monte-costa-rica-banana-farm-closures-threaten-thousands-of-jobs/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "Woolworths 网络攻击导致在线订单暂停直至新年 Kuldeep Jha",
+      "title_original": "News Woolworths cyberattack halts online orders until new year Kuldeep Jha",
+      "url": "https://www.just-food.com/news/woolworths-cyberattack-halts-online-orders/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "福斯特农场因加州家禽加工厂关闭而面临失业风险 Satarupa Bhowmik",
+      "title_original": "News Foster Farms jobs at risk from California poultry plant closure Satarupa Bhowmik",
+      "url": "https://www.just-food.com/news/foster-farms-california-plant-closure/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "卡夫亨氏首席执行官 Steve Cahillane 为首席执行官 Aninda Chakraborty 增加了主席席位",
+      "title_original": "News Kraft Heinz chief Steve Cahillane adds chair seat to CEO role Aninda Chakraborty",
+      "url": "https://www.just-food.com/news/kraft-heinz-chief-steve-cahillane-adds-chair-seat-to-ceo-role/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "新技术",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 Agropur 将资金投入干酪生产 Satarupa Bhowmik",
+      "title_original": "News Agropur funnels funds into cottage cheese production Satarupa Bhowmik",
+      "url": "https://www.just-food.com/news/agropur-funds-cottage-cheese-production/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 爱尔兰乳制品合作社 Lakeland Dairies 和 Tirlán 进入合并谈判 Fiona Holland",
+      "title_original": "News Ireland dairy co-ops Lakeland Dairies, Tirlán enter merger talks Fiona Holland",
+      "url": "https://www.just-food.com/news/ireland-dairy-co-ops-lakeland-dairies-tirlan-enter-merger-talks/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "新技术",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 巴里勒 (Barilla) 投资意大利饼干工厂 Shivam Mishra",
+      "title_original": "News Barilla invests in Italy biscuits plant Shivam Mishra",
+      "url": "https://www.just-food.com/news/barilla-italy-biscuits-plant-investment/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "企业动态",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 Woolworths 应对网络攻击后的供应缺口 Satarupa Bhowmik",
+      "title_original": "News Woolworths battles supply gaps following cyberattacks Satarupa Bhowmik",
+      "url": "https://www.just-food.com/news/woolworths-cyberattack-supply-gaps/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 Agrosuper 与 Salmones Blumar 达成交易 Aninda Chakraborty",
+      "title_original": "News Agrosuper seals Salmones Blumar deal Aninda Chakraborty",
+      "url": "https://www.just-food.com/news/agrosuper-seals-salmones-blumar-deal/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "其他",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 燕麦乳制品产能过剩引发 Raisio Fiona Holland 减记",
+      "title_original": "News Oat dairy overcapacity triggers write-down at Raisio Fiona Holland",
+      "url": "https://www.just-food.com/news/oat-dairy-overcapacity-triggers-write-down-at-raisio/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "新技术",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "Woolworths 网络漏洞 Shivam Mishra 后 Inghams 撤回指导意见",
+      "title_original": "News Inghams pulls guidance after Woolworths cyber breach Shivam Mishra",
+      "url": "https://www.just-food.com/news/inghams-pulls-guidance-woolworths-cyberbreach/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "财报",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": ""
+    },
+    {
+      "title": "新闻 百事可乐董事会“考虑新任首席执行官”菲奥娜·霍兰德",
+      "title_original": "News PepsiCo board ‘considers new CEO’ Fiona Holland",
+      "url": "https://www.just-food.com/news/pepsico-board-considers-new-ceo/",
+      "source": "Just Food",
+      "market": "欧洲",
+      "lang": "en",
+      "published_at": "2026-12-26",
+      "category": "人事",
       "s_level": false,
       "s_reason": "",
       "abstract": ""
@@ -1044,189 +1265,7 @@
       "abstract": ""
     },
     {
-      "title": "新闻雀巢将马来西亚冰淇淋业务资产出售给Froneri Satarupa Bhowmik",
-      "title_original": "News Nestlé sells Malaysia ice-cream assets to Froneri Satarupa Bhowmik",
-      "url": "https://www.just-food.com/news/nestle-sells-malaysia-ice-cream/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Lantmännen批准新建Scan Sverige屠宰场的计划 Aninda Chakraborty",
-      "title_original": "News Lantmännen approves plans for new Scan Sverige slaughterhouse Aninda Chakraborty",
-      "url": "https://www.just-food.com/news/lantmannen-approves-plans-for-new-scan-sverige-slaughterhouse/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻：Del Monte 农场关闭危及数千个工作岗位 Aninda Chakraborty",
-      "title_original": "News Del Monte farm closures threaten thousands of jobs Aninda Chakraborty",
-      "url": "https://www.just-food.com/news/del-monte-costa-rica-banana-farm-closures-threaten-thousands-of-jobs/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Woolworths遭遇网络攻击，在线下单暂停至新年 Kuldeep Jha",
-      "title_original": "News Woolworths cyberattack halts online orders until new year Kuldeep Jha",
-      "url": "https://www.just-food.com/news/woolworths-cyberattack-halts-online-orders/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Foster Farms的职位因加州家禽厂关闭而面临风险 Satarupa Bhowmik",
-      "title_original": "News Foster Farms jobs at risk from California poultry plant closure Satarupa Bhowmik",
-      "url": "https://www.just-food.com/news/foster-farms-california-plant-closure/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻：卡夫亨氏首席执行官Steve Cahillane在首席执行官职务之外兼任董事长一职 Aninda Chakraborty",
-      "title_original": "News Kraft Heinz chief Steve Cahillane adds chair seat to CEO role Aninda Chakraborty",
-      "url": "https://www.just-food.com/news/kraft-heinz-chief-steve-cahillane-adds-chair-seat-to-ceo-role/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "新技术",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Agropur将资金投入到乡村奶酪的生产中 Satarupa Bhowmik",
-      "title_original": "News Agropur funnels funds into cottage cheese production Satarupa Bhowmik",
-      "url": "https://www.just-food.com/news/agropur-funds-cottage-cheese-production/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 爱尔兰乳制品合作社Lakeland Dairies、Tirlán进入合并谈判 Fiona Holland",
-      "title_original": "News Ireland dairy co-ops Lakeland Dairies, Tirlán enter merger talks Fiona Holland",
-      "url": "https://www.just-food.com/news/ireland-dairy-co-ops-lakeland-dairies-tirlan-enter-merger-talks/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "新技术",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Barilla投资意大利饼干厂 Shivam Mishra",
-      "title_original": "News Barilla invests in Italy biscuits plant Shivam Mishra",
-      "url": "https://www.just-food.com/news/barilla-italy-biscuits-plant-investment/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "企业动态",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Woolworths在遭遇网络攻击后努力应对供应缺口 Satarupa Bhowmik",
-      "title_original": "News Woolworths battles supply gaps following cyberattacks Satarupa Bhowmik",
-      "url": "https://www.just-food.com/news/woolworths-cyberattack-supply-gaps/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Agrosuper 完成对 Salmones Blumar 的收购 Aninda Chakraborty",
-      "title_original": "News Agrosuper seals Salmones Blumar deal Aninda Chakraborty",
-      "url": "https://www.just-food.com/news/agrosuper-seals-salmones-blumar-deal/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "其他",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 燕麦乳制品产能过剩导致Raisio计提减值 Fiona Holland",
-      "title_original": "News Oat dairy overcapacity triggers write-down at Raisio Fiona Holland",
-      "url": "https://www.just-food.com/news/oat-dairy-overcapacity-triggers-write-down-at-raisio/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "新技术",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻 Inghams在Woolworths遭遇网络攻击后撤回业绩指引 Shivam Mishra",
-      "title_original": "News Inghams pulls guidance after Woolworths cyber breach Shivam Mishra",
-      "url": "https://www.just-food.com/news/inghams-pulls-guidance-woolworths-cyberbreach/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "财报",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "新闻：百事公司董事会“正在考虑新任首席执行官”Fiona Holland",
-      "title_original": "News PepsiCo board ‘considers new CEO’ Fiona Holland",
-      "url": "https://www.just-food.com/news/pepsico-board-considers-new-ceo/",
-      "source": "Just Food",
-      "market": "欧洲",
-      "lang": "en",
-      "published_at": "2026-12-26",
-      "category": "人事",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": ""
-    },
-    {
-      "title": "【快讯】山崎制面包同时升级“皇家面包”和“双层软面包”，并推出早餐需求激发贴纸",
+      "title": "【爆料】山崎烘焙同步更新“皇家面包”“双软”还附贴纸刺激早餐需求",
       "title_original": "【速報】山崎製パン、「ロイヤルブレッド」「ダブルソフト」を同時刷新 朝食需要喚起シールも",
       "url": "https://news.nissyoku.co.jp/flash/1345551",
       "source": "日本食粮新闻",
@@ -1239,7 +1278,7 @@
       "abstract": "山崎製パンは2027年1月1日から、食パンの主力ブランド「ロイヤルブレッド」と「ダブルソフト」＝写真＝を全国でリニューアル発売する。今回の刷新では、両商品ともに生地配合を改良することで乳風味を向上させるとともに、トース […] 投稿 【速報】山崎製パン、「ロイヤルブレッド」「ダブルソフト」を同時刷新　朝食需要喚起シールも は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "【快讯】Yagai推出应试季限定卡尔帕斯“合格帕斯”",
+      "title": "[突发新闻] Yagai 发布仅限考试期间的 Calpass“Ukaru Pass”",
       "title_original": "【速報】ヤガイ、受験期限定カルパス 「うかるパス」発売",
       "url": "https://news.nissyoku.co.jp/flash/1345457",
       "source": "日本食粮新闻",
@@ -1252,7 +1291,7 @@
       "abstract": "ヤガイは28日、受験シーズン限定商品「ヤガイペンシル　おつまみおやつ　うかるパス」を発売する。「カルパス」という商品名から「受かる」「パスする」を想起させるとともに、勉強の合間に手軽に食べられる腹持ちの良い商品として、 […] 投稿 【速報】ヤガイ、受験期限定カルパス　「うかるパス」発売 は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "【快讯】绿色物流表彰：モスフードサービス等众多企业获奖，通过合作与打破惯例实现效率提升",
+      "title": "【突发新闻】绿色物流奖项：摩斯餐饮等多项奖项，通过协作提高效率，脱离海关",
       "title_original": "【速報】グリーン物流表彰 モスフードサービスなど受賞多数 連携と脱慣習で効率化",
       "url": "https://news.nissyoku.co.jp/flash/1345294",
       "source": "日本食粮新闻",
@@ -1265,7 +1304,20 @@
       "abstract": "持続可能な物流体系の構築を目指すグリーン物流パートナーシップ会議は23日、東京都内で「令和8年度物流パートナーシップ優良事業者」表彰式を開催し、食品業界ではモスフードサービス、昭和産業、久原本家食品、八鹿酒造、ネスレ日 […] 投稿 【速報】グリーン物流表彰　モスフードサービスなど受賞多数　連携と脱慣習で効率化 は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "【仅限现在♪以特价享用高品质意大利美食♪】截至12月31日！为表达对您今年一年的感谢♪“意大利度假餐厅佩尔蒂卡”将限时推出仅限年末的“九折优惠活动”回馈优惠券！",
+      "title": "收购历史悠久的糖果和美食制造商Yocchan Food Industry Co., Ltd.的股份。",
+      "title_original": "駄菓子・珍味の老舗メーカー「よっちゃん食品工業株式会社」の株式を取得",
+      "url": "https://prtimes.jp/main/html/rd/p/000000041.000121393.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-25",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社PROSPERのプレスリリース（2026年12月25日 14時00分）駄菓子・珍味の老舗メーカー「よっちゃん食品工業株式会社」の株式を取得"
+    },
+    {
+      "title": "[仅限现在♪特价意大利美食♪]直到12/31！为了表达对过去一年的感谢♪“意大利度假村餐厅Pertica”将限时推出年终优惠券“10％OFF活动”！",
       "title_original": "【今だけ♪上質なイタリアンを特別価格で♪】12/31迄！今年1年の感謝を込めて♪『イタリアンリゾートレストラン ペルティカ』にて年末だけのご褒美クーポン「10％OFFキャンペーン」を期間限定で開催！",
       "url": "https://prtimes.jp/main/html/rd/p/000001350.000033462.html",
       "source": "PRTIMES",
@@ -1276,6 +1328,32 @@
       "s_level": false,
       "s_reason": "",
       "abstract": "ニラックス株式会社のプレスリリース（2026年12月25日 18時00分）【今だけ♪上質なイタリアンを特別価格で♪】12/31迄！今年1年の感謝を込めて♪『イタリアンリゾートレストラン ペルティカ』にて年末だけのご褒美クーポン「10％OFFキャンペーン」を期間限定で開催！"
+    },
+    {
+      "title": "“Yuri!!! on ICE”主题咖啡厅即将举办！ 「Yuri!!! on ICE -VICTOR'S TABLE-」期间限定开放！ ！",
+      "title_original": "「ユーリ!!! on ICE」のテーマカフェ開催決定！「ユーリ!!! on ICE -VICTOR'S TABLE-」期間限定オープン！！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000347.000086964.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-25",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社エルティーアールのプレスリリース（2026年12月25日 13時00分）「ユーリ!!! on ICE」のテーマカフェ開催決定！「ユーリ!!! on ICE -VICTOR'S TABLE-」期間限定オープン！！"
+    },
+    {
+      "title": "【近川烧冬季限定菜单新开发！ 】 Shisa和一家二手书店加入了队伍！推出冬季限定的特别口味！",
+      "title_original": "【ちいかわ焼き冬季限定メニューに新展開！】シーサーと古本屋が仲間入り！冬だけの特別なお味が登場！",
+      "url": "https://prtimes.jp/main/html/rd/p/000000030.000157539.html",
+      "source": "PRTIMES",
+      "market": "日本",
+      "lang": "ja",
+      "published_at": "2026-12-25",
+      "category": "新营销",
+      "s_level": false,
+      "s_reason": "",
+      "abstract": "株式会社くりこのプレスリリース（2026年12月25日 12時00分）【ちいかわ焼き冬季限定メニューに新展開！】シーサーと古本屋が仲間入り！冬だけの特別なお味が登場！"
     },
     {
       "title": "“白州12年”必入！还有机会同时收到“山崎18年”。“2027清酒福袋 森”将于今日12月25日起开始接受预订",
@@ -1291,19 +1369,6 @@
       "abstract": "株式会社アップライジングのプレスリリース（2026年12月25日 16時10分）「白州12年」が必ず入る！「山崎18年」が一緒に届くチャンスも。「2027 酒の福袋 森」本日12月25日より予約受付開始"
     },
     {
-      "title": "【并非香槟的替代品】用特别的茶来“干杯”，不含酒精。用静冈县本山町的煎茶制成的气泡茶“NAGOMI SPARKLING TEA 煎茶&柚子”（限量版）现已开始接受预订。",
-      "title_original": "【シャンパンの代わりではない】ノンアルコールの「乾杯」を特別なお茶で。静岡・本山の煎茶でつくったスパークリングティー「NAGOMI SPARKLING TEA 煎茶＆ゆず」（数量限定）、予約受付開始。",
-      "url": "https://prtimes.jp/main/html/rd/p/000000006.000185013.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-25",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": "株式会社conatusのプレスリリース（2026年12月25日 21時00分）【シャンパンの代わりではない】ノンアルコールの「乾杯」を特別なお茶で。静岡・本山の煎茶でつくったスパークリングティー「NAGOMI SPARKLING TEA 煎茶＆ゆず」（数量限定）、予約受付開始。"
-    },
-    {
       "title": "“《最终幻想》40周年纪念咖啡厅”即将开业！",
       "title_original": "『FINAL FANTASY 40th Anniversary Cafe』の開催が決定！",
       "url": "https://prtimes.jp/main/html/rd/p/000000213.000119643.html",
@@ -1315,45 +1380,6 @@
       "s_level": false,
       "s_reason": "",
       "abstract": "株式会社NSグループのプレスリリース（2026年12月25日 17時00分）『FINAL FANTASY 40th Anniversary Cafe』の開催が決定！"
-    },
-    {
-      "title": "收购老字号零食与珍味制造商“Yocchan Foods Industry Co., Ltd.”的股份",
-      "title_original": "駄菓子・珍味の老舗メーカー「よっちゃん食品工業株式会社」の株式を取得",
-      "url": "https://prtimes.jp/main/html/rd/p/000000041.000121393.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-25",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": "株式会社PROSPERのプレスリリース（2026年12月25日 14時00分）駄菓子・珍味の老舗メーカー「よっちゃん食品工業株式会社」の株式を取得"
-    },
-    {
-      "title": "“冰上的尤里！！！（Yuri!!! on ICE）”主题咖啡馆即将开业！“冰上的尤里！！！-VICTOR'S TABLE-”限时开放！！",
-      "title_original": "「ユーリ!!! on ICE」のテーマカフェ開催決定！「ユーリ!!! on ICE -VICTOR'S TABLE-」期間限定オープン！！",
-      "url": "https://prtimes.jp/main/html/rd/p/000000347.000086964.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-25",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": "株式会社エルティーアールのプレスリリース（2026年12月25日 13時00分）「ユーリ!!! on ICE」のテーマカフェ開催決定！「ユーリ!!! on ICE -VICTOR'S TABLE-」期間限定オープン！！"
-    },
-    {
-      "title": "【小小可爱烧冬季限定菜单全新登场！】石狮子和旧书店也加入其中！冬季限定的特别口味登场！",
-      "title_original": "【ちいかわ焼き冬季限定メニューに新展開！】シーサーと古本屋が仲間入り！冬だけの特別なお味が登場！",
-      "url": "https://prtimes.jp/main/html/rd/p/000000030.000157539.html",
-      "source": "PRTIMES",
-      "market": "日本",
-      "lang": "ja",
-      "published_at": "2026-12-25",
-      "category": "新营销",
-      "s_level": false,
-      "s_reason": "",
-      "abstract": "株式会社くりこのプレスリリース（2026年12月25日 12時00分）【ちいかわ焼き冬季限定メニューに新展開！】シーサーと古本屋が仲間入り！冬だけの特別なお味が登場！"
     },
     {
       "title": "[大都会酒店]举办充满草莓的人气活动“Suica企鹅草莓甜点自助餐”",
@@ -2175,7 +2201,7 @@
       "abstract": ""
     },
     {
-      "title": "本报精选·2026年重大新闻：成本上涨加速与消费减税交织",
+      "title": "本文入选：2026年重要新闻：成本加速上涨和消费税减税",
       "title_original": "本紙選定・2026年重大ニュース コスト高加速と消費減税交錯",
       "url": "https://news.nissyoku.co.jp/news/shinoda20261220065615506",
       "source": "日本食粮新闻",
@@ -2188,7 +2214,7 @@
       "abstract": "◇供給揺らす自然・サイバーの猛威 2026年の食品業界はコスト高が加速する一方で価格を下げる力も働き、値上げの限界が見える中で価格の決め方が問われる一年となった。コスト高の震源は中東危機だ。ナフサの高騰で容器・包材まで値 […] 投稿 本紙選定・2026年重大ニュース　コスト高加速と消費減税交錯 は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "极洋将业务领域扩展至面条和意大利面，下个会计年度将实行分公司独立核算制",
+      "title": "Kyokuyo 扩展到面条和面食；下财年分支机构将成为独立核算体系",
       "title_original": "極洋、麺類・パスタに領域拡大 来期、支社独立採算制へ",
       "url": "https://news.nissyoku.co.jp/news/honmiya20261222111716241",
       "source": "日本食粮新闻",
@@ -2201,7 +2227,7 @@
       "abstract": "水産大手、極洋の井上誠社長は18日の年末会見で、次期中期経営計画がスタートする来年度から支社独立採算制に移行するなど、新たな取り組みに言及した。消費減税の影響など事業環境の先行きは不透明としながら、「挑戦者である極洋は […] 投稿 極洋、麺類・パスタに領域拡大　来期、支社独立採算制へ は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "札幌啤酒超浓啤酒的市场份额扩大，节约导向成为助力",
+      "title": "节俭推动札幌啤酒扩大超浓啤酒市场份额",
       "title_original": "サッポロビール、超・濃いめシェア拡大 節約志向が追い風",
       "url": "https://news.nissyoku.co.jp/news/oka20261221040446330",
       "source": "日本食粮新闻",
@@ -2214,7 +2240,7 @@
       "abstract": "サッポロビールの主力RTD「超・濃いめのレモンサワー」の販売が好調だ。8月の大幅刷新を機に、RTD市場でのシェアが約1.2倍に拡大した。節約志向が強まる中、1缶当たりの満足感を重視する需要を取り込む。 　商品名に「濃い […] 投稿 サッポロビール、超・濃いめシェア拡大　節約志向が追い風 は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "ORIZAE成立美国子公司，将推出米曲酿造的碳酸饮料",
+      "title": "Orize在美国设立当地子公司，开发以米曲为原料的碳酸饮料",
       "title_original": "オリゼ、米国現地法人設立 米麹由来炭酸飲料展開へ",
       "url": "https://news.nissyoku.co.jp/news/sato20261223014056868",
       "source": "日本食粮新闻",
@@ -2227,7 +2253,7 @@
       "abstract": "ヤマタネグループのオリゼは来年1月、米国カリフォルニア州に現地法人（子会社）ORYZAE LLCを設立する。オリゼが開発した米麹由来の発酵甘味料を使用した炭酸飲料「KOJIPOP」をはじめ、製品の北米市場本格展開に向け […] 投稿 オリゼ、米国現地法人設立　米麹由来炭酸飲料展開へ は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "森永乳业在印度尼西亚新建工厂，投资超过34亿日元以加强乳饮料业务",
+      "title": "森永乳业投资超过 34 亿日元在印度尼西亚新工厂加强乳饮料",
       "title_original": "森永乳業、インドネシアに新工場 乳飲料強化へ 34億円超投資",
       "url": "https://news.nissyoku.co.jp/news/ozawa20261222120606276",
       "source": "日本食粮新闻",
@@ -2240,7 +2266,7 @@
       "abstract": "森永乳業は22日、インドネシアで同国企業との合弁会社であるPT. Kalbe Morinaga Indonesia社（KMI社）の乳飲料事業拡大へ向けて、第二工場を設立すると発表した。KMI社への増資と株式の追加取得を […] 投稿 森永乳業、インドネシアに新工場　乳飲料強化へ　34億円超投資 は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "2026年食品行业简讯",
+      "title": "2026年食品工业文摘",
       "title_original": "2026年食品業界ダイジェスト",
       "url": "https://news.nissyoku.co.jp/news/yokotah20261211085934201",
       "source": "日本食粮新闻",
@@ -2253,7 +2279,7 @@
       "abstract": "〈1月〉 　1日　下請法の強化改正版となる取適法が施行。中小受託事業者が求める協議に応じない一方的な代金決定を禁止。 　19日　国分グループ本社とヤマトHDがパートナーシップ協定。「持続可能な地域社会の創造」を掲げ、食 […] 投稿 2026年食品業界ダイジェスト は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "森永乳业在东大和市开展塑料回收示范项目，将酸奶容器纳入四方循环",
+      "title": "森永牛奶在东大和市展示塑料回收，将酸奶容器转向四向循环",
       "title_original": "森永乳業、東大和市でプラリサイクル実証 ヨーグルト容器、4者循環へ",
       "url": "https://news.nissyoku.co.jp/news/ozawa20261217035640903",
       "source": "日本食粮新闻",
@@ -2266,7 +2292,7 @@
       "abstract": "森永乳業は16日、東京都東大和市でのヨーグルト空容器のリサイクルに係る協定を締結した。東大和市と同社、デンカ、東洋スチレンの4者で締結し、食品プラスチック容器への循環利用に向けた半年間の実証を開始する。同日には東大和市 […] 投稿 森永乳業、東大和市でプラリサイクル実証　ヨーグルト容器、4者循環へ は 日本食糧新聞・電子版 に最初に表示されました。"
     },
     {
-      "title": "角上鱼类在12月29日至1月3日的元旦假期期间加强停车场管理措施！部分门店将增设临时停车场并调整入场路线——同时公布所有 23 家门店的元旦假期特别营业时间——",
+      "title": "Kakujo Fish将于12月29日至1月3日年末年初加强停车场措施！部分店铺增设临时停车场及重新调整进场路线～全23家店铺年末年初特别营业时间也已公布～",
       "title_original": "角上魚類、年末年始12月29日～1月3日の期間、駐車場対策を強化！一部店舗で臨時駐車場の増設や入庫ルートの見直しを実施～全23店舗の年末年始の特別営業時間も公開～",
       "url": "https://prtimes.jp/main/html/rd/p/000000095.000132152.html",
       "source": "PRTIMES",
@@ -2279,7 +2305,7 @@
       "abstract": "角上魚類ホールディングス株式会社のプレスリリース（2026年12月24日 11時00分）角上魚類、年末年始12月29日～1月3日の期間、駐車場対策を強化！一部店舗で臨時駐車場の増設や入庫ルートの見直しを実施～全23店舗の年末年始の特別営業時間も公開～"
     },
     {
-      "title": "帝亚吉欧与朝日集团的肯尼亚交易推迟至2027年",
+      "title": "帝亚吉欧 (Diageo) 与朝日肯尼亚 (Asahi Kenya) 的交易推迟至 2027 年",
       "title_original": "Diageo-Asahi Kenya deal delayed until 2027",
       "url": "https://www.beveragedaily.com/Article/2026/12/24/diageo-asahi-kenya-deal-delayed-until-2027/",
       "source": "BeverageDaily",
@@ -2292,7 +2318,7 @@
       "abstract": ""
     },
     {
-      "title": "新饮品上市：Ole Smoky、Bijou、Vidrate等",
+      "title": "新饮料推出：Ole Smoky、Bijou、Vidrate 等",
       "title_original": "New beverage launches: Ole Smoky, Bijou, Vidrate and more",
       "url": "https://www.beveragedaily.com/Article/2026/12/24/new-drinks-launches-rtd-cocktails-and-functional-beverage/",
       "source": "BeverageDaily",
@@ -3475,7 +3501,7 @@
       "abstract": "[푸드투데이 = 조성윤기자] 2026년 식품시장에서 소비자의 선택을 좌우하는 기준은 어느 때보다 다양해졌다. 건강을 고려한 영양 설계는 기본이 됐고, 맛과 편의성은 물론 제품을 소비하는 과정에서 얻는 만족과 경험까지 구매 결정에 영향을 미치고 있다. 특정 유행이나 가격 경쟁력만으로 시장의 관심을 끌기 어려워지면서 소비자의 생활 방식과 세분화된 취향을 얼마나"
     },
     {
-      "title": "2027年的功能性咖啡：为什么单靠蛋白质还不够",
+      "title": "2027 年功能性咖啡：为什么仅靠蛋白质还不够",
       "title_original": "Functional coffee in 2027: Why protein alone isn’t enough",
       "url": "https://www.beveragedaily.com/Article/2026/12/23/functional-coffee-in-2027-why-protein-alone-isnt-enough/",
       "source": "BeverageDaily",
@@ -3488,7 +3514,7 @@
       "abstract": ""
     },
     {
-      "title": "下一个蛋白质机遇：品牌能否让蛋白质焕然一新？",
+      "title": "下一个蛋白质机遇：品牌能否让蛋白质提神醒脑？",
       "title_original": "The next protein opportunity: Can brands make protein refreshing?",
       "url": "https://www.beveragedaily.com/Article/2026/12/23/the-next-protein-opportunity-can-brands-make-protein-refreshing/",
       "source": "BeverageDaily",
@@ -3501,7 +3527,7 @@
       "abstract": ""
     },
     {
-      "title": "Hain Celestial赢得债务偿付宽限期，但仅至1月",
+      "title": "Hain Celestial 赢得债务偿还缓期，但只能到一月份",
       "title_original": "Hain Celestial wins debt payment reprieve but only until January",
       "url": "https://www.just-food.com/news/hain-celestial-wins-debt-payment-reprieve-but-only-until-january/",
       "source": "Just Food",
@@ -3514,7 +3540,7 @@
       "abstract": "Hain Celestial has secured some breathing space to ward off the risk of immediate action by its creditors after missing debt payments."
     },
     {
-      "title": "新闻 Flowers Foods投资者Hestia推动董事会变更以促进扭亏为盈",
+      "title": "Flowers Foods 投资者 Hestia 呼吁更换董事会以刺激扭亏为盈",
       "title_original": "News Flowers Foods investor Hestia agitates for board change to spur turnaround",
       "url": "https://www.just-food.com/news/flowers-foods-investor-hestia-agitates-for-board-change-to-spur-turnaround/",
       "source": "Just Food",
@@ -3527,7 +3553,7 @@
       "abstract": "Hestia has called for governance changes at Flowers Foods, saying a shake-up is needed to turn the US bakery group around."
     },
     {
-      "title": "Vandemoortele根据Délifrance交易条款出售Aurelia",
+      "title": "Vandemoortele 根据 Délifrance 交易附带条件出售 Aurelia",
       "title_original": "Vandemoortele sells Aurelia under Délifrance deal proviso",
       "url": "https://www.just-food.com/news/vandemoortele-sells-aurelia-deal-proviso/",
       "source": "Just Food",
@@ -3540,7 +3566,7 @@
       "abstract": "Vandemoortele has agreed to sell Aurelia Bakery to Nowel to satisfy the regulatory commitments linked to its acquisition of Délifrance."
     },
     {
-      "title": "Varun Beverages退出Dairibord交易",
+      "title": "Varun Beverages 退出 Dairibord 交易",
       "title_original": "Varun Beverages pulls out of Dairibord deal",
       "url": "https://www.just-food.com/news/varun-beverages-pulls-out-of-dairibord-deal/",
       "source": "Just Food",
@@ -3553,7 +3579,7 @@
       "abstract": "India-based PepsiCo bottler Varun Beverages has abandoned its takeover bid for Zimbabwean dairy and drinks manufacturer Dairibord Holdings."
     },
     {
-      "title": "ABP要求采取补救措施，以消除对Dovecote Park的竞争担忧",
+      "title": "总部基地要求采取补救措施，以缓解鸽舍公园的竞争担忧",
       "title_original": "ABP asked for remedies to soothe Dovecote Park competition concerns",
       "url": "https://www.just-food.com/news/abp-asked-for-remedies-to-soothe-dovecote-park-competition-concerns/",
       "source": "Just Food",
@@ -3566,7 +3592,7 @@
       "abstract": "ABP Food has less than two weeks to offer remedies to avoid its Dovecote Park stake purchase going to an in-depth competition review."
     },
     {
-      "title": "Oatly将以3000万美元的价格剥离中国业务",
+      "title": "Oatly以3000万美元出售中国业务",
       "title_original": "Oatly to offload China operations for $30m",
       "url": "https://www.just-food.com/news/oatly-to-offload-greater-china-operations/",
       "source": "Just Food",
@@ -3579,7 +3605,7 @@
       "abstract": "Sweden-based oat-drinks producer Oatly is to sell its business in China to a management-led consortium for approximately $30m."
     },
     {
-      "title": "2027年的功能性咖啡：为什么单靠蛋白质还不够",
+      "title": "2027 年功能性咖啡：为什么仅靠蛋白质还不够",
       "title_original": "Functional coffee in 2027: Why protein alone isn’t enough",
       "url": "https://www.dairyreporter.com/Article/2026/12/23/functional-coffee-in-2027-why-protein-alone-isnt-enough/",
       "source": "Dairy Reporter",
@@ -3592,7 +3618,7 @@
       "abstract": ""
     },
     {
-      "title": "欧盟就乳制品关税问题将中国诉至世界贸易组织",
+      "title": "欧盟就乳制品关税问题将中国诉诸世贸组织",
       "title_original": "EU takes China to World Trade Organization over dairy tariffs",
       "url": "https://www.dairyreporter.com/Article/2026/12/23/eu-takes-china-to-world-trade-organization-over-dairy-tariffs/",
       "source": "Dairy Reporter",
@@ -5087,7 +5113,7 @@
       "abstract": "[푸드투데이 = 조성윤기자] 2026년 식품시장에서 소비자의 선택을 좌우하는 기준은 어느 때보다 다양해졌다. 건강을 고려한 영양 설계는 기본이 됐고, 맛과 편의성은 물론 제품을 소비하는 과정에서 얻는 만족과 경험까지 구매 결정에 영향을 미치고 있다. 특정 유행이나 가격 경쟁력만으로 시장의 관심을 끌기 어려워지면서 소비자의 생활 방식과 세분화된 취향을 얼마나"
     },
     {
-      "title": "传承石卷历史的温泉浴场全面翻新，变身为非日常的疗愈空间！“悠托邦温泉 YU NO WA -汤之轮-”将于12月26日（星期六）盛大开业！",
+      "title": "继承石卷历史的温泉设施已全面翻新，成为非凡的疗愈空间！ “Yutopia Onsen YU NO WA -Yunowa-”将于12月26日星期六盛大开业！",
       "title_original": "石巻の歴史を受け継ぐ温浴施設が、非日常の癒し空間へ全面リニューアル！「ゆ～とぴあ温泉 YU NO WA -湯の輪-」が12月26日（土）グランドオープン！",
       "url": "https://prtimes.jp/main/html/rd/p/000000013.000172722.html",
       "source": "PRTIMES",
@@ -5100,7 +5126,7 @@
       "abstract": "株式会社ベガスベガスのプレスリリース（2026年12月22日 10時30分）石巻の歴史を受け継ぐ温浴施設が、非日常の癒し空間へ全面リニューアル！「ゆ～とぴあ温泉 YU NO WA -湯の輪-」が12月26日（土）グランドオープン！"
     },
     {
-      "title": "【梦庵】在TBS电视台的《Job Tune》节目中取得“全品合格”的佳绩！使用纪念优惠券，即可免费获赠“北海道浓郁迷你软冰淇淋”！",
+      "title": "[Yumean] TBS《Job Tune》全部项目全部通过的伟大成就！使用纪念券即可免费获得“北海道 Rich Mini Soft”！",
       "title_original": "【夢庵】TBS系『ジョブチューン』で「全品合格」の快挙！記念クーポンで「北海道濃厚ミニソフト」を無料でプレゼント！",
       "url": "https://prtimes.jp/main/html/rd/p/000000834.000017486.html",
       "source": "PRTIMES",
@@ -5113,7 +5139,7 @@
       "abstract": "株式会社すかいらーくホールディングスのプレスリリース（2026年12月22日 10時00分）【夢庵】TBS系『ジョブチューン』で「全品合格」の快挙！記念クーポンで「北海道濃厚ミニソフト」を無料でプレゼント！"
     },
     {
-      "title": "Sweet Harvest Foods通过收购Local Hive增加更多蜂蜜产品",
+      "title": "Sweet Harvest Foods 通过收购 Local Hive 增加了更多蜂蜜",
       "title_original": "Sweet Harvest Foods adds more honey with Local Hive acquisition",
       "url": "https://www.just-food.com/news/sweet-harvest-foods-adds-more-honey-with-local-hive-acquisition/",
       "source": "Just Food",
@@ -5126,7 +5152,7 @@
       "abstract": "Investor-backed Sweet Harvest Foods has acquired Local Hive, five years after it bought another US business Nate’s Honey."
     },
     {
-      "title": "Apheon收购意大利甜品公司Dolceria Alba的多数股权",
+      "title": "Apheon 收购意大利甜点公司 Dolceria Alba 的多数股权",
       "title_original": "Apheon takes majority stake in Italy desserts business Dolceria Alba",
       "url": "https://www.just-food.com/news/apheon-stake-dolceria-alba/",
       "source": "Just Food",
@@ -5139,7 +5165,7 @@
       "abstract": "Private-equity firm Apheon has acquired a majority stake in Dolceria Alba, an Italian producer of “premium” frozen desserts."
     },
     {
-      "title": "新闻：HIBP声称，在一次网络入侵事件中，一百万封雀巢电子邮件被泄露。Aninda Chakraborty",
+      "title": "HIBP 声称 100 万雀巢电子邮件因网络泄露而泄露",
       "title_original": "News One million Nestlé emails leaked in cyber breach, HIBP claims Aninda Chakraborty",
       "url": "https://www.just-food.com/news/one-million-nestle-emails-leaked-in-cyber-breach-hibp-claims/",
       "source": "Just Food",
@@ -5152,7 +5178,7 @@
       "abstract": "More than one million unique email addresses were exposed in the recent cybersecurity breach at Nestlé, according to HIBP."
     },
     {
-      "title": "新闻 Orizera 由 Agrial-Terrena 成员成立，支持合并 Shivam Mishra",
+      "title": "新闻 Orizera 成立，Agrial-Terrena 成员支持合并 Shivam Mishra",
       "title_original": "News Orizera formed as Agrial-Terrena members back merger Shivam Mishra",
       "url": "https://www.just-food.com/news/agrial-terrena-members-back-merger/",
       "source": "Just Food",
@@ -5165,7 +5191,7 @@
       "abstract": "French agri-food cooperatives Agrial and Terrena are to merge into a single business after farmer delegates voted in favour of the deal."
     },
     {
-      "title": "新闻 Scan Sverige通过与Gudruns达成协议，加大对瑞典肉类的推广力度 Aninda Chakraborty",
+      "title": "Scan Sverige 与 Gudruns 达成交易 Aninda Chakraborty 加大瑞典肉类推广力度",
       "title_original": "News Scan Sverige steps up Swedish meat push with Gudruns deal Aninda Chakraborty",
       "url": "https://www.just-food.com/news/scan-sverige-steps-up-swedish-meat-push-with-gudruns-deal/",
       "source": "Just Food",
@@ -7297,7 +7323,7 @@
       "abstract": "[푸드투데이 = 조성윤기자] 2026년 식품시장에서 소비자의 선택을 좌우하는 기준은 어느 때보다 다양해졌다. 건강을 고려한 영양 설계는 기본이 됐고, 맛과 편의성은 물론 제품을 소비하는 과정에서 얻는 만족과 경험까지 구매 결정에 영향을 미치고 있다. 특정 유행이나 가격 경쟁력만으로 시장의 관심을 끌기 어려워지면서 소비자의 생활 방식과 세분화된 취향을 얼마나"
     },
     {
-      "title": "【非高峰时段是最佳选择！！悠闲享用超值自助餐！！】截至1月24日！在菜品丰富的“尼拉克思自助餐”中，推出“早鸟优惠八五折”活动，仅限网上预订！在年末年初明智地享受超值自助餐♪",
+      "title": "【瞄准淡季！！价格实惠，吃到饱！！ ] 直到1/24！种类丰富的自助餐“Nirax自助餐”，网上预约可享受“早鸟优惠15%优惠”活动！年末年初，以实惠的价格尽情享用♪",
       "title_original": "【オフピークが狙い目‼ゆったりお得に食べ放題‼】1/24迄！バラエティー豊かな食べ放題「ニラックスブッフェ」にてWEB予約限定『早割15%OFF』キャンペーンを開催！年末年始は賢くお得に食べ放題♪",
       "url": "https://prtimes.jp/main/html/rd/p/000001342.000033462.html",
       "source": "PRTIMES",
@@ -7310,7 +7336,7 @@
       "abstract": "ニラックス株式会社のプレスリリース（2026年12月21日 09時00分）【オフピークが狙い目‼ゆったりお得に食べ放題‼】1/24迄！バラエティー豊かな食べ放題「ニラックスブッフェ」にてWEB予約限定『早割15%OFF』キャンペーンを開催！年末年始は賢くお得に食べ放題♪"
     },
     {
-      "title": "【Shabu-yo】仅限5天！特别发放“所有套餐※九折优惠券”！～圣诞节期间，以优惠价格尽情享用暖心火锅和肉类吃到饱～",
+      "title": "[Shabuha] 限时5天！特别发放“全课程10%OFF优惠券”！ ～圣诞节吃一顿热腾腾的火锅和超值肉吃到饱～",
       "title_original": "【しゃぶ葉】5日間限定！「全コース※10％OFFクーポン」を特別配信！～クリスマスは、あたたかいお鍋とお肉の食べ放題をお得に満喫～",
       "url": "https://prtimes.jp/main/html/rd/p/000000778.000017486.html",
       "source": "PRTIMES",
@@ -7323,7 +7349,7 @@
       "abstract": "株式会社すかいらーくホールディングスのプレスリリース（2026年12月21日 11時00分）【しゃぶ葉】5日間限定！「全コース※10％OFFクーポン」を特別配信！～クリスマスは、あたたかいお鍋とお肉の食べ放題をお得に満喫～"
     },
     {
-      "title": "新闻 Beyond Meat 创始人卸任首席执行官一职，Shivam Mishra 将承担更多职责",
+      "title": "Beyond Meat 创始人辞去首席执行官职务，更多职位将由 Shivam Mishra 担任",
       "title_original": "News Beyond Meat founder leaves CEO role, more jobs to go Shivam Mishra",
       "url": "https://www.just-food.com/news/beyond-meat-founder-leaves-ceo-role/",
       "source": "Just Food",
@@ -7336,7 +7362,7 @@
       "abstract": "Beyond Meat founder Ethan Brown has stepped down as president and CEO, as the plant-based protein company presses on with further job cuts."
     },
     {
-      "title": "新闻 GLP-1、人工智能和蛋白质的下一次考验：我们2026年阅读量最高的食品分析 Dean Best",
+      "title": "GLP-1、人工智能和蛋白质的下一个测试：我们对 2026 年阅读次数最多的食品分析 Dean Best",
       "title_original": "News GLP-1s, AI and protein’s next test: our most-read food analysis of 2026 Dean Best",
       "url": "https://www.just-food.com/news/glp-1s-ai-and-proteins-next-test-our-most-read-food-analysis-of-2026/",
       "source": "Just Food",
@@ -7349,7 +7375,7 @@
       "abstract": "Explore our ten most-read analysis pieces of 2026, covering GLP-1s, AI in NPD, protein trends and ultra-processed food."
     },
     {
-      "title": "新闻：前嘉吉高管Niels Boetje将加入Aviko，担任首席执行官Simon Harvey",
+      "title": "新闻 前嘉吉高管 Niels Boetje 将加入 Aviko 担任首席执行官 Simon Harvey",
       "title_original": "News Ex-Cargill executive Niels Boetje to join Aviko as CEO Simon Harvey",
       "url": "https://www.just-food.com/news/ex-cargill-executive-niels-boetje-to-join-aviko-as-ceo/",
       "source": "Just Food",
@@ -7362,7 +7388,7 @@
       "abstract": "Former Cargill executive Niels Boetje is set to join Dutch potato-products supplier Aviko as CEO in January."
     },
     {
-      "title": "新闻：Del Monte 晋升首席运营官 Abbas 为首席执行官 Aninda Chakraborty",
+      "title": "新闻 德尔蒙特晋升首席运营官阿巴斯为首席执行官 Aninda Chakraborty",
       "title_original": "News Del Monte promotes COO Abbas to CEO Aninda Chakraborty",
       "url": "https://www.just-food.com/news/del-monte-promotes-coo-abbas-to-ceo/",
       "source": "Just Food",
