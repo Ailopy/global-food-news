@@ -1,26 +1,26 @@
 {
-  "total": 195,
+  "total": 190,
   "s_plus_count": 27,
   "sites": [
     "日経xTrend",
-    "朝日グループYouTube",
-    "日経新聞"
+    "日経新聞",
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
     "品牌故事": 11,
-    "其他": 101,
-    "新产品": 40,
+    "其他": 98,
+    "新产品": 38,
     "营销创新": 18,
     "渠道新物种": 6,
     "联名营销": 9,
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2026-12-26 23:24",
-  "last_updated_iso": "2026-12-26T23:24:51.178365+08:00",
+  "last_updated": "2026-12-27 14:43",
+  "last_updated_iso": "2026-12-27T14:43:09.792251+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4396,116 +4396,6 @@
       ],
       "primary_category": "新产品",
       "scraped_at": "2026-11-28T02:33:57+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ディズニー、富士急、レゴ… 27年「新コースター四天王」先取り格付け",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01413/00006/?n_cid=nbpnxr_rss",
-      "summary": "2027年は、30年ぶりのジェットコースターの当たり年だ。高低差が15m以上ある大型機の新設が、既に4機も発表されている。しかも、体験できる施設は東京ディズニーランド、富士急ハイランド、レゴランド・ジャパン、ハウステンボスと、いずれも有名どころだ。本記事では、これら4つをランキング形式で紹介。体験の質とオリジナリティーの観点で、それぞれの魅力を徹底予測する。",
-      "published_at": "2026-11-26T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-26T02:53:35+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ニトリ、40万円のAIベッドを販路拡大 8万人超がはまった“万博技術”",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01514/00005/?n_cid=nbpnxr_rss",
-      "summary": "2026年2月、手ごろな価格帯の商品を取り扱うニトリが約40万円の家庭用ベッドを発売し、注目を集めている。このベッドの開発をセンサーやAI技術で支えたのが、売上高1.6兆円超の精密部品大手・ミネベアミツミだ。このベッドには、大阪・関西万博で8万人超を魅了した新体験の睡眠空間「未来の眠り」に使われた技術の一部が盛り込まれている。ミネベアミツミがこの事業領域で29年3月期に見込んでいる売上高はまだ僅か9億円だが、同社が掲げる戦略は壮大だ。",
-      "published_at": "2026-11-26T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-26T02:53:35+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "米アマゾンが小売店を無料で囲う AIコマースで主導権奪取の野望",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00109/00244/?n_cid=nbpnxr_rss",
-      "summary": "米Amazon.comが、日本でも人気急上昇中のパーソナルAIエージェント「Muse」のアクセスを遮断したことは、記憶に新しい。このほど投入した新サービスによって、その真意が明らかになった。エージェンティックコマースの世界の旗振り役を、まさにAI企業から奪い取ろうとする、野心的な新戦略の全貌とは。",
-      "published_at": "2026-11-26T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-26T02:53:35+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ChatGPTがAIO分析ツールに参入 関連トピックなど管理画面で確認可能に",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01446/00013/?n_cid=nbpnxr_rss",
-      "summary": "米OpenAIは2026年11月10日、企業が自社の製品やサービスに関する情報を登録し、各種データを参照できる他、ユーザーとの接点となるAIエージェントを構築できる「Businesses in ChatGPT」のベータ版を公開した。急拡大しているGEOやAIOの関連サービスと競合する存在になる可能性もある。米国の有力メディア「ADWEEK」がリポートする。",
-      "published_at": "2026-11-26T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-26T02:53:35+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "米アマゾンが小売店を無料で囲う AIコマースで主導権奪取の野望",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUVZYWE5ScGNlSk5FcjNsNjFQN3FGaExqR2hLQVM3aWdIeDgtRGdCWHRER21CWnROeUNsQTVqdjFMUF8tWHlDQWtmdWFsakF5a1J3OWJZeWM4cDBkUkE0bDFaVUUxSWlRczlFZEYwSWZNUEZtS1JadDMyVVBkR0RXY1dCNXZuVVQ5OTkw?oc=5",
-      "summary": "米アマゾンが小売店を無料で囲う AIコマースで主導権奪取の野望&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-25T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-26T02:53:32+08:00"
     },
     {
       "site_name": "日経新聞",
