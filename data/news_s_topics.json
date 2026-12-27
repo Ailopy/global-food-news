@@ -1,27 +1,93 @@
 {
-  "total": 190,
-  "s_plus_count": 27,
+  "total": 192,
+  "s_plus_count": 29,
   "sites": [
-    "日経xTrend",
     "日経新聞",
-    "朝日グループYouTube"
+    "朝日グループYouTube",
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
-    "品牌故事": 11,
+    "渠道新物种": 7,
     "其他": 98,
-    "新产品": 38,
+    "新产品": 39,
+    "品牌故事": 11,
     "营销创新": 18,
-    "渠道新物种": 6,
     "联名营销": 9,
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2026-12-27 14:43",
-  "last_updated_iso": "2026-12-27T14:43:09.792251+08:00",
+  "last_updated": "2026-12-27 23:47",
+  "last_updated_iso": "2026-12-27T23:47:11.861120+08:00",
   "articles": [
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "1位はファミマの○○ 2026年の日経トレンディ電子版必見トップ10",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00589/00385/?n_cid=nbpnxr_rss",
+      "summary": "2026年も残すところ僅かとなりました。「日経トレンディ電子版」は、今年7月に試読サービスを始め、9月に正式創刊しました。特に多くの人に読まれた記事を振り返ってみると、関心を集めたトピックが見えてきます。今年の最後に、よく見られた電子版オリジナル記事のランキングをお届けします。税制改正やコンビニのヒット商品、外食や量販店の動向など、様々な話題がありました。記事を通じて今年のトレンドを振り返り、27年の仕事に役立つヒントを見つけていただければ幸いです。",
+      "published_at": "2026-12-28T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "渠道新物种",
+          "icon": "🏪",
+          "color": "#0f766e",
+          "score": 1
+        }
+      ],
+      "primary_category": "渠道新物种",
+      "scraped_at": "2026-12-27T23:46:56+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "1位は「『ジャングリア不調』の声に反論 運営代表が明かす想定内と想定外」 ちょうど1年前振り返りランキング",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00145/?n_cid=nbpnxr_rss",
+      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年12月28日～2026年1月24日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
+      "published_at": "2026-12-28T00:00:00Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "其他",
+          "icon": "📰",
+          "color": "#6b7280",
+          "score": 0
+        }
+      ],
+      "primary_category": "其他",
+      "scraped_at": "2026-12-27T23:46:56+08:00"
+    },
+    {
+      "site_name": "日経xTrend",
+      "site_name_en": "Nikkei xTrend",
+      "region": "日本",
+      "positioning": "综合&分析",
+      "title": "ぜひ親子でプレーしてほしい！ 『レイトン教授と蒸気の新世界』の魅力",
+      "url": "https://xtrend.nikkei.com/atcl/contents/18/01184/00106/?n_cid=nbpnxr_rss",
+      "summary": "ナゾトキを楽しむアドベンチャーゲーム『レイトン教授と蒸気の新世界』が、2026年12月10日に発売された。13年ぶりに復活したレイトン教授シリーズの最新作だ。俳優の大泉洋さんをはじめ、豪華声優陣がキャラクターの声を担当し、発売前から大きな話題となったこのゲーム。その中味を紹介しよう。",
+      "published_at": "2026-12-28T00:00:00Z",
+      "is_s_plus": true,
+      "s_plus_reason": "話題",
+      "categories": [
+        {
+          "name": "新产品",
+          "icon": "🆕",
+          "color": "#2563eb",
+          "score": 1
+        }
+      ],
+      "primary_category": "新产品",
+      "scraped_at": "2026-12-27T23:46:56+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -4440,28 +4506,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-18T23:29:35+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析 （2ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBqelhXTzdhdUN2OW1wSTJfWXVWRDBHNE9jVlEydDgyWUFHQWYyQ2FqaFJoUl9fLThnRVFya3dfT1B0VVJ5QnJFa1VBQVBoVnUwTXNzOUJkbEtHYU9qelNwY2FXUHkyQlJ6aHNR?oc=5",
-      "summary": "贅沢ビールはプレモル、ヱビスの2強 小腹にチョコパイ、食品想起分析 （2ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-16T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-26T17:00:18+08:00"
     }
   ]
 }
