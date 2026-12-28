@@ -1,10 +1,10 @@
 {
-  "total": 192,
-  "s_plus_count": 29,
+  "total": 190,
+  "s_plus_count": 28,
   "sites": [
+    "日経xTrend",
     "日経新聞",
-    "朝日グループYouTube",
-    "日経xTrend"
+    "朝日グループYouTube"
   ],
   "regions": [
     "日本"
@@ -12,15 +12,15 @@
   "category_stats": {
     "渠道新物种": 7,
     "其他": 98,
-    "新产品": 39,
+    "新产品": 38,
     "品牌故事": 11,
     "营销创新": 18,
-    "联名营销": 9,
+    "联名营销": 8,
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2026-12-27 23:47",
-  "last_updated_iso": "2026-12-27T23:47:11.861120+08:00",
+  "last_updated": "2026-12-28 15:34",
+  "last_updated_iso": "2026-12-28T15:34:08.504635+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4384,56 +4384,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-11-28T16:32:33+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "ストリーミング全盛時代に異彩 様々なミュージシャンとコラボ",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSE1xRjI0V2tSY1FJQnpJTzBVQmhiMWtOa1V2NXFDWkZpMXJZcmNudTJucnFNdGRLemdMbUs5c214elVjUnJ3Q0VGR3p4Zm15WjRTVV94b0NpZW5lWldCclZtdnNmWnBRT2U3ZENNWmdfTUU0UEpmdUhhTXZEWXBzN05DU1dFM1o2Z3hFS1BB?oc=5",
-      "summary": "ストリーミング全盛時代に異彩 様々なミュージシャンとコラボ&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-26T15:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "コラボ",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-11-27T02:42:42+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "『最新マーケティングの教科書2027』発売 AI本格活用時代に備えよ",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBhZXplOVF6ajVZZTBnaHlTNXNUdDRod3l0UmItY1FyT2FNZTRDa1QxUU9DTU1HYW9URGRHaHd5TWY2UzlTRmpXeS1VLTFBWFNaVzd6X1l0Qjg0MlJGblBCSktoaEgwcUl0LXhsYUZBUGNDNVE3U204Y01uOVN1YWM?oc=5",
-      "summary": "『最新マーケティングの教科書2027』発売 AI本格活用時代に備えよ&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-26T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        },
-        {
-          "name": "营销创新",
-          "icon": "🎯",
-          "color": "#9333ea",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-27T02:42:42+08:00"
     },
     {
       "site_name": "日経新聞",
