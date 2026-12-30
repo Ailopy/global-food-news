@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-29T23:32:47",
+  "last_updated": "2026-12-30T15:28:03",
   "retention_days": 7,
-  "total": 926,
+  "total": 930,
   "s_count": 64,
   "a_count": 8,
-  "b_count": 854,
+  "b_count": 858,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -35,6 +35,39 @@
     "韩国"
   ],
   "articles": [
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "후발주자에서 글로벌 시장 리더로, CJ제일제당 히스티딘의 성장BIOGlobal2026.12.30",
+      "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/143",
+      "published_at": "2026-12-30T00:00:00",
+      "summary": "다양한 CJ제일제당의 소식과 업계 트렌드를 만나볼 수 있습니다",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "BIOGlobalCJ제일제당 ‘사료용 알지닌’, 글로벌 1위의 비결은?2026.12.30",
+      "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/142",
+      "published_at": "2026-12-30T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "CJ제일제당, 햇반 30주년 기념 한정판 ‘햇반 30곡밥’ 완판2026.12.30",
+      "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1872",
+      "published_at": "2026-12-30T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
     {
       "brand": "Kirin",
       "brand_cn": "麒麟",
@@ -85,6 +118,17 @@
       "region": "韩国",
       "title": "CJ제일제당, <흑백요리사> 시즌3도 함께한다… 글로벌 IP 협업 리더십 공고화2026.12.28",
       "url": "https://www.cj.co.kr/kr/newsroom/pressreleases/news-detail/1871",
+      "published_at": "2026-12-28T00:00:00",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "CJ",
+      "brand_cn": "希杰",
+      "region": "韩国",
+      "title": "GlobalESGCJ제일제당, 컴플라이언스 경영시스템 'ISO 37301' 재인증 취득2026.12.28",
+      "url": "https://www.cj.co.kr/kr/newsroom/stories/detail/141",
       "published_at": "2026-12-28T00:00:00",
       "summary": "",
       "level": "B",
