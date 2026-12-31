@@ -1,5 +1,5 @@
 {
-  "total": 177,
+  "total": 176,
   "s_plus_count": 25,
   "sites": [
     "日経xTrend",
@@ -11,7 +11,7 @@
   ],
   "category_stats": {
     "渠道新物种": 5,
-    "其他": 93,
+    "其他": 92,
     "新产品": 34,
     "品牌故事": 11,
     "营销创新": 18,
@@ -19,8 +19,8 @@
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2026-12-31 15:31",
-  "last_updated_iso": "2026-12-31T15:31:55.119691+08:00",
+  "last_updated": "2027-01-01 00:54",
+  "last_updated_iso": "2027-01-01T00:54:06.839810+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4064,28 +4064,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-02T00:47:21+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "丸亀製麺が1杯280円から ネギ切りも客任せのガチセルフで安さ再び",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1hNDgxZHBLeGZ0SG1GQ2c0cXg2UUJacmtZSVB1Y1Y5N3U2N1N2ZExXVkQ3YjdvWGFUTkVHdDRYQlU0OXV1OVRTWDVLUW4zQmlLRWFaZTZ5WU52Z1llbGViYmpSRUNaZw?oc=5",
-      "summary": "丸亀製麺が1杯280円から ネギ切りも客任せのガチセルフで安さ再び&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-29T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-30T17:11:26+08:00"
     },
     {
       "site_name": "日経新聞",
