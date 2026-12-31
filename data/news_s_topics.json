@@ -1,6 +1,6 @@
 {
-  "total": 189,
-  "s_plus_count": 28,
+  "total": 177,
+  "s_plus_count": 25,
   "sites": [
     "日経xTrend",
     "朝日グループYouTube",
@@ -10,17 +10,17 @@
     "日本"
   ],
   "category_stats": {
-    "渠道新物种": 7,
-    "其他": 98,
-    "新产品": 37,
+    "渠道新物种": 5,
+    "其他": 93,
+    "新产品": 34,
     "品牌故事": 11,
     "营销创新": 18,
-    "联名营销": 8,
+    "联名营销": 6,
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2026-12-31 00:41",
-  "last_updated_iso": "2026-12-31T00:41:22.045559+08:00",
+  "last_updated": "2026-12-31 15:31",
+  "last_updated_iso": "2026-12-31T15:31:55.119691+08:00",
   "articles": [
     {
       "site_name": "日経xTrend",
@@ -4064,282 +4064,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-02T00:47:21+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "進む宅配ピザの「ごちそう離れ」 ピザハットが500円からの新商品",
-      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01992/?n_cid=nbpnxr_rss",
-      "summary": "宅配ピザといえば、家族や友人が集まったハレの日に頼む「特別感のある食事」というイメージを持つ人も多いはずだ。その一方で、近年は物価高や単身世帯の増加などで、大人数で集まって注文する機会は減りつつある。こうした社会環境の変化に対応するため、ピザハットは「日常的な利用促進」に注力する。2026年11月から、1人用のセットメニューでは、持ち帰り500円から購入できる低価格な新商品を投入した。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "26年12月、渋谷PARCOに『MOTHERのおみせ。』開業 未来消費カレンダー",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00480/00257/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンド「未来消費カレンダー」は、将来話題となりそうな新製品、新施設、商戦・イベントなどの予定を一覧できるサービスだ。新着情報を毎週更新している。2026年12月12日「渋谷PARCOに『MOTHERのおみせ。』など限定開業」ほか21件の情報を追加した。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "話題",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "1位は「『本気を出すと沼る』東横インのピンバッジ 13万個売れの“怪”戦略」 ちょうど1年前振り返りランキング",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00961/00141/?n_cid=nbpnxr_rss",
-      "summary": "日経クロストレンドで、ちょうど1年前に公開した記事をランキング形式でご紹介。今回は2025年11月30～12月27日に読まれた記事の1～10位を、1週間限定の「無料登録で読める記事」としてお届けします。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "丸亀製麺が1杯280円から ネギ切りも客任せのガチセルフで安さ再び",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/00628/00136/?n_cid=nbpnxr_rss",
-      "summary": "トリドールホールディングス（HD）傘下の丸亀製麺が、新業態をテコにうどん市場のさらなる拡大へと動き出した。主軸は本場・香川県に点在し、客自ら麺の湯通しや盛り付けをする「ガチセルフ」店。コストを極力落とし、1杯280円からという低価格を実現した。コスト高で出店余地が狭まるなか、立地に応じた店舗戦略を描く。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "渠道新物种",
-          "icon": "🏪",
-          "color": "#0f766e",
-          "score": 1
-        }
-      ],
-      "primary_category": "渠道新物种",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "購入決定時間を41％短縮 楽天とShopifyが語るAI時代のEC戦略",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01405/00036/?n_cid=nbpnxr_rss",
-      "summary": "商品選びの相談から購入まで、一連の購買体験をAIが担う「エージェンティックコマース」の到来が近づいている。ECプラットフォームでAI技術の取り込みを推進する代表的な企業がShopify Japanと楽天グループだ。AIによる購買体験や売り手側の変化、製品を販売する企業が今取るべき対応、2030年のEC市場の展望までを議論した。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "サンマルク、ゴディバコラボの勝算は？ 限定チョコクロは460円",
-      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/01998/?n_cid=nbpnxr_rss",
-      "summary": "サンマルクカフェと高級チョコレートブランド「ゴディバ」による期間限定コラボが、2026年11月から始まった。ゴディバ監修のチョコクロは税込み460円で、通常商品より210円高い強気の価格設定だ。一方、ゴディバは近年、コンビニや飲料メーカーなどとのコラボを相次いで展開しており、高級ブランドとしての希少性が薄れつつあるとの指摘もある。両社のコラボは、サンマルクカフェの高付加価値化につながるのか。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "コラボ",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        },
-        {
-          "name": "渠道新物种",
-          "icon": "🏪",
-          "color": "#0f766e",
-          "score": 1
-        },
-        {
-          "name": "品牌故事",
-          "icon": "✨",
-          "color": "#6b7280",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "ChatGPTやGeminiでは何が足りないか プラグやNECの商品企画AIの実力",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01523/00001/?n_cid=nbpnxr_rss",
-      "summary": "ファミリーマートやローソンが、「AIによって開発した商品」を世に問う時代になった。商品企画に特化した業務用AIも相次いで登場している。果たして今のAIは、商品企画・開発にどこまで使えるのか。第1回は、商品企画に使える業務用AIを手がけるプラグ、NEC、インテージホールディングスへの取材から、商品企画でAIに期待できる効果と、ChatGPTやGemini、Claudeといった汎用AIをそのまま使う限界を探る。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "飲食店のセルフ注文500人調査 使いにくさが招く「サイレント客離れ」",
-      "url": "https://xtrend.nikkei.com/atcl/contents/18/01467/00002/?n_cid=nbpnxr_rss",
-      "summary": "飲食店で注文する際、客席に備え付けのタブレットからの注文と、自分のスマートフォンから2次元コードを読み取っての注文、どちらが好みだろうか？ 日経クロストレンドが全国20代以上の消費者500人にアンケートを実施したところ、両者の支持率には8倍超の差があった。また、注文システムの使いにくさは、“店離れ”を起こし得ることも見えてきた。飲食店の省人化を進めるセルフ注文システムを、消費者はどう評価しているのか。記事末尾から調査データをダウンロードできる。",
-      "published_at": "2026-11-30T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-30T01:17:29+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "進む宅配ピザの「ごちそう離れ」 ピザハットが500円からの新商品",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBPSnJQVnhLb0ZRUzdqLUJmT2lubTFuR1dLRDVibXp6a2pwQmprbktZdFNHYWQ5SERMdFVPeUYtV1Qtbk10QnJ2V3c1bkVCcHhucVZPLUQzbGc5RmZIOFlDWkxDeDY0R0lDSWE2cUVuSQ?oc=5",
-      "summary": "進む宅配ピザの「ごちそう離れ」 ピザハットが500円からの新商品&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-29T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-11-30T01:17:26+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "サンマルク、ゴディバコラボの勝算は？ 限定チョコクロは460円",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90NHVpM2NsY1VNUi1IdHJ3UjdlLTU1eW44a0E0c05hMWN4ZDg3YmRPU2RiMFlJdG9fVW9XXzNaQ3pWdnpKcjRjZXRvS1hrU1ZPb09pMUZRZGw1YXB4TVhKSlByN3JsbmxBamVfendYdw?oc=5",
-      "summary": "サンマルク、ゴディバコラボの勝算は？ 限定チョコクロは460円&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-29T15:00:00Z",
-      "is_s_plus": true,
-      "s_plus_reason": "コラボ",
-      "categories": [
-        {
-          "name": "联名营销",
-          "icon": "🤝",
-          "color": "#c2410c",
-          "score": 1
-        }
-      ],
-      "primary_category": "联名营销",
-      "scraped_at": "2026-11-30T01:17:26+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "飲食店のセルフ注文500人調査 使いにくさが招く「サイレント客離れ」",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMRDJQQk0wMHNMNXhsMTlUYUlwUEJsV1d1OEF1a2lJdVFTaGx6NWFLR3J6NWJBQlhnZG5XbnhweFhJNHNIb1VvVTN6aVZBVUd1eFl3dTN3TTMxT3lMdFE0QnZKdTc0Zw?oc=5",
-      "summary": "飲食店のセルフ注文500人調査 使いにくさが招く「サイレント客離れ」&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-29T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-11-30T01:17:26+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "丸亀製麺、1杯280円の新業態 ネギ切りも客任せの「ガチセルフ」",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOFZ3X2lMNGhOdGptQzF5emh0S0hsN04tUHZCWGl6TE8xZGtaMHcxWlotWGdMSWFhbWVfYU1yN0NoS0x4VTd2ZnQwdl9NSURIa004Q2RBc09HYlItY0kzZU4xeVBoTk1PLWYtWmhkWUtEWVZXSWdRODlrbXhhU29LUldTYnVMdl9TNGM0?oc=5",
-      "summary": "丸亀製麺、1杯280円の新業態 ネギ切りも客任せの「ガチセルフ」&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-29T15:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "渠道新物种",
-          "icon": "🏪",
-          "color": "#0f766e",
-          "score": 1
-        }
-      ],
-      "primary_category": "渠道新物种",
-      "scraped_at": "2026-11-30T01:17:26+08:00"
     },
     {
       "site_name": "日経新聞",
