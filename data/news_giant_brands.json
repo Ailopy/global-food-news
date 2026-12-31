@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-31T15:31:38",
+  "last_updated": "2026-12-31T20:06:51",
   "retention_days": 7,
-  "total": 930,
+  "total": 937,
   "s_count": 64,
-  "a_count": 8,
-  "b_count": 858,
+  "a_count": 10,
+  "b_count": 863,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -10264,6 +10264,83 @@
       "summary": "株式報酬制度における株式取得に係る事項の決定に関するお知らせ",
       "level": "B",
       "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "我们如何开展业务",
+      "url": "https://www.nestle.com.cn/about-us/how-we-do-business",
+      "published_at": "",
+      "summary": "我们是雀巢，打造“优质食品，美好生活”的公司。我们充分发掘食品和饮料的力量，提升每个个体的生活品质，无论当下还是未来。",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "我们的目标和价值观",
+      "url": "https://www.nestle.com.cn/about-us/how-we-do-business/purpose-values",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "前往集团业务原则",
+      "url": "https://www.nestle.com.cn/about-us/how-we-do-business/business-principles",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "创新、科学与技术",
+      "url": "https://www.nestle.com.cn/about-us/research-development",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "前往我们的研发机构",
+      "url": "https://www.nestle.com/about/research-development/organization",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "前往可持续发展研发",
+      "url": "https://www.nestle.com/about/research-development/sustainable-technologies",
+      "published_at": "",
+      "summary": "",
+      "level": "A",
+      "level_reason": "常规新品/营销"
+    },
+    {
+      "brand": "Nestlé",
+      "brand_cn": "雀巢",
+      "region": "中国",
+      "title": "营养与可持续膳食",
+      "url": "https://www.nestle.com/about/research-development/nutrition-diet",
+      "published_at": "",
+      "summary": "",
+      "level": "A",
+      "level_reason": "常规新品/营销"
     }
   ]
 }
