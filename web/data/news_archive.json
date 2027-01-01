@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01T10:19:15.309800+08:00",
-  "total": 17424,
+  "last_updated": "2027-01-01T22:42:36.095477+08:00",
+  "total": 17450,
   "articles": [
     {
       "id": "222f0c9ddcb4371f",
@@ -15,12 +15,216 @@
       "language": "en"
     },
     {
+      "id": "360c8ea99852120d",
+      "title": "今週新発売の食パン・ロールパンまとめ！『コーヒーくるみブレッド』、『米粉のミニクロワッサン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！食パン・ロールパンの新商品情報をお届けします。今週新発売の食パン・ロールパンYKベーキング コーヒーくるみブレッドコーヒー味の…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010108/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T17:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "e2c4d7c06e73e4f4",
+      "title": "今週新発売の菓子パン🍫まとめ！『３種のお豆パン』、『サンドロール　ダブルメロン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンYKベーキング 3種のお豆パン小豆、うぐいす豆、ひよこ豆とクリーム入り…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010107/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "378914b48faeb9d1",
+      "title": "【2027年食品業界展望】価格転嫁の先に何を見据えるか　食の豊かさを次代につなぐ投資",
+      "summary": "原材料や人件費、物流費などの上昇が続く中、食品企業の対応はコスト削減や価格改定にとどまらない。原料の安定調達や環境負荷の低減、社会課題の解決に向けた商品開発など、将来を見据えた投資の重要性が増している。 茶原料の価格が高...",
+      "url": "https://www.ssnp.co.jp/etc/718819/",
+      "published_at": "2027-01-01T14:31:19+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "9a129415080575b7",
+      "title": "今週新発売の菓子パン🍫まとめ！『ポケモンクリームパン』、『ピカチュウのチョコメロンパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パン第一パン ポケモンクリームパンバニラシード入りのカスタード風味クリーム…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010106/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T13:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "884d3fa000f2292e",
+      "title": "Dutch E. coli outbreak sickens 26 people",
+      "summary": "A Salmonella Saintpaul outbreak is also under investigation",
+      "url": "https://www.foodsafetynews.com/2027/01/dutch-e-coli-outbreak-sickens-26-people/",
+      "published_at": "2027-01-01T13:06:00+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "d067b00f061952af",
+      "title": "【バターステイツ】あまおうソース入りの生ショコラケーキ、「ストロベリーシーズン」を1月2日から発売",
+      "summary": "グレープストーンが展開するバタークッキー専門店「バターステイツ by銀のぶどう」は、2027年1月2日から「『ストロベリーシーズン』あまおうソースとろける苺の生ショコラケーキ」を5月末頃までの期間限定で発売する。 【画像...",
+      "url": "https://www.ssnp.co.jp/snack/718783/",
+      "published_at": "2027-01-01T13:06:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "5831ba00a3ece495",
+      "title": "In honor of Doug Powell’s 'Don’t Eat Poop' campaign",
+      "summary": "In 2006, Kansas State University Professor Doug Powell sold T-shirts labeled “Don’t Eat Poop” in several languages. I have one in Chinese. This essay is to honor Powell, longtime author of BarfBlog,…",
+      "url": "https://www.foodsafetynews.com/2027/01/in-honor-of-doug-powells-dont-eat-poop/",
+      "published_at": "2027-01-01T13:05:00+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "0112cc17e585455b",
+      "title": "Meat problems on radar of Lithuanian food agency",
+      "summary": "Authorities in Lithuania have reported suspected fraud involving sausages supplied to certain educational and social care facilities. The State Food and Veterinary Service (VMVT) inspectors uncovered…",
+      "url": "https://www.foodsafetynews.com/2027/01/meat-problems-on-radar-of-lithuanian-food-agency/",
+      "published_at": "2027-01-01T13:04:00+08:00",
+      "source": "Food Safety News",
+      "region": "北美",
+      "category": "综合",
+      "level": "A",
+      "language": "en"
+    },
+    {
+      "id": "b2079d28f0fe9c36",
+      "title": "今週新発売の菓子パン🍫まとめ！『やわらかフランス　ジャム＆マーガリン』、『やわらかフランス　つぶあん＆マーガリン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンYKベーキング やわらかフランス ジャム＆マーガリンもっちりしっとりし…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010105/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "31cb31e665ff03a5",
+      "title": "【2027年1月第1週】コンビニコーヒーランキング1位はセブンカフェ ホットコーヒーR！モカブレンド久々ランクインまとめ",
+      "summary": "2027年最初の週のコンビニコーヒーランキングが出そろいました！寒い朝に手を温めてくれるホットドリンクから、ちょっと気分を変えたい日のスムージーやフラッペまで…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32818/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T12:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "c4eaf2e5eb322512",
+      "title": "今週新発売の菓子パン🍫まとめ！『アンパンマンのミニスナック　野菜』、『イーブイのホワイトチョコクリームパン』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン アンパンマンのミニスナック 野菜 袋7本口どけがよく、やさし…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010104/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "b6204cb8c39b6ae3",
+      "title": "【2027年1月第1週】コンビニドリンク・コンビニカップ飲料ランキング1位はファミマの牛乳！急上昇ライチ香るジャスミンティーまとめ",
+      "summary": "年明け最初の週は、コンビニドリンクの中でもミルクやティー系が元気なランキングになりました。定番の牛乳からちょっとごほうび気分のミルクティーまで、寒い季節にぴっ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32817/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T11:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "8921d1cdb072c734",
+      "title": "今週新発売の菓子パン🍫まとめ！『マスカットレーズンチーズ』、『のとそだちミルクホイップデニッシュ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パン第一パン マスカットレーズンチーズマスカットレーズン入りの生地で濃厚チ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010103/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T10:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "6c30973e352e991f",
+      "title": "1982年1月22日、全国各地の学校給食にカレーライス　昭和の茶の間と教室が育んだ“国民食”【食品産業あの日あの時】",
+      "summary": "「おせちもいいけど、カレーもね!」 1976年(昭和51年)の年末年始、日本の茶の間に流れたひとつのテレビCMが、それまでの正月の食卓の風景に新しい風を吹き込んだ。当時絶大な人気を集めていたキャンディーズ(伊藤蘭さん、田...",
+      "url": "https://www.ssnp.co.jp/seasoning/718812/",
+      "published_at": "2027-01-01T10:45:11+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "df8438fb40872768",
+      "title": "【2027年1月第1週】コンビニホットスナックランキング1位はファミマのアメリカンドッグ！ちいかわ急上昇まとめ",
+      "summary": "年明け最初の週、コンビニのホットスナックコーナーがますます恋しくなる季節がやってきました。寒い日にほかほかのスナックを頬張る幸せは格別ですよね。今週はアメリカ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32816/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T10:00:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "421ebf4a43b38a45",
       "title": "謹賀新年",
       "summary": "あけましておめでとうございます。 本年もよろしくお願いいたします。 ソース",
       "url": "https://shokuhin.net/162772/2027/01/01/informarion/",
       "published_at": "2027-01-01T09:52:00+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "53f54469d7ef68de",
+      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『まぐろたたきたくあん巻』、『おかかだし御飯で食べる高菜弁当　もち麦入り』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。来週新発売のコンビニ寿司・コンビニ弁当セブン-イレブン まぐろたたきたく…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010102/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "223c8e56409fa211",
+      "title": "【2027年1月第1週】コンビニスイーツランキング1位はUchi Cafe'×ゴディバ！ノエル新商品まとめ",
+      "summary": "2027年1月第1週のコンビニスイーツランキングが出そろいました。お正月気分が落ち着いたこの時期は、ご褒美にぴったりのロールケーキやチーズケーキが存在感を放っ…",
+      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32815/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T09:00:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -75,6 +279,18 @@
       "language": "ja"
     },
     {
+      "id": "7ad515fc9f9ec652",
+      "title": "今週新発売のコンビニホットスナックまとめ！『肉汁じゅわっと！メェーンチカツ』、『サクッとチキン　コンポタ味』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックセブン-イレブン 肉汁じゅわっと！メェーン…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010101/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2027-01-01T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "e6554b8c21a6fe81",
       "title": "2027新年特集号〈第1・2集〉",
       "summary": "◇2027年の重大潮流 〈消費税減税の影響〉中食と外食の税率差が9％に 外食は対面のさらなる価値創出へ 〈小売業界展望〉食品スーパー、構造変化への対応急務 “既存×域外”ガチンコ勝負 〈消費変化の行方と対策〉食品値上げ2 […] ソース",
@@ -93,6 +309,18 @@
       "url": "https://shokuhin.net/162709/2027/01/01/topnews/",
       "published_at": "2026-12-31T23:05:59+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "0620a7e119ec67aa",
+      "title": "今週新発売の菓子パン🍫まとめ！『ふんわりホットケーキ風蒸し』、『トリプルチョコデニッシュ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンYKベーキング ふんわりホットケーキ風蒸しふんわり食感の蒸しぱんに焼き…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123108/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T17:31:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -147,6 +375,18 @@
       "language": "ja"
     },
     {
+      "id": "5245d61298c4252b",
+      "title": "今週新発売の菓子パン🍫まとめ！『榛名牛乳入りホイップ＆チョコソース』、『アンパンマンのミニスナック　りんご』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンヤマザキ ランチパック 榛名牛乳入りホイップ＆チョコソース榛名牛乳を使…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123107/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T15:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "3fb58d4f0f3d24ec",
       "title": "今週新発売の菓子パン🍫まとめ！『榛名牛乳入りホイップ＆チョコソース』、『アンパンマンのミニスナック　りんご』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンヤマザキ ランチパック 榛名牛乳入りホイップ＆チョコソース榛名牛乳を使…",
@@ -189,6 +429,18 @@
       "url": "https://shokuhin.net/162759/2026/12/31/inryou/inryou-inryou/%e5%97%9c%e5%a5%bd%e9%a3%b2%e6%96%99/",
       "published_at": "2026-12-31T13:37:47+08:00",
       "source": "食品新聞",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "96e4c131cca2c260",
+      "title": "今週新発売の菓子パン🍫まとめ！『サンドロール　ダブルバナナ』、『熟成よもぎ蒸しぱん　つぶあん』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco サンドロール ダブルバナナ 袋1個どこか懐かしいバナナクリ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123106/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T13:31:00+08:00",
+      "source": "Mognavi",
       "region": "日本",
       "category": "综合",
       "level": "A",
@@ -327,6 +579,18 @@
       "language": "ja"
     },
     {
+      "id": "b6f307d4def06137",
+      "title": "今週新発売の菓子パン🍫まとめ！『銀チョコＷ　いちご』、『スナックサンド　とろ～りコーヒー＆ホイップ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン 銀チョコW いちご 袋1個いちごクリームをダブルサンドした菓…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123105/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T12:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "94d060c5f22a41af",
       "title": "今週新発売の菓子パン🍫まとめ！『銀チョコＷ　いちご』、『スナックサンド　とろ～りコーヒー＆ホイップ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンフジパン 銀チョコW いちご 袋1個いちごクリームをダブルサンドした菓…",
@@ -363,11 +627,35 @@
       "language": "ja"
     },
     {
+      "id": "09f2c48e19e89ec8",
+      "title": "今週新発売の菓子パン🍫まとめ！『サンドロール　こしあん＆ホイップ』、『スナックサンド　カフェオレ』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco サンドロール こしあん＆ホイップ 袋1個こしあんとホイップ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123104/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "00fd52abc44bdc6f",
       "title": "今週新発売の菓子パン🍫まとめ！『サンドロール　こしあん＆ホイップ』、『スナックサンド　カフェオレ』など♪",
       "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パンPasco サンドロール こしあん＆ホイップ 袋1個こしあんとホイップ…",
       "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123104/?utm_source=rss&utm_medium=mognavinews_20261231",
       "published_at": "2026-12-31T11:31:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
+      "id": "04807bcde97882c0",
+      "title": "今週新発売の菓子パン🍫まとめ！『バナナときなこのむしぱん』、『薄皮　コーヒークリームパン　キリマンジャロコーヒー』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！菓子パンの新商品情報をお届けします。今週新発売の菓子パン木村屋 バナナときなこのむしぱん 袋1個濃厚な甘みの「バナナペースト」…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123103/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T10:46:00+08:00",
       "source": "Mognavi",
       "region": "日本",
       "category": "综合",
@@ -399,6 +687,18 @@
       "language": "en"
     },
     {
+      "id": "7187251b42783d37",
+      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『チーズｉｎハンバーグ　焼きカレードリア』、『鶏めし御飯幕の内』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。来週新発売のコンビニ寿司・コンビニ弁当セブン-イレブン チーズinハンバ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123102/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T09:46:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
+      "language": "ja"
+    },
+    {
       "id": "148ddbbb22fc7af8",
       "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『チーズｉｎハンバーグ　焼きカレードリア』、『鶏めし御飯幕の内』など♪",
       "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。来週新発売のコンビニ寿司・コンビニ弁当セブン-イレブン チーズinハンバ…",
@@ -420,6 +720,18 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "a28379c78a96f347",
+      "title": "今週新発売のコンビニホットスナックまとめ！『サクッとチキン　コンポタ味』、『だし薫る和風チキン　国産鶏肉使用』など♪",
+      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。来週新発売のコンビニホットスナックセブン-イレブン サクッとチキン コンポタ…",
+      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2026123101/?utm_source=rss&utm_medium=mognavinews_20270101",
+      "published_at": "2026-12-31T06:01:00+08:00",
+      "source": "Mognavi",
+      "region": "日本",
+      "category": "综合",
+      "level": "A",
       "language": "ja"
     },
     {
