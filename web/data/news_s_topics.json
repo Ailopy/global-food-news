@@ -1,27 +1,49 @@
 {
-  "total": 176,
+  "total": 174,
   "s_plus_count": 25,
   "sites": [
-    "日経xTrend",
     "朝日グループYouTube",
-    "日経新聞"
+    "日経新聞",
+    "日経xTrend"
   ],
   "regions": [
     "日本"
   ],
   "category_stats": {
+    "品牌故事": 12,
     "渠道新物种": 5,
-    "其他": 92,
-    "新产品": 34,
-    "品牌故事": 11,
+    "其他": 90,
+    "新产品": 33,
     "营销创新": 18,
     "联名营销": 6,
     "新包装": 9,
     "并购融资": 1
   },
-  "last_updated": "2027-01-01 00:54",
-  "last_updated_iso": "2027-01-01T00:54:06.839810+08:00",
+  "last_updated": "2027-01-01 15:46",
+  "last_updated_iso": "2027-01-01T15:46:02.996434+08:00",
   "articles": [
+    {
+      "site_name": "日経新聞",
+      "site_name_en": "Nikkei News",
+      "region": "日本",
+      "positioning": "新品&产业",
+      "title": "「食べ比べ」体験に宿る、ブランドのブランドたる由縁～2026年振り返り｜山下貴嗣_Minimalチョコレート",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9sNm5oZHFaUnRsWWtLcWJNNHpXbGFLYXgtbmttaDB2UzM3YWk3aGJ1QVhPNnBrZmcyLXJNb0FHZmE1eFhUYTE2VWtWczVkVElXY3VJ?oc=5",
+      "summary": "「食べ比べ」体験に宿る、ブランドのブランドたる由縁～2026年振り返り｜山下貴嗣_Minimalチョコレート&nbsp;&nbsp;日経COMEMO",
+      "published_at": "2026-12-31T10:13:21Z",
+      "is_s_plus": false,
+      "s_plus_reason": "",
+      "categories": [
+        {
+          "name": "品牌故事",
+          "icon": "✨",
+          "color": "#6b7280",
+          "score": 1
+        }
+      ],
+      "primary_category": "品牌故事",
+      "scraped_at": "2027-01-01T15:45:48+08:00"
+    },
     {
       "site_name": "日経xTrend",
       "site_name_en": "Nikkei xTrend",
@@ -3956,50 +3978,6 @@
       "channel_name": "朝日グループYouTube"
     },
     {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "iPhone DuoとiPad mini、どっちが買いか？ 曖昧になる境界線",
-      "url": "https://xtrend.nikkei.com/atcl/contents/watch/00013/03005/?n_cid=nbpnxr_rss",
-      "summary": "Apple Pencilによる手書き入力に対応したことで、iPhone Duoを「開く理由」も広がった。2026年11月6日にアップルが発売した新しいiPad miniやタッチ対応のMacBook Proと合わせて、アップルのデバイスが次世代のコンピューティングの可能性を切り開く可能性を考察する。",
-      "published_at": "2026-12-01T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "新产品",
-          "icon": "🆕",
-          "color": "#2563eb",
-          "score": 1
-        }
-      ],
-      "primary_category": "新产品",
-      "scraped_at": "2026-12-01T05:47:02+08:00"
-    },
-    {
-      "site_name": "日経xTrend",
-      "site_name_en": "Nikkei xTrend",
-      "region": "日本",
-      "positioning": "综合&分析",
-      "title": "イオンでも定着「ブラックフライデー」 年間で最も売れる商戦に",
-      "url": "https://xtrend.nikkei.com/atcl/contents/casestudy/00012/02003/?n_cid=nbpnxr_rss",
-      "summary": "イオンは毎年11月下旬に恒例となったブラックフライデーセールの名称を、26年は「ブラックフライデーFes」に改めた。価格だけを訴求するのではなく、さまざまなイベントを展開することで来店動機につなげる狙いからだ。定番となったブラックフライデーだが、物価高の中で消費者の財布のひもは固く、「安いから買う」とは限らない。流通業界では、エンタメや強力IPと組み合わせることで売り上げを伸ばそうとする動きが強まっている。",
-      "published_at": "2026-12-01T00:00:00Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-12-01T05:47:02+08:00"
-    },
-    {
       "site_name": "日経新聞",
       "site_name_en": "Nikkei News",
       "region": "日本",
@@ -4064,28 +4042,6 @@
       ],
       "primary_category": "其他",
       "scraped_at": "2026-12-02T00:47:21+08:00"
-    },
-    {
-      "site_name": "日経新聞",
-      "site_name_en": "Nikkei News",
-      "region": "日本",
-      "positioning": "新品&产业",
-      "title": "食品・飲料（158ページ目）",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03MWtMVkFrdjltTEhNc1RwR25sRDVHaWNueWo5cDA4VUVhaldLMkJoUVF0SlVhcG1Ja2xsUFJ6ZEljTk1HYzMxMVliWUNGVkdJNGl6dE1vbndJZl9sUGpLTGF5aXVPc0U?oc=5",
-      "summary": "食品・飲料（158ページ目）&nbsp;&nbsp;日経クロストレンド",
-      "published_at": "2026-11-28T15:27:40Z",
-      "is_s_plus": false,
-      "s_plus_reason": "",
-      "categories": [
-        {
-          "name": "其他",
-          "icon": "📰",
-          "color": "#6b7280",
-          "score": 0
-        }
-      ],
-      "primary_category": "其他",
-      "scraped_at": "2026-12-01T05:46:59+08:00"
     },
     {
       "site_name": "日経新聞",
