@@ -1,10 +1,10 @@
 {
-  "last_updated": "2026-12-31T23:01:32",
+  "last_updated": "2027-01-01T15:45:47",
   "retention_days": 7,
-  "total": 937,
+  "total": 949,
   "s_count": 64,
   "a_count": 10,
-  "b_count": 863,
+  "b_count": 875,
   "brands": [
     "亿滋",
     "伊藤园",
@@ -10341,6 +10341,138 @@
       "summary": "",
       "level": "A",
       "level_reason": "常规新品/营销"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "キリングループについて",
+      "url": "https://www.kirinholdings.com/jp/company/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "トップメッセージ",
+      "url": "https://www.kirinholdings.com/jp/company/message/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "コーポレートスローガンと企業活動",
+      "url": "https://www.kirinholdings.com/jp/company/slogan/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "「よろこびがつなぐ世界」への取り組み 健康を守るアクション",
+      "url": "https://www.kirinholdings.com/jp/company/slogan/yorokobi/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "キリングループ本社へのバリアフリールートご案内",
+      "url": "https://www.kirinholdings.com/jp/company/overview/headoffice_access/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "グループ会社一覧",
+      "url": "https://www.kirinholdings.com/jp/company/group/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "コーポレートガバナンス",
+      "url": "https://www.kirinholdings.com/jp/company/governance/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "リスクマネジメント",
+      "url": "https://www.kirinholdings.com/jp/company/governance/risk_management/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "コンプライアンス",
+      "url": "https://www.kirinholdings.com/jp/company/governance/compliance/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "キリングループ税務方針",
+      "url": "https://www.kirinholdings.com/jp/company/governance/taxpolicy/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "ディスクロージャーポリシー",
+      "url": "https://www.kirinholdings.com/jp/investors/library/disclosure/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
+    },
+    {
+      "brand": "Kirin",
+      "brand_cn": "麒麟",
+      "region": "日本",
+      "title": "品質マネジメント",
+      "url": "https://www.kirinholdings.com/jp/company/quality/management/",
+      "published_at": "",
+      "summary": "",
+      "level": "B",
+      "level_reason": "企业动态"
     }
   ]
 }
