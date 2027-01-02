@@ -1,12 +1,11 @@
 {
-  "last_updated": "2027-01-01T22:42:36.264868+08:00",
+  "last_updated": "2027-01-02T10:20:09.242526+08:00",
   "retention_hours": 24,
-  "total": 26,
+  "total": 17,
   "sources": [
     "Food Safety News",
     "Mognavi",
     "New Hope Network",
-    "食品新聞",
     "食品産業新聞社"
   ],
   "articles": [
@@ -21,6 +20,30 @@
       "category": "功能性食品",
       "level": "A",
       "language": "en"
+    },
+    {
+      "id": "38252939c849c586",
+      "title": "シルバニアファミリーのバレンタイン商品が登場、絵本型のボックスやバスケット缶など",
+      "summary": "レガロは、2027年1月15日から順次、全国の百貨店･バラエティショップなどでバレンタインコレクション「Sylvanian Families 2027 CHOCOLAT COLLECTION」全7アイテムを発売する。 絵...",
+      "url": "https://www.ssnp.co.jp/snack/718423/",
+      "published_at": "2027-01-02T09:12:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
+    },
+    {
+      "id": "ee901aad659f1f9c",
+      "title": "【キル フェ ボン】冬メニュー第2弾を順次発売、淡雪や白柳ネーブルのタルトなど全9品を展開",
+      "summary": "タルト専門店「キル フェ ボン」は、2027年1月8日から冬メニュー第2弾の販売を順次開始する。旬を迎えるイチゴや冬の柑橘を使ったタルト全9品を取りそろえる。 【「キル フェ ボン」冬メニュー第2弾 全9品の画像はこちら...",
+      "url": "https://www.ssnp.co.jp/snack/717340/",
+      "published_at": "2027-01-02T07:59:00+08:00",
+      "source": "食品産業新聞社",
+      "region": "日本",
+      "category": "综合",
+      "level": "B",
+      "language": "ja"
     },
     {
       "id": "360c8ea99852120d",
@@ -188,138 +211,6 @@
       "region": "日本",
       "category": "综合",
       "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "df8438fb40872768",
-      "title": "【2027年1月第1週】コンビニホットスナックランキング1位はファミマのアメリカンドッグ！ちいかわ急上昇まとめ",
-      "summary": "年明け最初の週、コンビニのホットスナックコーナーがますます恋しくなる季節がやってきました。寒い日にほかほかのスナックを頬張る幸せは格別ですよね。今週はアメリカ…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32816/?utm_source=rss&utm_medium=mognavinews_20270101",
-      "published_at": "2027-01-01T10:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "421ebf4a43b38a45",
-      "title": "謹賀新年",
-      "summary": "あけましておめでとうございます。 本年もよろしくお願いいたします。 ソース",
-      "url": "https://shokuhin.net/162772/2027/01/01/informarion/",
-      "published_at": "2027-01-01T09:52:00+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "53f54469d7ef68de",
-      "title": "今週新発売のコンビニ寿司・コンビニ弁当🍣🍱まとめ！『まぐろたたきたくあん巻』、『おかかだし御飯で食べる高菜弁当　もち麦入り』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニ寿司・コンビニ弁当の新商品情報をお届けします。来週新発売のコンビニ寿司・コンビニ弁当セブン-イレブン まぐろたたきたく…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010102/?utm_source=rss&utm_medium=mognavinews_20270101",
-      "published_at": "2027-01-01T09:46:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "223c8e56409fa211",
-      "title": "【2027年1月第1週】コンビニスイーツランキング1位はUchi Cafe'×ゴディバ！ノエル新商品まとめ",
-      "summary": "2027年1月第1週のコンビニスイーツランキングが出そろいました。お正月気分が落ち着いたこの時期は、ご褒美にぴったりのロールケーキやチーズケーキが存在感を放っ…",
-      "url": "https://mognavi.jp/news/matome/gen-pickupRanking-32815/?utm_source=rss&utm_medium=mognavinews_20270101",
-      "published_at": "2027-01-01T09:00:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "abed6580e00941e0",
-      "title": "【1月2日発売】とんかつ「かつ雅」の2027福袋、5,000円分クーポン+おみくじ券やグッズ付き",
-      "summary": "愛知県内で展開するとんかつチェーン「かつ雅」(全13店舗)は、2027年1月2日から「クーポンだけで元が取れちゃう!かつ雅2027福袋」を数量限定で販売する。なくなり次第終了。 価格は税込5,000円(1人1袋まで)。販...",
-      "url": "https://www.ssnp.co.jp/foodservice/717584/",
-      "published_at": "2027-01-01T08:52:00+08:00",
-      "source": "食品産業新聞社",
-      "region": "日本",
-      "category": "综合",
-      "level": "B",
-      "language": "ja"
-    },
-    {
-      "id": "456df2f4ad22da11",
-      "title": "ファミリーマート 小谷建夫社長 ライフスタイル発信拠点に 目的来店を促す新たな価値創出",
-      "summary": "ファミリーマートは、コンビニの利便性に新たな価値を加え、目的来店を促す店舗づくりを目指す。45周年施策として開いた「FAMIMA PARK AZABUDAI（ファミマパーク麻布台）」をはじめ、従来のコンビニの枠を超えた […] ソース",
-      "url": "https://shokuhin.net/162680/2027/01/01/ryutu/kouri/%ef%bd%83%ef%bd%96%ef%bd%93/",
-      "published_at": "2027-01-01T07:38:43+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "8c0a3987d5536110",
-      "title": "新春恒例 業界リーダーアンケート 減税でも「変わらない」？食品業界の景況感",
-      "summary": "新しい年を迎えた食品業界。注目されるのは4月からの消費減税だ。早々に対応を迫られる企業も多い。業界にとってどのような変化が予想されるのか、大きく変わることはないのか。人口減少や原料・コスト高といった課題を抱えながら、今 […] ソース",
-      "url": "https://shokuhin.net/162717/2027/01/01/sonota/",
-      "published_at": "2027-01-01T06:58:49+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "d28e99f4a9831d45",
-      "title": "食品産業センター 荒川隆理事長 食品業界の現状と将来展望を聞く",
-      "summary": "一般財団法人食品産業センターは、1970年（昭和45年）に食品産業界全体の相互連携を強化しつつ、食品産業の健全な発展を図るための中核的・横断的団体として設立。現在、食品産業界・関連業界を網羅する約120団体、大手食品企 […] ソース",
-      "url": "https://shokuhin.net/162714/2027/01/01/sonota/",
-      "published_at": "2027-01-01T06:42:46+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "7ad515fc9f9ec652",
-      "title": "今週新発売のコンビニホットスナックまとめ！『肉汁じゅわっと！メェーンチカツ』、『サクッとチキン　コンポタ味』など♪",
-      "summary": "こんにちは、もぐナビ編集部です！コンビニホットスナックの新商品情報をお届けします。今週新発売のコンビニホットスナックセブン-イレブン 肉汁じゅわっと！メェーン…",
-      "url": "https://mognavi.jp/news/recommend-hot/recommend-hot2027010101/?utm_source=rss&utm_medium=mognavinews_20270101",
-      "published_at": "2027-01-01T06:01:00+08:00",
-      "source": "Mognavi",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "e6554b8c21a6fe81",
-      "title": "2027新年特集号〈第1・2集〉",
-      "summary": "◇2027年の重大潮流 〈消費税減税の影響〉中食と外食の税率差が9％に 外食は対面のさらなる価値創出へ 〈小売業界展望〉食品スーパー、構造変化への対応急務 “既存×域外”ガチンコ勝負 〈消費変化の行方と対策〉食品値上げ2 […] ソース",
-      "url": "https://shokuhin.net/162722/2027/01/01/toku-info/",
-      "published_at": "2027-01-01T05:50:39+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
-      "language": "ja"
-    },
-    {
-      "id": "c71b76378540528f",
-      "title": "ボーダレス時代の食品業界 淘汰と再編越え、「変容」へ",
-      "summary": "4月に予定される飲食料品の消費税率引き下げは、短期的には施行直前の買い控えと直後の反動増が予想され、内食・中食へ一時的にシフトする可能性があるが、年間を通じた消費マインドの底上げという観点に立つと、減税が本格的な消費喚 […] ソース",
-      "url": "https://shokuhin.net/162709/2027/01/01/topnews/",
-      "published_at": "2026-12-31T23:05:59+08:00",
-      "source": "食品新聞",
-      "region": "日本",
-      "category": "综合",
-      "level": "A",
       "language": "ja"
     }
   ]
